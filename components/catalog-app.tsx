@@ -392,7 +392,7 @@ export default function CatalogApp({ data, publicBooks = {}, explicitView = fals
         <img className="topbar-logo" src="/spin-logo.svg" alt="Spin Inovações Imobiliárias" width={86} height={40} />
         <div>
           <h1><span className="title-long">Mapa de Empreendimentos</span><span className="title-short">Lançamentos</span> <span className="title-city">Niterói</span></h1>
-          <small>Fontes conferidas em {formatCheckedDate(v.checkedAt ?? undefined)}</small>
+          <small title={data.partialUpdateAt ? `Última conferência completa: ${formatCheckedDate(v.checkedAt ?? undefined)}. Há materiais pendentes de atualização.` : undefined}>{data.partialUpdateAt ? <>Atualização parcial em {formatCheckedDate(data.partialUpdateAt)}</> : <>Fontes conferidas em {formatCheckedDate(v.checkedAt ?? undefined)}</>}</small>
         </div>
       </div>
       <div className="topbar-actions">

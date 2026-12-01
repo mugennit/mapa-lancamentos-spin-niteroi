@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-11-23",
   "entrypoint": "https://linktr.ee/corretorSPIN",
-  "status": "complete",
+  "status": "partial",
   "scope": {
     "tableFolders": 42,
     "tableSourceFiles": 143,
@@ -1001,20 +1001,24 @@
       "commercialDate": null
     }
   ],
-  "lastInventoryCheckedAt": "2026-11-23",
-  "lastTablesUpdatedAt": "2026-11-20",
+  "lastInventoryCheckedAt": "2026-12-01",
+  "lastTablesUpdatedAt": "2026-12-01",
   "lastBooksComparedAt": "2026-11-23",
-  "lastTablesInventoryCheckedAt": "2026-11-23",
+  "lastTablesInventoryCheckedAt": "2026-12-01",
   "lastFullSourceAuditAt": "2026-11-23",
-  "lastTablesComparedAt": "2026-11-23",
+  "lastTablesComparedAt": "2026-12-01",
   "sourceAuditReport": "data/source-audit-2026-11-23.json",
   "lastCoordinatesUpdatedAt": "2026-11-23",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-11-20",
   "lastBooksUpdatedAt": "2026-11-20",
-  "primarySourcesStatus": "complete",
+  "primarySourcesStatus": "partial",
   "lastPrimarySourceAuditAt": "2026-11-23",
-  "limitations": [],
+  "limitations": [
+    "Inventário completo das duas pastas conferido em 01/12/2026. Comparação binária das 142 tabelas concluída: 105 idênticas e 37 diferentes da auditoria anterior.",
+    "Cinco tabelas CEU lidas integralmente, substituídas no Drive, baixadas novamente e verificadas por SHA-256. As outras 32 diferenças de arquivos ainda precisam de reconciliação e atualização.",
+    "Inventário dos 134 arquivos de Books conferido; download em lote não foi entregue pelo navegador e a comparação binária dos books continua pendente. Nenhuma nova aprovação de book foi registrada."
+  ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
     "projectId": "lothus-residence",
@@ -1022,5 +1026,27 @@
     "lat": -22.9279849,
     "lng": -43.0940902,
     "report": "data/lothus-location-confirmation-2026-11-23.json"
+  },
+  "latestAttempt": {
+    "date": "2026-12-01",
+    "status": "partial",
+    "tableFolders": 42,
+    "tableFiles": 142,
+    "identicalTableFiles": 105,
+    "differentTableFiles": 37,
+    "catalogTablesUpdated": [
+      "baume",
+      "tao",
+      "141-living",
+      "nomad",
+      "maria-maria"
+    ],
+    "pendingChangedTableFiles": 32,
+    "bookRootFolders": 41,
+    "bookSubfolders": 3,
+    "bookFilesListed": 134,
+    "bookBinaryComparison": "pending",
+    "driveMapFoldersChecked": 84,
+    "lastFullAuditAt": "2026-11-23"
   }
 }

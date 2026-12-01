@@ -325,16 +325,16 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas 141 Living - Novembro 2026.pdf",
+        "name": "Tabela de Venda - 141 Living - Dezembro_26.pdf",
         "url": "https://drive.google.com/file/d/1oKBDSB6KD2BgHPtQpyw7KLuhO88T4KiS/view?usp=drivesdk",
-        "date": "Setembro 2026",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas 141 Living - Novembro 2026.pdf",
-        "checkedAt": "2026-11-05",
-        "commercialDate": "2026-09-30"
+        "date": "Novembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Venda - 141 Living - Dezembro_26.pdf",
+        "checkedAt": "2026-12-01",
+        "commercialDate": "2026-11-30"
       }
     ],
-    "price": 519000.0,
+    "price": 589000.0,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -344,10 +344,10 @@
     "lng": -43.109361,
     "precision": "exact",
     "photo": "/empreendimentos/141-living.jpg",
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "notes": [
       "Há tabelas de diferentes vendedores ou condições. Confira o nome e o escopo de cada documento; elas não são necessariamente equivalentes.",
-      "O arquivo é a versão de novembro de 2026, mas a data comercial impressa é 30/09/2026."
+      "Tabela oficial conferida integralmente em 01/12/2026: arquivo de dezembro; data comercial impressa 2026-11-30."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
@@ -409,27 +409,29 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Nomad - Novembro 2026.pdf",
+        "name": "Tabela de Venda - Nomad - Dezembro_26.pdf",
         "url": "https://drive.google.com/file/d/1QBzDIsNXs7B4as2AUqnNyAjFweykXAQ2/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Nomad - Novembro 2026.pdf",
-        "checkedAt": "2026-11-05",
-        "commercialDate": "2026-11-03"
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Nomad - Dezembro_26.pdf",
+        "checkedAt": "2026-12-01",
+        "commercialDate": "2026-12-01"
       }
     ],
     "price": 1300000.0,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
-    "delivery": null,
+    "delivery": "Abril 2028",
     "status": "A confirmar",
     "lat": -22.9536354,
     "lng": -43.0859276,
     "precision": "exact",
     "photo": "/empreendimentos/nomad.jpg",
-    "checkedAt": "2026-11-05",
-    "notes": [],
+    "checkedAt": "2026-12-01",
+    "notes": [
+      "Tabela oficial conferida integralmente em 01/12/2026: arquivo de dezembro; data comercial impressa 2026-12-01."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
       "provider": "Nominatim / OpenStreetMap",
@@ -457,27 +459,29 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Maria Maria - Novembro 2026.pdf",
+        "name": "Tabela de Venda - Maria Maria - Dezembro_26.pdf",
         "url": "https://drive.google.com/file/d/1N1bCflKILHfgzU-YFh5kdovvvsw8S8fQ/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Maria Maria - Novembro 2026.pdf",
-        "checkedAt": "2026-11-05",
-        "commercialDate": "2026-11-03"
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Maria Maria - Dezembro_26.pdf",
+        "checkedAt": "2026-12-01",
+        "commercialDate": "2026-12-01"
       }
     ],
     "price": 638000.0,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
-    "delivery": null,
+    "delivery": "Maio 2029",
     "status": "A confirmar",
     "lat": -22.961083,
     "lng": -43.0547843,
     "precision": "exact",
     "photo": "/empreendimentos/maria-maria.jpg",
-    "checkedAt": "2026-11-05",
-    "notes": [],
+    "checkedAt": "2026-12-01",
+    "notes": [
+      "Tabela oficial conferida integralmente em 01/12/2026: arquivo de dezembro; data comercial impressa 2026-12-01."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
     "locationCheckedAt": "2026-10-03",
@@ -498,28 +502,28 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Tao - Novembro 2026.pdf",
+        "name": "Tabela de Venda - Tao - Dezembro_26.pdf",
         "url": "https://drive.google.com/file/d/1Rp-M44KRpPYdqMPv2dQZgVNk9E8ik2NQ/view?usp=drivesdk",
-        "date": "Outubro 2026",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Tao - Novembro 2026.pdf",
-        "checkedAt": "2026-11-05",
-        "commercialDate": "2026-10-01"
+        "date": "Novembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Tao - Dezembro_26.pdf",
+        "checkedAt": "2026-12-01",
+        "commercialDate": "2026-11-30"
       }
     ],
     "price": 1550000.0,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
-    "delivery": null,
+    "delivery": "Dezembro 2027",
     "status": "A confirmar",
     "lat": -22.954021,
     "lng": -43.086274,
     "precision": "exact",
     "photo": "/empreendimentos/tao.jpg",
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "notes": [
-      "O arquivo é a versão de novembro de 2026, mas a data comercial impressa é 01/10/2026."
+      "Tabela oficial conferida integralmente em 01/12/2026: arquivo de dezembro; data comercial impressa 2026-11-30."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
@@ -4915,12 +4919,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Bäume - Novembro 2026.pdf",
+        "name": "Tabela de Venda - Bäume - Dezembro_26.pdf",
         "url": "https://drive.google.com/file/d/1aL3kDI-OL_mTL7p0QgJQ2cwJLsGNYiCC/view?usp=drivesdk",
         "date": "Não informada",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Bäume - Novembro 2026.pdf",
-        "checkedAt": "2026-11-05"
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Bäume - Dezembro_26.pdf",
+        "checkedAt": "2026-12-01"
       }
     ],
     "price": 835000.0,
@@ -4937,9 +4941,9 @@
     "lng": -43.1065078,
     "precision": "exact",
     "photo": null,
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "notes": [
-      "A versão do arquivo é de novembro de 2026. O documento não informa uma data comercial; Outubro 2026 aparece apenas como mês do lançamento."
+      "Tabela oficial conferida integralmente em 01/12/2026: arquivo de dezembro; sem data comercial impressa (Outubro 2026 identifica o lançamento)."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,

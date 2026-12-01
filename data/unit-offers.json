@@ -1,34 +1,22 @@
 {
   "141-living": {
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "tableUrl": "https://drive.google.com/file/d/1oKBDSB6KD2BgHPtQpyw7KLuhO88T4KiS/view?usp=drivesdk",
-    "tableDate": "Setembro 2026",
+    "tableDate": "Novembro 2026",
     "coverage": "complete",
     "offers": [
       {
         "unit": "1403",
         "typology": "Studio",
         "area": 43.67,
-        "price": 609000.0
-      },
-      {
-        "unit": "1205",
-        "typology": "Studio",
-        "area": 32.2,
-        "price": 519000.0
-      },
-      {
-        "unit": "1405",
-        "typology": "Studio",
-        "area": 32.2,
-        "price": 540000.0
+        "price": 589000.0
       }
     ]
   },
   "maria-maria": {
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "tableUrl": "https://drive.google.com/file/d/1N1bCflKILHfgzU-YFh5kdovvvsw8S8fQ/view?usp=drivesdk",
-    "tableDate": "Novembro 2026",
+    "tableDate": "Dezembro 2026",
     "coverage": "complete",
     "offers": [
       {
@@ -3222,7 +3210,7 @@
     "parkingCheckedAt": "2026-10-13"
   },
   "baume": {
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "tableUrl": "https://drive.google.com/file/d/1aL3kDI-OL_mTL7p0QgJQ2cwJLsGNYiCC/view?usp=drivesdk",
     "tableDate": "Não informada",
     "coverage": "complete",
@@ -3354,20 +3342,6 @@
         "price": 1760000.0
       },
       {
-        "unit": "703",
-        "typology": "3 quartos",
-        "parkingSpaces": 2,
-        "area": 113.45,
-        "price": 1790000.0
-      },
-      {
-        "unit": "803",
-        "typology": "3 quartos",
-        "parkingSpaces": 2,
-        "area": 113.45,
-        "price": 1820000.0
-      },
-      {
         "unit": "1203",
         "typology": "3 quartos",
         "parkingSpaces": 2,
@@ -3456,7 +3430,7 @@
         "typology": "2 quartos",
         "parkingSpaces": 2,
         "area": 79.97,
-        "price": 1170000.0
+        "price": 1270000.0
       },
       {
         "unit": "1405",
@@ -3471,20 +3445,6 @@
         "parkingSpaces": 0,
         "area": 80.03,
         "price": 835000.0
-      },
-      {
-        "unit": "1206",
-        "typology": "2 quartos",
-        "parkingSpaces": 1,
-        "area": 80.03,
-        "price": 1085000.0
-      },
-      {
-        "unit": "1306",
-        "typology": "2 quartos",
-        "parkingSpaces": 1,
-        "area": 80.03,
-        "price": 1110000.0
       },
       {
         "unit": "1406",
@@ -3506,20 +3466,6 @@
         "parkingSpaces": 2,
         "area": 99.57,
         "price": 1445000.0
-      },
-      {
-        "unit": "607",
-        "typology": "3 quartos",
-        "parkingSpaces": 2,
-        "area": 99.57,
-        "price": 1470000.0
-      },
-      {
-        "unit": "707",
-        "typology": "3 quartos",
-        "parkingSpaces": 2,
-        "area": 99.57,
-        "price": 1495000.0
       },
       {
         "unit": "807",
@@ -4089,9 +4035,9 @@
     "parkingCheckedAt": "2026-10-13"
   },
   "nomad": {
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "tableUrl": "https://drive.google.com/file/d/1QBzDIsNXs7B4as2AUqnNyAjFweykXAQ2/view?usp=drivesdk",
-    "tableDate": "Novembro 2026",
+    "tableDate": "Dezembro 2026",
     "coverage": "complete",
     "offers": [
       {
@@ -4105,9 +4051,9 @@
     "parkingCheckedAt": "2026-11-05"
   },
   "tao": {
-    "checkedAt": "2026-11-05",
+    "checkedAt": "2026-12-01",
     "tableUrl": "https://drive.google.com/file/d/1Rp-M44KRpPYdqMPv2dQZgVNk9E8ik2NQ/view?usp=drivesdk",
-    "tableDate": "Outubro 2026",
+    "tableDate": "Novembro 2026",
     "coverage": "complete",
     "offers": [
       {
@@ -4115,7 +4061,7 @@
         "typology": "4 quartos",
         "parkingSpaces": 2,
         "area": 154.27,
-        "price": 3300000.0
+        "price": 3099000.0
       },
       {
         "unit": "304",

@@ -74,7 +74,7 @@ export type CatalogRaw = {
   attributes: Record<string, Json>;
   materials: { url: string }[];
   offers: Record<string, Json>;
-  audit: { checkedAt?: string };
+  audit: { checkedAt?: string; status?: string; lastTablesUpdatedAt?: string };
 };
 
 export type CatalogPayload<P = Json, T = Json> = {
@@ -84,6 +84,7 @@ export type CatalogPayload<P = Json, T = Json> = {
   mapIds: string[];
   pending: { id: string; issues: string[] }[];
   checkedAt: string | null;
+  partialUpdateAt?: string | null;
 };
 
 export function buildCatalogPayload(raw: CatalogRaw): CatalogPayload {
@@ -112,5 +113,6 @@ export function buildCatalogPayload(raw: CatalogRaw): CatalogPayload {
     mapIds: projects.filter((p) => isMapEligible(asRule(p), materialUrls)).map((p) => String(p.id)),
     pending: projects.map((p) => ({ id: String(p.id), issues: pendingIssues(asRule(p), materialUrls) })).filter((row) => row.issues.length),
     checkedAt: raw.audit.checkedAt ?? null,
+    partialUpdateAt: raw.audit.status === "partial" ? raw.audit.lastTablesUpdatedAt ?? null : null,
   };
 }

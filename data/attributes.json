@@ -267,12 +267,10 @@
     ],
     "sourceUrl": "https://www.spinimoveis.com/empreendimento/141-living-apartamentos-coberturas-lojas-e-studios-niteroi-2-quartos-74-m/18858800-SETV",
     "availableUnits": [
-      "1403",
-      "1205",
-      "1405"
+      "1403"
     ],
-    "availabilityTableDate": "Setembro 2026",
-    "availabilityCheckedAt": "2026-11-05"
+    "availabilityTableDate": "Novembro 2026",
+    "availabilityCheckedAt": "2026-12-01"
   },
   "it-camboinhas": {
     "typologies": [
@@ -291,11 +289,11 @@
     "availableUnits": [
       "604"
     ],
-    "availabilityTableDate": "Novembro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": "Abril 2028",
     "deliveryEvidence": "- Previsão de entrega de chaves em Abril 2028",
     "deliverySource": "https://drive.google.com/file/d/1QBzDIsNXs7B4as2AUqnNyAjFweykXAQ2/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-05"
+    "availabilityCheckedAt": "2026-12-01"
   },
   "maria-maria": {
     "typologies": [
@@ -314,11 +312,11 @@
       "cob 05",
       "cob 07"
     ],
-    "availabilityTableDate": "Novembro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": "Maio 2029",
     "deliveryEvidence": "Entrega prevista: Maio 2029",
     "deliverySource": "https://drive.google.com/file/d/1N1bCflKILHfgzU-YFh5kdovvvsw8S8fQ/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-05"
+    "availabilityCheckedAt": "2026-12-01"
   },
   "conviva-camboinhas": {
     "typologies": [
@@ -1732,11 +1730,11 @@
       "304",
       "cob 03"
     ],
-    "availabilityTableDate": "Outubro 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Dezembro 2027",
     "deliveryEvidence": "- Previsão de entrega de chaves em Dez 2027",
     "deliverySource": "https://drive.google.com/file/d/1Rp-M44KRpPYdqMPv2dQZgVNk9E8ik2NQ/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-05"
+    "availabilityCheckedAt": "2026-12-01"
   },
   "in-icarai": {
     "typologies": [
@@ -3582,8 +3580,6 @@
       "403",
       "503",
       "603",
-      "703",
-      "803",
       "1203",
       "1303",
       "1403",
@@ -3599,13 +3595,9 @@
       "1305",
       "1405",
       "406",
-      "1206",
-      "1306",
       "1406",
       "407",
       "507",
-      "607",
-      "707",
       "807",
       "1207",
       "1307",
@@ -3616,7 +3608,7 @@
     "delivery": "Março 2030",
     "deliveryEvidence": "Entrega prevista: Março 2030",
     "deliverySource": "https://drive.google.com/file/d/1aL3kDI-OL_mTL7p0QgJQ2cwJLsGNYiCC/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-05"
+    "availabilityCheckedAt": "2026-12-01"
   },
   "business": {
     "availableUnits": [

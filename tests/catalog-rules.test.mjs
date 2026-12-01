@@ -43,6 +43,14 @@ test('current catalog: everyone stays listed and the map only holds eligible pro
 });
 
 import {buildCatalogPayload,OFFER_FIELDS,PRIVATE_PROJECT_FIELDS} from '../lib/catalog-rules.ts';
+test('a partial table update preserves the last complete audit date',()=>{
+  const raw={catalog:[],attributes:{},materials:[],offers:{},audit:{checkedAt:'2026-11-23',status:'partial',lastTablesUpdatedAt:'2026-12-01'}};
+  const partial=buildCatalogPayload(raw);
+  assert.equal(partial.checkedAt,'2026-11-23');
+  assert.equal(partial.partialUpdateAt,'2026-12-01');
+  assert.equal(buildCatalogPayload({...raw,audit:{...raw.audit,status:'complete'}}).partialUpdateAt,null);
+  assert.equal(buildCatalogPayload({...raw,audit:{checkedAt:'2026-11-23'}}).partialUpdateAt,null);
+});
 test('internal payload keeps every project, the map rule and the commercial values, without audit evidence',()=>{
   const raw={catalog,attributes:read('attributes.json'),materials:read('materials.json'),offers:read('unit-offers.json'),audit:read('materials-audit.json')};
   const payload=buildCatalogPayload(raw);

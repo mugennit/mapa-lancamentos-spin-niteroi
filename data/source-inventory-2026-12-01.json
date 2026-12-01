@@ -1,0 +1,877 @@
+{
+  "checkedAt": "2026-12-01",
+  "rootT": [
+    {
+      "name": "FALVES",
+      "count": 4
+    },
+    {
+      "name": "Emccamp",
+      "count": 2
+    },
+    {
+      "name": "MRC",
+      "count": 1
+    },
+    {
+      "name": "Smart Ville",
+      "count": 1
+    },
+    {
+      "name": "Fazenda Fillomena",
+      "count": 2
+    },
+    {
+      "name": "Golden Realty",
+      "count": 1
+    },
+    {
+      "name": "JM",
+      "count": 1
+    },
+    {
+      "name": "EQUIPE",
+      "count": 1
+    },
+    {
+      "name": "NATUS",
+      "count": 1
+    },
+    {
+      "name": "FEFM",
+      "count": 1
+    },
+    {
+      "name": "GPCON",
+      "count": 2
+    },
+    {
+      "name": "PA5",
+      "count": 2
+    },
+    {
+      "name": "4MX",
+      "count": 1
+    },
+    {
+      "name": "SELLING",
+      "count": 7
+    },
+    {
+      "name": "ARETÊ BUZIOS",
+      "count": 7
+    },
+    {
+      "name": "MEDEIROS",
+      "count": 1
+    },
+    {
+      "name": "RJ ENGENHARIA",
+      "count": 10
+    },
+    {
+      "name": "Pró-Lotes",
+      "count": 5
+    },
+    {
+      "name": "JOAMA",
+      "count": 2
+    },
+    {
+      "name": "Meu Crescer",
+      "count": 1
+    },
+    {
+      "name": "MRV",
+      "count": 4
+    },
+    {
+      "name": "METTA",
+      "count": 1
+    },
+    {
+      "name": "CHEADE",
+      "count": 0
+    },
+    {
+      "name": "CONVIVA",
+      "count": 11
+    },
+    {
+      "name": "TEGRA",
+      "count": 6
+    },
+    {
+      "name": "TECCONSTRU",
+      "count": 4
+    },
+    {
+      "name": "SOTER",
+      "count": 8
+    },
+    {
+      "name": "RDR",
+      "count": 2
+    },
+    {
+      "name": "RAMABE",
+      "count": 1
+    },
+    {
+      "name": "PROART",
+      "count": 7
+    },
+    {
+      "name": "PINTO DE ALMEIDA",
+      "count": 0
+    },
+    {
+      "name": "NOVOLAR",
+      "count": 4
+    },
+    {
+      "name": "LRM",
+      "count": 3
+    },
+    {
+      "name": "JPR",
+      "count": 1
+    },
+    {
+      "name": "JOÃO FORTES",
+      "count": 1
+    },
+    {
+      "name": "ITAUBA",
+      "count": 4
+    },
+    {
+      "name": "HABITARE",
+      "count": 5
+    },
+    {
+      "name": "FERNANDES MACIEL",
+      "count": 7
+    },
+    {
+      "name": "ELVAS",
+      "count": 4
+    },
+    {
+      "name": "CURY",
+      "count": 4
+    },
+    {
+      "name": "CEU",
+      "count": 6
+    },
+    {
+      "name": "BACOS",
+      "count": 6
+    }
+  ],
+  "rootB": [
+    {
+      "name": "EMCCAMP",
+      "count": 1
+    },
+    {
+      "name": "Krion",
+      "count": 1
+    },
+    {
+      "name": "Nexis",
+      "count": 1
+    },
+    {
+      "name": "VL Construtora",
+      "count": 1
+    },
+    {
+      "name": "Soter",
+      "count": 13
+    },
+    {
+      "name": "Tecconstru",
+      "count": 1
+    },
+    {
+      "name": "Tegra",
+      "count": 2
+    },
+    {
+      "name": "Tresor",
+      "count": 5
+    },
+    {
+      "name": "JPR",
+      "count": 3
+    },
+    {
+      "name": "LRM",
+      "count": 3
+    },
+    {
+      "name": "Medeiros",
+      "count": 2
+    },
+    {
+      "name": "Metta",
+      "count": 4
+    },
+    {
+      "name": "Mhor",
+      "count": 1
+    },
+    {
+      "name": "MRC",
+      "count": 1
+    },
+    {
+      "name": "Novolar",
+      "count": 1
+    },
+    {
+      "name": "PA5",
+      "count": 3
+    },
+    {
+      "name": "Proart",
+      "count": 7
+    },
+    {
+      "name": "Pró-lotes",
+      "count": 1
+    },
+    {
+      "name": "RAMABE",
+      "count": 3
+    },
+    {
+      "name": "RDR",
+      "count": 2
+    },
+    {
+      "name": "RJ Engenharia",
+      "count": 6
+    },
+    {
+      "name": "Itauba",
+      "count": 4
+    },
+    {
+      "name": "Joama",
+      "count": 2
+    },
+    {
+      "name": "João Fortes",
+      "count": 1
+    },
+    {
+      "name": "Habitare",
+      "count": 6
+    },
+    {
+      "name": "Fernandes Maciel",
+      "count": 4
+    },
+    {
+      "name": "GPCON",
+      "count": 2
+    },
+    {
+      "name": "Falves",
+      "count": 5
+    },
+    {
+      "name": "Equipe",
+      "count": 1
+    },
+    {
+      "name": "CYCOHRP Engenharia",
+      "count": 1
+    },
+    {
+      "name": "Direcional",
+      "count": 1
+    },
+    {
+      "name": "Elvas",
+      "count": 4
+    },
+    {
+      "name": "Crescer",
+      "count": 1
+    },
+    {
+      "name": "Cury",
+      "count": 6
+    },
+    {
+      "name": "CAC",
+      "count": 1
+    },
+    {
+      "name": "CEU",
+      "count": 10
+    },
+    {
+      "name": "Cheade",
+      "count": 1
+    },
+    {
+      "name": "Conviva",
+      "count": 8
+    },
+    {
+      "name": "Anasa",
+      "count": 1
+    },
+    {
+      "name": "Bacos",
+      "count": 5
+    },
+    {
+      "name": "4MX",
+      "count": 1
+    }
+  ],
+  "auditRows": {
+    "Tabelas/FALVES": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Cascais Estrada Froes - Novembro 2026.pdfNovember 9Secretaria de Vendas621 KBShared",
+      "Tabela de Vendas  Mok 132 - Agosto 2026.pdfAugust 11Secretaria de Vendas625 KBShared",
+      "Tabela de Vendas Trend By Falves - Maio 2026 (Lançamento).pdfMay 14Secretaria de Vendas279 KBShared",
+      "Tabela de Vendas Namas - Março 2026.pdfMarch 12Secretaria de Vendas416 KBShared"
+    ],
+    "Tabelas/Emccamp": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Orla Guanabara - Novembro 2026 - Lançamento.pdfNovember 9Secretaria de Vendas713 KBShared",
+      "Espelho de preços Orla Guanabara.pdfNovember 9Secretaria de Vendas264 KBShared"
+    ],
+    "Tabelas/MRC": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas 115 Tapuias - Outubro 2026.pdfOctober 29Secretaria de Vendas204 KBShared"
+    ],
+    "Tabelas/Smart Ville": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Smart Ville - Modulo 1  - Outubro 2026.pdfOctober 22Secretaria de Vendas266 KBShared"
+    ],
+    "Tabelas/Fazenda Fillomena": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Fazenda Filomena - Anasa - Novembro 2026.pdfNovember 4Secretaria de Vendas394 KBShared",
+      "Tabela de Vendas Fazenda Fillomena VR2 - Outubro 2026.pdfOctober 1Secretaria de Vendas1.16 MBShared"
+    ],
+    "Tabelas/Golden Realty": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Velas ao Vento - Junho 2026.pdfJune 18Secretaria de Vendas24.0 MBShared"
+    ],
+    "Tabelas/JM": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas JM - 141 Living - Fev_2026.pdfFebruary 4Secretaria de Vendas31.2 KBShared"
+    ],
+    "Tabelas/EQUIPE": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Mare Blu - Setembro 2026.pdfSeptember 3Secretaria de Vendas291 KBShared"
+    ],
+    "Tabelas/NATUS": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Venda - Golden Ville Residence - Julho_2026.pdfJuly 6Secretaria de Vendas16.8 KBShared"
+    ],
+    "Tabelas/FEFM": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Santa Bárbara - Março 2026.pdfMarch 19Secretaria de Vendas563 KBShared"
+    ],
+    "Tabelas/GPCON": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Green Open - Julho 2026.pdfJuly 16Secretaria de Vendas919 KBShared",
+      "Tabela de Vendas Niterói Open - Fevereiro 2026.pdfFebruary 11Secretaria de Vendas902 KBSharedSamantha Cândido shared this fileMar 2"
+    ],
+    "Tabelas/PA5": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Monier - Outubro 2026.pdfOctober 5Secretaria de Vendas76.7 KBShared",
+      "Tabela de Vendas Gael - Outubro 2026.pdfOctober 5Secretaria de Vendas576 KBShared"
+    ],
+    "Tabelas/4MX": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Jardin Di Grazielle - Novembro 2026.pdfNovember 4Secretaria de Vendas352 KBShared"
+    ],
+    "Tabelas/SELLING": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Selling - Viva Búzios 2 - Set_2026.pdfSeptember 21Secretaria de Vendas124 KBShared",
+      "Tabela de Vendas Selling - Jardim Itacoa - Set_2026.pdfSeptember 21Secretaria de Vendas137 KBShared",
+      "Tabela de Vendas Selling - Oka Icarai _ Set_2026.pdfSeptember 21Secretaria de Vendas141 KBShared",
+      "Tabela de Vendas Selling - Living 141 - Set_2026.pdfSeptember 21Secretaria de Vendas78.9 KBShared",
+      "Tabela de Vendas Selling - Reserva Natural - Set_2026.pdfSeptember 21Secretaria de Vendas81.5 KBShared",
+      "Tabela de Vendas Selling - Flua - Set_2026.pdfSeptember 21Secretaria de Vendas110 KBShared",
+      "Tabela de Vendas Selling - Jardim Ubá Maricá - Set_2026.pdfSeptember 21Secretaria de Vendas107 KBShared"
+    ],
+    "Tabelas/ARETÊ BUZIOS": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Marina Lotes Q72 e 76 - Outubro 2026.pdfOctober 23Secretaria de Vendas72.9 KBShared",
+      "Tabela de Vendas Vista Ybira - Outubro 2026.pdfOctober 23Secretaria de Vendas117 KBShared",
+      "Tabela de Vendas Lotes Ybira - Outubro 2026.pdfOctober 23Secretaria de Vendas125 KBShared",
+      "Tabela de Vendas Toriba NO Q20 - Outubro 2026.pdfOctober 23Secretaria de Vendas145 KBShared",
+      "Tabela de Vendas Toriba Sul - Outubro 2026.pdfOctober 23Secretaria de Vendas105 KBShared",
+      "Tabela de Vendas Casas Decoradas - Outubro 2026.pdfOctober 23Secretaria de Vendas123 KBShared",
+      "Tabela de Vendas Arandu Fase 1, 2 e 3 - Outubro 2026.pdfOctober 23Secretaria de Vendas333 KBShared"
+    ],
+    "Tabelas/MEDEIROS": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Jardim Itacoá - Novembro 2026.pdfNovember 13Secretaria de Vendas262 KBShared"
+    ],
+    "Tabelas/RJ ENGENHARIA": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Venda - Dianthus - Nov_2026.pdfNovember 23Secretaria de Vendas229 KBShared",
+      "Tabela de Venda - Florescer - Nov_2026.pdfNovember 23Secretaria de Vendas268 KBShared",
+      "Tabela de Venda - Giardino di Verona - Nov_2026.pdfNovember 23Secretaria de Vendas217 KBShared",
+      "Tabela de Venda - Dahlia - Nov_2026.pdfNovember 23Secretaria de Vendas217 KBShared",
+      "Tabela de Vendas Lothus - Novembro 2026.pdfNovember 19Secretaria de Vendas309 KBShared",
+      "Tabela de Vendas Violeta - Maio 2026.pdfMay 25Secretaria de Vendas52.6 KBShared",
+      "Tabela de Vendas Flores de Maio - Maio 2026.pdfMay 25Secretaria de Vendas63.5 KBShared",
+      "Tabela de Vendas Hortensia - Maio 2026.pdfMay 25Secretaria de Vendas59.1 KBShared",
+      "Tabela de Vendas Lirios do Vale - Maio 2026.pdfMay 25Secretaria de Vendas54.3 KBShared",
+      "Tabela de Vendas Bougainvillea - Maio 2026.pdfMay 25Secretaria de Vendas53.5 KBShared"
+    ],
+    "Tabelas/Pró-Lotes": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Venda - Solaris - Nov_2026.pdfNovember 23Secretaria de Vendas240 KBShared",
+      "Tabela de Venda - Experience - Nov_2026.pdfNovember 23Secretaria de Vendas452 KBShared",
+      "Tabela de Venda - Way - Nov_2026 - Promocional.pdfNovember 23Secretaria de Vendas394 KBShared",
+      "Tabela de Venda - Oceânica - Nov_2026 - Completa.pdfNovember 23Secretaria de Vendas508 KBShared",
+      "Tabela de Venda - Oceânica - Nov_2026 - Promocional.pdfNovember 23Secretaria de Vendas387 KBShared"
+    ],
+    "Tabelas/JOAMA": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas NP38 - Novembro 2026.pdfNovember 6Secretaria de Vendas315 KBShared",
+      "Tabela de Vendas Althea - Novembro 2026.pdfNovember 6Secretaria de Vendas326 KBShared"
+    ],
+    "Tabelas/Meu Crescer": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Meu Crescer Niterói - Junho 2026.pdfJune 17Secretaria de Vendas177 KBShared"
+    ],
+    "Tabelas/MRV": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas estoque geral - MRV - Março 2026.pdfMarch 17Secretaria de Vendas1.21 MBShared",
+      "Tabela de Vendas Bosque das Amendoeiras - Março 2026.pdfMarch 17Secretaria de Vendas430 KBShared",
+      "Tabela de Vendas Império do Ouro - Março 2026.pdfMarch 17Secretaria de Vendas445 KBShared",
+      "Tabela de Vendas Mar de Trindade - Março 2026.pdfMarch 17Secretaria de Vendas440 KBShared"
+    ],
+    "Tabelas/METTA": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Wind Oceânica - Outubro 2026.pdfOctober 22Secretaria de Vendas818 KBShared"
+    ],
+    "Tabelas/CHEADE": [
+      "- banner:\n  - generic: \n  - link \"OneDrive\":\n    - /url: undefined/_layouts/15/onedrive.aspx?view=1\n    - generic: OneDrive\n  - button \"Provide feedback to Microsoft\":\n    - generic: \n  - button \"Help\":\n    - generic: \n  - generic: \n  - generic: \n- menubar:\n  - menuitem \"Download\":\n    - generic: \n    - generic: Download\n  - menuitem \"Sort all items by\":\n    - generic: \n    - generic: Sort\n    - generic: \n  - menuitem \"Switch view options\":\n    - generic: \n    - generic: \n  - menuitem \"Open the details pane\":\n    - generic: \n    - generic: Details\n- list:\n  - button \"Tamiris Mendes\"\n  - text: \n  - button \"FDV\"\n  - text: \n  - button \"Comercial\"\n  - text: \n  - button \"Tabelas de Vendas\"\n  - text: \n  - heading \"CHEADE\" [level=2]:\n    - generic: CHEADE\n  - generic \"These files are stored in https://spinimoveis-my.sharepoint.com. Local laws and regulations apply.\":\n  - button:\n    - generic \"This is a shared folder.\":\n- main:\n  - tabpanel:\n    - grid \"CHEADE\"\n    - grid\n    - generic: This folder is empty\n    - img \"Empty list\"\n    - status"
+    ],
+    "Tabelas/CONVIVA": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Conviva Piratininga II - Novembro 2026.pdfNovember 18Secretaria de Vendas115 KBShared",
+      "Tabela de Vendas Conviva Itacoa - Novembro 2026.pdfNovember 11Secretaria de Vendas148 KBShared",
+      "Tabela de Vendas Conviva Charitas - Novembro 2026.pdfNovember 11Secretaria de Vendas198 KBShared",
+      "Tabela de Vendas Tresor Dior - Novembro 2026.pdfNovember 11Secretaria de Vendas161 KBShared",
+      "Tabela de Vendas Conviva Camboinhas - Novembro 2026.pdfNovember 11Secretaria de Vendas163 KBShared",
+      "Tabela de Vendas Conviva Life Camboinhas - Novembro 2026.pdfNovember 11Secretaria de Vendas303 KBShared",
+      "Tabela de Vendas Conviva Life Ingá - Novembro 2026.pdfNovember 10Secretaria de Vendas154 KBShared",
+      "Tabela de Vendas Brise - Novembro 2026.pdfNovember 10Secretaria de Vendas153 KBShared",
+      "Tabela de Vendas Conviva Icaraí - Novembro 2026.pdfNovember 10Secretaria de Vendas483 KBShared",
+      "Tabela de Vendas Nice Camboinhas - Novembro 2026.pdfNovember 10Secretaria de Vendas111 KBShared",
+      "Tabela de Vendas Conviva Piratininga - Outubro 2026.pdfOctober 6Secretaria de Vendas151 KBShared"
+    ],
+    "Tabelas/TEGRA": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Claris - Novembro 2026.pdfNovember 11Secretaria de Vendas1.66 MBShared",
+      "Tabela de Vendas Gaea - Novembro 2026.pdfNovember 11Secretaria de Vendas1.88 MBShared",
+      "Tabela de Vendas Península Gran Thai - Novembro 2026.pdfNovember 11Secretaria de Vendas1.37 MBShared",
+      "Tabela de Vendas Península Singular - Novembro 2026.pdfNovember 11Secretaria de Vendas1.18 MBShared",
+      "Tabela de Vendas Kronos By Tegra - Novembro 2026.pdfNovember 11Secretaria de Vendas445 KBShared",
+      "Tabela de Vendas Flua permutante - Janeiro 2026.pdfJanuary 22Secretaria de Vendas69.0 KBShared"
+    ],
+    "Tabelas/TECCONSTRU": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Viva Búzios 2 - Novembro 2026.pdfNovember 3Secretaria de Vendas493 KBShared",
+      "Tabela de Vendas Orla Bardot - Novembro 2026.pdfNovember 3Secretaria de Vendas163 KBShared",
+      "Tabela de Vendas DaVinci - Novembro 2026.pdfNovember 3Secretaria de Vendas462 KBShared",
+      "Tabela de Vendas Trópico Camboinhas - Novembro 2026 (1).pdfNovember 3Secretaria de Vendas316 KBShared"
+    ],
+    "Tabelas/SOTER": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Venda - Pulse - Nov_2026.pdfNovember 23Secretaria de Vendas276 KBShared",
+      "Tabela de Venda - Origem - Nov_2026.pdfNovember 23Secretaria de Vendas622 KBShared",
+      "Tabela de Venda - The Grove - Nov_2026.pdfNovember 23Secretaria de Vendas369 KBShared",
+      "Tabela de Venda - Ion Icarai - Nov_2026.pdfNovember 23Secretaria de Vendas583 KBShared",
+      "Tabela de Venda - Clarice - Nov_2026.pdfNovember 23Secretaria de Vendas240 KBShared",
+      "Tabela de Venda - Maestro - Nov_2026.pdfNovember 23Secretaria de Vendas424 KBShared",
+      "Tabela de Vendas Attrium Icaraí - Outubro 2026.pdfOctober 8Secretaria de Vendas548 KBShared",
+      "Tabela de Vendas Visi - Julho 2026.pdfJuly 7Secretaria de Vendas558 KBShared"
+    ],
+    "Tabelas/RDR": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Soul Fonseca - Novembro 2026.pdfNovember 5Secretaria de Vendas257 KBShared",
+      "Tabela de Vendas Sun In - Novembro 2026.pdfNovember 5Secretaria de Vendas255 KBShared"
+    ],
+    "Tabelas/RAMABE": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Maren By RAMABE - Novembro 2026.pdfNovember 5Secretaria de Vendas643 KBShared"
+    ],
+    "Tabelas/PROART": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Sunset - Novembro 2026.pdfNovember 6Secretaria de Vendas289 KBShared",
+      "Tabela de Vendas Nirvana - Novembro 2026.pdfNovember 6Secretaria de Vendas251 KBShared",
+      "Tabela de Vendas Up Icaraí - Novembro 2026.pdfNovember 6Secretaria de Vendas246 KBShared",
+      "Tabela de Vendas Jardim dos Manacás - Novembro 2026.pdfNovember 6Secretaria de Vendas326 KBShared",
+      "Tabela de Vendas Soma - Novembro 2026.pdfNovember 6Secretaria de Vendas586 KBShared",
+      "Tabela de Vendas Stage - Financiamento - Novembro 2026.pdfNovember 6Secretaria de Vendas367 KBShared",
+      "Tabela de Vendas Stage - 100% na Obra - Novembro 2026.pdfNovember 6Secretaria de Vendas366 KBShared"
+    ],
+    "Tabelas/PINTO DE ALMEIDA": [
+      "- banner:\n  - generic: \n  - link \"OneDrive\":\n    - /url: undefined/_layouts/15/onedrive.aspx?view=1\n    - generic: OneDrive\n  - button \"Provide feedback to Microsoft\":\n    - generic: \n  - button \"Help\":\n    - generic: \n  - generic: \n  - generic: \n- menubar:\n  - menuitem \"Download\":\n    - generic: \n    - generic: Download\n  - menuitem \"Sort all items by\":\n    - generic: \n    - generic: Sort\n    - generic: \n  - menuitem \"Switch view options\":\n    - generic: \n    - generic: \n  - menuitem \"Open the details pane\":\n    - generic: \n    - generic: Details\n- list:\n  - button \"Tamiris Mendes\"\n  - text: \n  - button \"FDV\"\n  - text: \n  - button \"Comercial\"\n  - text: \n  - button \"Tabelas de Vendas\"\n  - text: \n  - heading \"PINTO DE ALMEIDA\" [level=2]:\n    - generic: PINTO DE ALMEIDA\n  - generic \"These files are stored in https://spinimoveis-my.sharepoint.com. Local laws and regulations apply.\":\n  - button:\n    - generic \"This is a shared folder.\":\n- main:\n  - tabpanel:\n    - grid \"PINTO DE ALMEIDA\"\n    - grid\n    - generic: This folder is empty\n    - img \"Empty list\"\n    - status"
+    ],
+    "Tabelas/NOVOLAR": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Green Life - Agosto 2026.pdfAugust 20Secretaria de Vendas937 KBShared",
+      "Simulador Novolar Green Life Torre 3 - Março 26.xlsxApril 24Patricia Porto138 KBShared",
+      "Simulador Novolar Green Life Torre 4 - Março 26.xlsxMarch 11Secretaria de Vendas139 KBShared",
+      "Simulador Novolar Green Life 1 e 2  Março 26 (2).xlsxMarch 11Secretaria de Vendas168 KBShared"
+    ],
+    "Tabelas/LRM": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Scenarium - Outubro 2026.pdfOctober 16Secretaria de Vendas290 KBShared",
+      "Tabela de Vendas Solo - Outubro 2026.pdfOctober 8Secretaria de Vendas306 KBShared",
+      "Tabela de Vendas Calle Sardegna - Julho 2026.pdfJuly 6Secretaria de Vendas288 KBShared"
+    ],
+    "Tabelas/JPR": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Uni Home Studio - Novembro 2026 (2).pdfNovember 13Secretaria de Vendas67.7 KBShared"
+    ],
+    "Tabelas/JOÃO FORTES": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Terramarine - Novembro 2026.pdfNovember 5Secretaria de Vendas467 KBShared"
+    ],
+    "Tabelas/ITAUBA": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Triunfo - Novembro 2026.pdfNovember 5Secretaria de Vendas319 KBShared",
+      "Tabela de Vendas Marina - Novembro 2026 (2).pdfNovember 5Secretaria de Vendas263 KBShared",
+      "Tabela de Vendas Serena - Novembro 2026 (3).pdfNovember 5Secretaria de Vendas268 KBShared",
+      "Tabela de Vendas Business - Novembro 2026.pdfNovember 5Secretaria de Vendas167 KBShared"
+    ],
+    "Tabelas/HABITARE": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Lazuli - Novembro 2026 (2).pdf4 days agoSecretaria de Vendas398 KBShared",
+      "Tabela de Vendas Sou Mais Charitas - Novembro 2026.pdf4 days agoSecretaria de Vendas350 KBShared",
+      "Tabela de Vendas Sou Mais Wellness Charitas - Novembro 2026.pdf4 days agoSecretaria de Vendas298 KBShared",
+      "Tabela de Vendas Sou Mais Itacoá - Novembro 2026.pdf4 days agoSecretaria de Vendas168 KBShared",
+      "Tabela de Vendas Sou Mais Icaraí - Novembro 2026.pdf4 days agoSecretaria de Vendas504 KBShared"
+    ],
+    "Tabelas/FERNANDES MACIEL": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Duetto - Diretor Vinicius - Dezembro 2026.pdfAbout an hour agoSecretaria de Vendas179 KBShared",
+      "Tabela de Vendas SD 40 - Diretor Vinicius - Dezembro 2026.pdfAbout an hour agoSecretaria de Vendas179 KBShared",
+      "Tabela de Vendas Arend - Dezembro 2026.pdfYesterday at 12:34 PMSecretaria de Vendas1.80 MBShared",
+      "Tabela de Vendas Duetto - Dezembro 2026.pdfYesterday at 12:29 PMSecretaria de Vendas1.07 MBShared",
+      "Tabela de Vendas Fazenda Fillomena - VR2 - Dezembro 2026.pdfYesterday at 12:26 PMSecretaria de Vendas2.09 MBShared",
+      "Tabela de Vendas SD40 - Dezembro 2026.pdfYesterday at 12:23 PMSecretaria de Vendas473 KBShared",
+      "Tabela de Vendas Íle - Dezembro 2026.pdfYesterday at 12:04 PMSecretaria de Vendas1.83 MBShared"
+    ],
+    "Tabelas/ELVAS": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Reserva São Francisco - Novembro 2026.pdfNovember 5Secretaria de Vendas653 KBShared",
+      "Tabela de Vendas Upside Charitas - Novembro 2026.pdfNovember 5Secretaria de Vendas478 KBShared",
+      "Tabela de Vendas Maris - Novembro 2026.pdfNovember 5Secretaria de Vendas558 KBShared",
+      "Tabela de Vendas Neo Design - Novembro 2026.pdfNovember 5Secretaria de Vendas481 KBShared"
+    ],
+    "Tabelas/CURY": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas RB220 Financiada - Novembro 2026.pdf2 hours agoSecretaria de Vendas181 KBShared",
+      "Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf2 hours agoSecretaria de Vendas876 KBShared",
+      "Tabela de Vendas Caminhos da Guanabara Financiada Repasse Imediato - Novembro 2026.pdf2 hours agoSecretaria de Vendas545 KBShared",
+      "Tabela de Vendas The Pier Financiada Repasse Imediato - Novembro 2026.pdf2 hours agoSecretaria de Vendas236 KBShared"
+    ],
+    "Tabelas/CEU": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Venda - Bäume - Dezembro_26.pdfAbout an hour agoSecretaria de Vendas314 KBShared",
+      "Tabela de Venda - 141 Living - Dezembro_26.pdfAbout an hour agoSecretaria de Vendas315 KBShared",
+      "Tabela de Venda - Maria Maria - Dezembro_26.pdfAbout an hour agoSecretaria de Vendas341 KBShared",
+      "Tabela de Venda - Tao - Dezembro_26.pdfAbout an hour agoSecretaria de Vendas562 KBShared",
+      "Tabela de Venda - Nomad - Dezembro_26.pdfAbout an hour agoSecretaria de Vendas316 KBShared",
+      "Tabela de Vendas 141 Living (Permutante) - Junho 2026.pdfJune 26Secretaria de Vendas61.0 KBShared"
+    ],
+    "Tabelas/BACOS": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Tabela de Vendas Singular - Novembro 2026.pdfNovember 23Secretaria de Vendas229 KBShared",
+      "Tabela de Vendas Seven Avenue - Novembro 2026.pdfNovember 18Secretaria de Vendas133 KBShared",
+      "Tabela de Vendas Style - Outubro 2026.pdfOctober 22Secretaria de Vendas151 KBShared",
+      "Tabela de Vendas  Oka Icarai - Outubro 2026.pdfOctober 16Secretaria de Vendas175 KBShared",
+      "Tabela de Venda PEBE 74 - Outubro 2026.pdfOctober 16Secretaria de Vendas183 KBShared",
+      "Tabela de Vendas Oka São Francisco - Junho 2026.pdfJune 17Secretaria de Vendas321 KBShared"
+    ],
+    "Books/EMCCAMP": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Orla GuanabaraNovember 3Alicia Mendonça1 itemShared"
+    ],
+    "Books/Krion": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "BOOK TÉCNICO Maris_Spin.pdfJuly 16Alicia Mendonça65.9 MBShared"
+    ],
+    "Books/Nexis": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Spin_295A_BOOK_M48_DIGITAL_RED.pdfApril 10Alicia Mendonça67.7 MBShared"
+    ],
+    "Books/VL Construtora": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Mare Blu.pdfFebruary 22, 2024Larine  Gomes Barboza19.1 MBShared"
+    ],
+    "Books/Soter": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "ClariceMarch 16Fabson Cabral7 itemsShared",
+      "The Grove Spin - Book.pdfAugust 12Alicia Mendonça38.9 MBShared",
+      "Clarice_Book Spin.pdfMarch 16Alicia Mendonça15.1 MBShared",
+      "Pulse by Soter - Book.pdfNovember 19, 2025Alicia Mendonça32.8 MBShared",
+      "SPIN Origem - Minibook.pdfAugust 14, 2025Larine  Gomes Barboza66.0 MBShared",
+      "Book Maestro.pdfMarch 14, 2025Larine  Gomes Barboza56.0 MBSharedJulia Bandeira shared this fileAug 3",
+      "Book Íon Icaraí.pdfAugust 22, 2024Larine  Gomes Barboza33.6 MBShared",
+      "Book The Edge.pdfMarch 14, 2024Larine  Gomes Barboza19.2 MBShared",
+      "Attrium Icaraí - Minibook_compressed.pdfFebruary 22, 2024Larine  Gomes Barboza28.1 MBShared",
+      "Attrium Icaraí - Minibook.pdfFebruary 22, 2024Larine  Gomes Barboza45.9 MBShared",
+      "Book Mediterraneo SPIN.pdfFebruary 22, 2024Larine  Gomes Barboza4.36 MBShared",
+      "Book MUD 333.pdfFebruary 22, 2024Larine  Gomes Barboza14.2 MBShared",
+      "Apresentação Tarsila final.pdfFebruary 22, 2024Larine  Gomes Barboza19.0 MBShared"
+    ],
+    "Books/Tecconstru": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Trópico Camboinhas.pdfOctober 24, 2024Larine  Gomes Barboza115 MBShared"
+    ],
+    "Books/Tegra": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Digital Flua.pdfFebruary 22, 2024Larine  Gomes Barboza10.3 MBShared",
+      "Book Home Boutique.pdfFebruary 22, 2024Larine  Gomes Barboza4.61 MBShared"
+    ],
+    "Books/Tresor": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "União ContruçõesAugust 11Raffael Cupello1 itemShared",
+      "Spin - Nice - Conviva.pdfOctober 23, 2025Alicia Mendonça80.0 MBShared",
+      "Spin - Nice - Book - 2.pdfOctober 17, 2025Alicia Mendonça22.8 MBShared",
+      "Book provisório Nice Trésor.pdfJuly 21, 2025Larine  Gomes Barboza21.0 MBShared",
+      "BooK Digital Tresor Dior.pdfJanuary 23, 2025Larine  Gomes Barboza231 MBShared"
+    ],
+    "Books/JPR": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "SPIN Book - CASCAIS - Estrada Fróes.pdfDecember 28, 2024Alicia Mendonça262 MBShared",
+      "SPIN BOOK DIGITAL UNI HOME STUDIOS - JPR_21.06.pdfFebruary 22, 2024Larine  Gomes Barboza96.1 MBShared",
+      "BOOK UNIHOME SPIN.pdfFebruary 22, 2024Larine  Gomes Barboza23.5 MBShared"
+    ],
+    "Books/LRM": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Spin Digital_Solo_LRM_1920_x_1080px[1].pdfSeptember 24Alicia Mendonça26.0 MBShared",
+      "SPIN BOOK DIGITAL SCENARIUM PIRATININGA.pdfFebruary 22, 2024Larine  Gomes Barboza26.8 MBShared",
+      "Book Calle Sardegna SPIN.pdfFebruary 22, 2024Larine  Gomes Barboza7.80 MBSharedAlicia Mendonça shared with Larine  Gomes BarbozaJun 10"
+    ],
+    "Books/Medeiros": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "SPIN Apresentação_Book Jardim Itacoa.pdfJuly 2, 2025Alicia Mendonça12.3 MBShared",
+      "Book - TRE AMICI_Final_compressed.pdfFebruary 22, 2024Larine  Gomes Barboza11.5 MBShared"
+    ],
+    "Books/Metta": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "WIND PIRATININGA BOOK.pdfSeptember 8, 2025Larine  Gomes Barboza11.6 MBShared",
+      "SPIN WIND OCEÂNICA_BOOK- VS 2.pdfAugust 13, 2025Larine  Gomes Barboza17.1 MBShared",
+      "SPIN WIND OCEÂNICA_BOOK-D.pdfAugust 7, 2025Larine  Gomes Barboza17.4 MBShared",
+      "Book Wind Itacoatiara.pdfFebruary 22, 2024Larine  Gomes Barboza9.43 MBShared"
+    ],
+    "Books/Mhor": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Bettina SPIN.pdfFebruary 22, 2024Larine  Gomes Barboza10.0 MBShared"
+    ],
+    "Books/MRC": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "SPIN 115 Tapuias - Book Digital.pdfMay 19, 2025Larine  Gomes Barboza17.9 MBShared"
+    ],
+    "Books/Novolar": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Green Life.pdfJune 19, 2024Larine  Gomes Barboza23.6 MBShared"
+    ],
+    "Books/PA5": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book_Monier_PA5_vFinal 2.pdfApril 14Larine  Gomes Barboza9.37 MBShared",
+      "Pré-Lançamento _ Monier _ PA5 Empreendimentos Spin.pdfJanuary 9Alicia Mendonça50.6 MBSharedPatrícia Guimarães shared with Patrícia GuimarãesJan 14",
+      "SPIN Gael Book_V25.pdfAugust 4, 2025Larine  Gomes Barboza53.5 MBShared"
+    ],
+    "Books/Proart": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Soma-SpinBookDigital.pdfMay 27Alicia Mendonça48.6 MBSharedAlexandre Dias shared this fileJun 23",
+      "Book STAGE.pdfSeptember 30, 2025Tamiris Mendes8.28 MBShared",
+      "Mini Book Provisório - Stage.pdfSeptember 24, 2025Alicia Mendonça5.03 MBShared",
+      "Book digital Up Icaraí.pdfSeptember 8, 2025Larine  Gomes Barboza2.69 MBShared",
+      "Book digital Jardim dos Manacás.pdfSeptember 26, 2024Larine  Gomes Barboza50.7 MBShared",
+      "Book Nirvana.pdfFebruary 22, 2024Larine  Gomes Barboza17.2 MBShared",
+      "BOOK SUNSET.pdfFebruary 22, 2024Larine  Gomes Barboza12.8 MBShared"
+    ],
+    "Books/Pró-lotes": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "SPIN Apresentação Ocêanica Green Club Prolotes.pdfApril 30, 2025Larine  Gomes Barboza13.6 MBShared"
+    ],
+    "Books/RAMABE": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Maren - Digital.pdfFebruary 11, 2025Larine  Gomes Barboza34.1 MBSharedCaroline Rodrigues shared this fileSep 24",
+      "Book Vila Santo Antônio SPIN.pdfFebruary 22, 2024Larine  Gomes Barboza7.68 MBShared",
+      "Book FINAL Viña Del Mar.pdfFebruary 22, 2024Larine  Gomes Barboza2.73 MBShared"
+    ],
+    "Books/RDR": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Soul Fonseca.pdfSeptember 8, 2025Larine  Gomes Barboza2.70 MBShared",
+      "Book SUN IN.pdfMay 21, 2025Larine  Gomes Barboza13.1 MBShared"
+    ],
+    "Books/RJ Engenharia": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Lothus Residence - Spin Book de Vendas.pdfNovember 19Alicia Mendonça62.7 MBShared",
+      "Helianthus - book Spin.pdfJune 23Alicia Mendonça41.5 MBShared",
+      "Spin_Book Dahlia Residence.pdfFebruary 27Alicia Mendonça64.5 MBShared",
+      "Book Dahlia Residence.pdfFebruary 27Larine  Gomes Barboza312 MBShared",
+      "Book - Giardino Di Verona - online.pdfOctober 24, 2025Alicia Mendonça20.2 MBShared",
+      "Book digital DIANTHUS.pdfSeptember 8, 2025Larine  Gomes Barboza3.16 MBShared"
+    ],
+    "Books/Itauba": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Spin Book SERENA - Itaúba.pdfJanuary 30Alicia Mendonça80.2 MBShared",
+      "Book Triunfo SPIN.pdfSeptember 5, 2025Larine  Gomes Barboza2.40 MBShared",
+      "Book RAVELLO Residenziale - ITAÚBA-Reduzido.pdfSeptember 5, 2025Larine  Gomes Barboza7.44 MBShared",
+      "Book Marina.pdfFebruary 22, 2024Larine  Gomes Barboza4.62 MBShared"
+    ],
+    "Books/Joama": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Spin_NP38-EBook - Final.pdfMarch 13Alicia Mendonça70.2 MBSharedFernando Jandi shared this fileApr 1",
+      "Spin_Book Althea 10.03 LOW.pdfMarch 13Alicia Mendonça223 MBShared"
+    ],
+    "Books/João Fortes": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Convenção Terramarine - SPIN.pdfOctober 4, 2024Larine  Gomes Barboza14.8 MBShared"
+    ],
+    "Books/Habitare": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book LAZULI.pdfSeptember 15Alicia Mendonça191 MBSharedCaroline Rodrigues shared this fileSep 24",
+      "Ficha_de_Interesse_Lazuli_Spin.pdfSeptember 9Secretaria de Vendas109 KBShared",
+      "Spin_book - sou+ wellness charitas.pdfSeptember 18, 2025Alicia Mendonça94.1 MBShared",
+      "SPIN Book de Vendas_Sou Itacoa.pdfJuly 3, 2025Larine  Gomes Barboza144 MBSharedRogerio Cunha shared this fileFeb 22",
+      "SPIN Book de Vendas_Sou+ Charitas.pdfOctober 18, 2024Larine  Gomes Barboza131 MBShared",
+      "Sou Mais+Icarai.pdfFebruary 22, 2024Larine  Gomes Barboza11.0 MBShared"
+    ],
+    "Books/Fernandes Maciel": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book ÍLE.pdfAugust 26Alicia Mendonça29.0 MBShared",
+      "AREND Residencial book.pdfJune 3, 2025Larine  Gomes Barboza50.5 MBShared",
+      "Book SD40.pdfFebruary 22, 2024Larine  Gomes Barboza25.8 MBShared",
+      "Book Duetto.pdfFebruary 22, 2024Larine  Gomes Barboza4.02 MBShared"
+    ],
+    "Books/GPCON": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "BOOK GREEN OPEN.pdfOctober 10, 2025Alicia Mendonça105 MBShared",
+      "BOOK OPEN SANTA ROSA.pdfFebruary 22, 2024Larine  Gomes Barboza572 KBShared"
+    ],
+    "Books/Falves": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Spin_Book - Trend - Digital-3.pdfMay 12Alicia Mendonça34.1 MBShared",
+      "Namas SmartLiving.pdfSeptember 5, 2025Larine  Gomes Barboza20.5 MBShared",
+      "Apresentação - Pré-Lançamento MOK.pdfFebruary 19, 2025Larine  Gomes Barboza99.1 MBShared",
+      "SPIN Book - CASCAIS - Estrada Fróes.pdfDecember 28, 2024Alicia Mendonça262 MBShared",
+      "Book MB Loft SPIN.pdfFebruary 22, 2024Larine  Gomes Barboza15.9 MBShared"
+    ],
+    "Books/Equipe": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Vila Gaudi.pdfFebruary 22, 2024Larine  Gomes Barboza10.2 MBShared"
+    ],
+    "Books/CYCOHRP Engenharia": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Alto do Ingá.pdfFebruary 22, 2024Larine  Gomes Barboza20.6 MBShared"
+    ],
+    "Books/Direcional": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Conquista Oceânica.pdfSeptember 5, 2025Larine  Gomes Barboza8.53 MBShared"
+    ],
+    "Books/Elvas": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Reserva São Francisco Elvas.pdfMarch 13Alicia Mendonça449 MBShared",
+      "SPIN Mini Book Corretor_Upside Charitas.pdfMay 15, 2025Larine  Gomes Barboza22.3 MBShared",
+      "SPIN Book_Upside Charitas.pdfMay 15, 2025Larine  Gomes Barboza87.1 MBShared",
+      "SPIN Book Digital_Neo Design Icaraí.pdfNovember 8, 2024Larine  Gomes Barboza22.9 MBSharedLuis Pimentel shared this fileAug 18"
+    ],
+    "Books/Crescer": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Bosque Residence.pdfFebruary 12, 2025Larine  Gomes Barboza9.29 MBShared"
+    ],
+    "Books/Cury": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Spin_Book_Digital_Orla_Central_V4.pdfApril 30Alicia Mendonça37.4 MBSharedCaroline Rodrigues shared this fileSep 24",
+      "Orla Central Clientes_Spin.pdfApril 30Alicia Mendonça64.4 MBShared",
+      "RIO BRANCO 220.pdfSeptember 5, 2025Larine  Gomes Barboza13.3 MBShared",
+      "Book Digital Caminhos da Guanabara.pdfApril 3, 2025Larine  Gomes Barboza49.5 MBSharedMurilo Rodrigues shared this fileAug 23",
+      "ThePier_BookDigital SPIN.pdfSeptember 6, 2024Larine  Gomes Barboza56.4 MBShared",
+      "Flow Santa Rosa SPIN Prévia.pdfFebruary 22, 2024Alicia Mendonça5.72 MBShared"
+    ],
+    "Books/CAC": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Acqua SPIN.pdfMarch 14, 2024Larine  Gomes Barboza15.1 MBShared"
+    ],
+    "Books/CEU": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Spin_BOOK-BAUME-DIGITAL.pdfNovember 4Alicia Mendonça108 MBShared",
+      "Book Spin Mobile - Maria Maria.pdfJuly 2Alicia Mendonça18.5 MBShared",
+      "Book Spin PC - Maria Maria.pdfJuly 2Alicia Mendonça18.6 MBShared",
+      "Book Nomad.pdfApril 28Larine  Gomes Barboza215 MBShared",
+      "Spin - Book - Tao.pdfNovember 12, 2025Alicia Mendonça15.3 MBShared",
+      "ficha técnica NOMAD.pdfOctober 23, 2025Alicia Mendonça302 KBShared",
+      "BOOK Mobile TAO.pdfMarch 24, 2025Larine  Gomes Barboza3.37 MBShared",
+      "TAO book horizontal.pdfJanuary 30, 2025Larine  Gomes Barboza11.2 MBShared",
+      "BOOK IT CAMBOINHAS (1).pdfFebruary 22, 2024Larine  Gomes Barboza17.1 MBShared",
+      "Book 141.pdfFebruary 22, 2024Larine  Gomes Barboza23.9 MBShared"
+    ],
+    "Books/Cheade": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "SPIN In Icaraí Book VS 1.pdfOctober 16, 2024Larine  Gomes Barboza36.1 MBSharedAndre Luis Vieira Nazareth shared with Claudio MartinsOct 26"
+    ],
+    "Books/Conviva": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book Nice - Digital Spin.pdfJuly 21Alicia Mendonça78.9 MBShared",
+      "Spin_Book Provisório - Conviva Itacoa - Antecipe-se ao lançamento.pdfMay 19Alicia Mendonça47.8 MBShared",
+      "Book Conviva Charitas.pdfApril 24Larine  Gomes Barboza53.9 MBShared",
+      "Spin Book - Conviva Icarai - Antecipe-se ao lançamento.pdfApril 8Alicia Mendonça39.7 MBShared",
+      "Brise by Conviva.pdfFebruary 27, 2025Larine  Gomes Barboza24.0 MBShared",
+      "Conviva Camboinhas Life.pdfJanuary 20, 2025Larine  Gomes Barboza175 MBShared",
+      "Conviva Life Ingá finalizado.pdfJanuary 20, 2025Larine  Gomes Barboza167 MBShared",
+      "Book Conviva Camboinhas_ver4.pdfJanuary 13, 2025Larine  Gomes Barboza161 MBShared"
+    ],
+    "Books/Anasa": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book_Fazenda Fillomena SPIN.pdfJanuary 25, 2024Larine  Gomes Barboza56.2 MBShared"
+    ],
+    "Books/Bacos": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Book _ Singular _ BacosSignature _Spin.pdfSeptember 3Alicia Mendonça116 MBSharedAlexandre Dias shared this fileSep 13",
+      "Book _ PEBÊ 74 _ Bacos Signature.pdfApril 29Alicia Mendonça56.1 MBShared",
+      "Book Style.pdfSeptember 1, 2025Larine  Gomes Barboza38.9 MBShared",
+      "OKA STUDIOS ICARAÍ - BOOK.pdfJune 25, 2025Larine  Gomes Barboza52.9 MBShared",
+      "OKA STUDIOS RESIDENCIAIS BOOK SPIN.pdfMarch 28, 2024Larine  Gomes Barboza62.8 MBShared"
+    ],
+    "Books/4MX": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "SPIN JARDIN DI GRAZIELLE - BOOK DIGITAL - Wide.pdfJuly 21, 2025Larine  Gomes Barboza186 MBShared"
+    ],
+    "Books/EMCCAMP/Orla Guanabara": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "Spin_BOOK ORLA GUANABARA - DIGITAL.pdfNovember 3Alicia Mendonça31.8 MBShared"
+    ],
+    "Books/Soter/Clarice": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "20260317_010744000_iOS.MP4March 16Fabson Cabral78.2 MBShared",
+      "Clarice_Book Spin.pdfMarch 16Fabson Cabral15.1 MBShared",
+      "Apresentação de Plantas - 3 quartos.pdfMarch 16Fabson Cabral2.20 MBShared",
+      "Apresentação de Plantas - Coberturas.pdfMarch 16Fabson Cabral2.22 MBShared",
+      "Clarice - Linha de valores.pdfMarch 16Fabson Cabral691 KBShared",
+      "Clarice - Ficha técnica.pdfMarch 16Fabson Cabral1.56 MBShared",
+      "Apresentação de plantas - 2 quartos.pdfMarch 16Fabson Cabral2.00 MBShared"
+    ],
+    "Books/Tresor/União Contruções": [
+      "NameModified(UTC-08:00) Pacific Time (US and Canada)Modified ByFile sizeSharingActivity",
+      "BOOK LAZULI.pdfFebruary 22, 2024Larine  Gomes Barboza42.1 MBShared"
+    ]
+  }
+}
