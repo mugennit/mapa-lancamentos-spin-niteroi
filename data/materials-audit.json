@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-23",
+  "checkedAt": "2026-12-02",
   "entrypoint": "https://linktr.ee/corretorSPIN",
-  "status": "partial",
+  "status": "complete",
   "scope": {
     "tableFolders": 42,
-    "tableSourceFiles": 143,
+    "tableSourceFiles": 142,
     "bookRootFolders": 41,
     "bookSubfolders": 3,
     "bookSourceFiles": 134,
@@ -16,42 +16,38 @@
     "mapEligibleProjects": 84
   },
   "validation": {
-    "tableComparison": "All 143 source table PDFs unchanged by CRC/SHA-256.",
-    "identicalTables": 143,
-    "differentTables": 0,
+    "tableComparison": "All 142 source table PDFs downloaded and read; 42 changed versions since 23/11 were reviewed.",
+    "identicalTables": 137,
+    "differentTables": 5,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 83,
-    "bookComparison": "All 134 Book-folder files unchanged by CRC/SHA-256.",
+    "bookComparison": "All 134 Book-folder files were downloaded and CRC/SHA-256 verified; all hashes match 23/11.",
     "newUncataloguedNiteroiProjects": [],
-    "newTables": 0,
-    "bookContentReport": "data/books-content-comparison-2026-11-23.json",
+    "newTables": 5,
+    "bookContentReport": "data/books-content-comparison-2026-12-02.json",
     "bookNormalizationReport": "data/books-normalization-verification-2026-11-05.json",
     "pendingBookReplacements": 0,
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-11-23",
-      "baseline": "2026-11-22",
-      "tableFilesIdenticalSha256": 143,
-      "tableFilesAdded": 0,
-      "tableFilesRemoved": 0,
-      "sourceTableVersionReplacements": 0,
-      "catalogTablesUpdated": 0,
+      "date": "2026-12-02",
+      "baseline": "2026-12-01",
+      "tableFilesIdenticalSha256": 137,
+      "tableFilesAdded": 5,
+      "tableFilesRemoved": 5,
+      "sourceTableVersionReplacements": 5,
+      "catalogTablesUpdated": 27,
       "bookFilesIdenticalSha256": 134,
       "bookFilesAdded": 0,
       "bookFilesUnverified": 0,
-      "sourceModificationMetadataChanges": 0,
-      "retiredCatalogTables": 0,
-      "allReferencedUniqueFilesWithPublicReader": 223,
       "newOfficialBooks": 0,
       "ownerSuppliedBooksPreserved": 1,
-      "ownerProvidedExactPointsIncorporated": 0,
-      "supplementalOrlaStatus": "complete"
+      "ownerProvidedExactPointsIncorporated": 0
     },
-    "sourceTableVersionReplacements": 0,
-    "catalogTablesUpdated": 0,
+    "sourceTableVersionReplacements": 27,
+    "catalogTablesUpdated": 27,
     "catalogValidityMetadataCorrections": [],
-    "commercialValidityReview": "data/table-commercial-review-2026-11-23.json",
+    "commercialValidityReview": "data/table-commercial-review-2026-12-02.json",
     "driveFoldersWithSupplementaryBooks": 1,
     "historicalBookNormalizationReport": "data/books-normalization-verification-2026-10-16.json",
     "catalogProjectsAdded": [],
@@ -193,6 +189,18 @@
       "action": "added-first-confirmed-table",
       "url": "https://drive.google.com/file/d/1DfYPtTSe3lNyJpz7g_qWKwM5zHfbQS1J/view?usp=drivesdk",
       "sourceSha256": "9bcb5229781ac4cc314111f353d28586858b896303da7d68e406b34309231825"
+    },
+    {
+      "id": "sou-icarai",
+      "fileNameMonth": "Novembro 2026",
+      "commercialDate": "Junho 2026",
+      "evidence": "Cabeçalho do PDF: TABELA JUNHO/2026."
+    },
+    {
+      "id": "sou-charitas",
+      "fileNameMonth": "Novembro 2026",
+      "commercialDate": "Agosto 2026",
+      "evidence": "Cabeçalho do PDF: TABELA: AGOSTO 2026."
     }
   ],
   "exceptions": [
@@ -1001,24 +1009,20 @@
       "commercialDate": null
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-01",
-  "lastTablesUpdatedAt": "2026-12-01",
-  "lastBooksComparedAt": "2026-11-23",
-  "lastTablesInventoryCheckedAt": "2026-12-01",
-  "lastFullSourceAuditAt": "2026-11-23",
-  "lastTablesComparedAt": "2026-12-01",
-  "sourceAuditReport": "data/source-audit-2026-11-23.json",
+  "lastInventoryCheckedAt": "2026-12-02",
+  "lastTablesUpdatedAt": "2026-12-02",
+  "lastBooksComparedAt": "2026-12-02",
+  "lastTablesInventoryCheckedAt": "2026-12-02",
+  "lastFullSourceAuditAt": "2026-12-02",
+  "lastTablesComparedAt": "2026-12-02",
+  "sourceAuditReport": "data/materials-audit.json",
   "lastCoordinatesUpdatedAt": "2026-11-23",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
-  "lastCatalogMetadataUpdatedAt": "2026-11-20",
+  "lastCatalogMetadataUpdatedAt": "2026-12-02",
   "lastBooksUpdatedAt": "2026-11-20",
-  "primarySourcesStatus": "partial",
-  "lastPrimarySourceAuditAt": "2026-11-23",
-  "limitations": [
-    "Inventário completo das duas pastas conferido em 01/12/2026. Comparação binária das 142 tabelas concluída: 105 idênticas e 37 diferentes da auditoria anterior.",
-    "Cinco tabelas CEU lidas integralmente, substituídas no Drive, baixadas novamente e verificadas por SHA-256. As outras 32 diferenças de arquivos ainda precisam de reconciliação e atualização.",
-    "Inventário dos 134 arquivos de Books conferido; download em lote não foi entregue pelo navegador e a comparação binária dos books continua pendente. Nenhuma nova aprovação de book foi registrada."
-  ],
+  "primarySourcesStatus": "complete",
+  "lastPrimarySourceAuditAt": "2026-12-02",
+  "limitations": [],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
     "projectId": "lothus-residence",
@@ -1028,25 +1032,19 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-01",
-    "status": "partial",
+    "date": "2026-12-02",
+    "status": "complete",
     "tableFolders": 42,
     "tableFiles": 142,
-    "identicalTableFiles": 105,
-    "differentTableFiles": 37,
-    "catalogTablesUpdated": [
-      "baume",
-      "tao",
-      "141-living",
-      "nomad",
-      "maria-maria"
-    ],
-    "pendingChangedTableFiles": 32,
+    "identicalTableFilesVs2026-12-01": 137,
+    "replacedTableFilesVs2026-12-01": 5,
+    "catalogTablesUpdated": 27,
+    "pendingChangedTableFiles": 0,
     "bookRootFolders": 41,
     "bookSubfolders": 3,
     "bookFilesListed": 134,
-    "bookBinaryComparison": "pending",
+    "bookBinaryComparison": "complete; 134 identical SHA-256 vs 2026-11-23",
     "driveMapFoldersChecked": 84,
-    "lastFullAuditAt": "2026-11-23"
+    "lastFullAuditAt": "2026-12-02"
   }
 }

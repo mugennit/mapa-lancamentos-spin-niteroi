@@ -1,0 +1,249 @@
+{
+  "checkedAt": "2026-12-02",
+  "status": "complete",
+  "files": [
+    {
+      "id": "the-pier",
+      "fileId": "1FhhAzbumTNXtc8K8JK1_4-iyFLS1DPbO",
+      "name": "Tabela de Vendas The Pier Financiada Repasse Imediato - Novembro 2026.pdf",
+      "bytes": 241656,
+      "sha256": "78537292e1d7f48887036c5833d9a3aa91343743fd7a678f33d4518c1613b9ee",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "orla-central",
+      "fileId": "16UdfuWAiS5vtXPQXxH6pgO-HikaX6Hy-",
+      "name": "Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf",
+      "bytes": 897492,
+      "sha256": "b6474fffa94d682c258d1d344ceab63b06ae9d55eb2215cadc06e3b0525c1ded",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "rio-branco-220",
+      "fileId": "1OLMmbqrqJhYJwCLOfA1G3W_Qxa_9R351",
+      "name": "Tabela de Vendas RB220 Financiada - Novembro 2026.pdf",
+      "bytes": 185441,
+      "sha256": "1be56c1fbc8c0f8854b05e10f5835c30bd70ccbc02f91db38f5c414668e8329d",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "caminhos-da-guanabara",
+      "fileId": "1_wAuvbPM7QNPMyuvJxj8kbru-O4cXbf1",
+      "name": "Tabela de Vendas Caminhos da Guanabara Financiada Repasse Imediato - Novembro 2026.pdf",
+      "bytes": 557653,
+      "sha256": "22b3c246454e606ead7ff75263b1f23720bfd1da0704a290bec9f6b5aa06290c",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "sou-wellness-charitas",
+      "fileId": "1kqtlLIbqQyg2zRUtl5PdDDj8ood9y2V-",
+      "name": "Tabela de Vendas Sou Mais Wellness Charitas - Novembro 2026.pdf",
+      "bytes": 305404,
+      "sha256": "1bae4036fc2323061bf3a550faf105d4f304d6872160db1cae3f46d344af111a",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "lazuli",
+      "fileId": "1m2rHn8l9763aR_V-H5hWW3xTNcvVZK1l",
+      "name": "Tabela de Vendas Lazuli - Novembro 2026 (2).pdf",
+      "bytes": 407993,
+      "sha256": "7d1557d5a7679507cfbfffbb50632b84d534b31ec52b255e519c7bdfa099ba4a",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "sou-icarai",
+      "fileId": "1ToVWq-gwDBxpeVvIBlWAHft0NxR2ci2J",
+      "name": "Tabela de Vendas Sou Mais Icaraí - Novembro 2026.pdf",
+      "bytes": 515977,
+      "sha256": "29fda80abbaf2e9af7ce26e96638eaabdd37dcdca88087db008985b02919b9fe",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "sou-itacoa",
+      "fileId": "10q3tYjC_w7LWNUDZaggFLEEiz2dpFNjm",
+      "name": "Tabela de Vendas Sou Mais Itacoá - Novembro 2026.pdf",
+      "bytes": 171857,
+      "sha256": "8fedcad87340e3e373056240bcd1fd1b1382afd1ad14bcb9bc70b12ff1bc552a",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "sou-charitas",
+      "fileId": "1ujNZRqo7cihmcd-y3EYJQGKj-mak0ZvE",
+      "name": "Tabela de Vendas Sou Mais Charitas - Novembro 2026.pdf",
+      "bytes": 358444,
+      "sha256": "9be29e6623203c77a950ebc54aa05aaa313239a3a4d96cae85d12f97b539f3a7",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "singular",
+      "fileId": "1a4UsToYzZFQg-vDHosJO_MryfvAjbQtZ",
+      "name": "Tabela de Vendas Singular - Novembro 2026.pdf",
+      "bytes": 234339,
+      "sha256": "dbd4f47bfb379bc96e2cac8dbfbd685402125e61e00200b4b47281ccb65b1a7d",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "maestro",
+      "fileId": "1CQioh5ZWPBMWUq5Urgzjk6TXQr3o_fZY",
+      "name": "Tabela de Venda - Maestro - Nov_2026.pdf",
+      "bytes": 434423,
+      "sha256": "c69baebb635ccba9b85d432e8f46c3eb8c39768d282d5672d67eeb5260b94f86",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "the-grove",
+      "fileId": "14AW8PVp0xTFEZlvcaAifRcsFy6_t-nxm",
+      "name": "Tabela de Venda - The Grove - Nov_2026.pdf",
+      "bytes": 377998,
+      "sha256": "d0dc317fa8fc19b81636b029ff27e24392dd6004036548b60b3064c91de9d86d",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "pulse",
+      "fileId": "1nk0td9Le-6Xugu93oyet9iGWL1KgXkzw",
+      "name": "Tabela de Venda - Pulse - Nov_2026.pdf",
+      "bytes": 282940,
+      "sha256": "3ed2d136afd63667abfbc4c981abba5b4b7b0892778a045e97976c83657fa0cd",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "ion-icarai",
+      "fileId": "1HYjSrxFrYisBMyuYTrOG2mhJMJrqwTcp",
+      "name": "Tabela de Venda - Ion Icarai - Nov_2026.pdf",
+      "bytes": 597453,
+      "sha256": "8892685479c692c6a4cb49324cf1ce9b1d29beeda845260a2653a966860bd1ad",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "origem",
+      "fileId": "1X5hjk2mc6bF1mldxMxWGKFrKGboOCo8c",
+      "name": "Tabela de Venda - Origem - Nov_2026.pdf",
+      "bytes": 637294,
+      "sha256": "b1211b5518a3aa8336d0ab66675a598efbaf4d2eb4b585d3ae2b08b53966a6ab",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "clarice",
+      "fileId": "1NybBWiY1UGsJd_dFHMJIPhN_Bkl5xcNw",
+      "name": "Tabela de Venda - Clarice - Nov_2026.pdf",
+      "bytes": 246019,
+      "sha256": "0085d58b20c53cad378ea650e4768e76aa07fbfa8a91823fa6932896eede9c5d",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "giardino-di-verona",
+      "fileId": "104RhrBieqQe4z4euI1mTIkEzkH9LjdPF",
+      "name": "Tabela de Venda - Giardino di Verona - Nov_2026.pdf",
+      "bytes": 222366,
+      "sha256": "a5db9d60b7752267ab79cbf25bb56436815593fee3517113732d5ac97240e026",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "dianthus",
+      "fileId": "1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg",
+      "name": "Tabela de Venda - Dianthus - Nov_2026.pdf",
+      "bytes": 234625,
+      "sha256": "43d15dd73b113471d3c9bd269a608a696492d93f699d60d231bf1d3e0ef2f08b",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "dahlia-residence",
+      "fileId": "11m16-F_jxLyy-PH5vYT4FgbwYgwpO8r5",
+      "name": "Tabela de Venda - Dahlia - Nov_2026.pdf",
+      "bytes": 222466,
+      "sha256": "f35b8d080f212a580465f7b3bb47dc129f6223dfd4539dec41f069e2ea0fc1d0",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "sd40",
+      "fileId": "10NWMMbD8nlKZJNiZDh8BfuEmHhTTSoBo",
+      "name": "Tabela de Vendas SD40 - Dezembro 2026.pdf",
+      "bytes": 484106,
+      "sha256": "25a8ed8b6cf41b409fd94e0c49be134079991efbfaa29967a75d6c72d7141372",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "duetto",
+      "fileId": "1lTTMt4XScV4tb1d-y4RPej-Z67poy-qS",
+      "name": "Tabela de Vendas Duetto - Dezembro 2026.pdf",
+      "bytes": 1127059,
+      "sha256": "c4638b79fee9f567729ebd8f49a05b51d17202790b17581e382b40942bafc389",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "ile",
+      "fileId": "1-My6KLwGL-a8tJbLJDxfvn_hUr4BevLS",
+      "name": "Tabela de Vendas Íle - Dezembro 2026.pdf",
+      "bytes": 1914071,
+      "sha256": "85d4aff90a6d858c2a3f9527708aba9c07ce6ea92f79d70cb878222c55844c35",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "arend",
+      "fileId": "1sipP_p9oqv24MRipbiiJgzebWmrENrFm",
+      "name": "Tabela de Vendas Arend - Dezembro 2026.pdf",
+      "bytes": 1885707,
+      "sha256": "d8fcd435d9156172b2d9fa913128d76d33f7c6c1a4492ff95cf6f8b1cf1f0476",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "wind-oceanica",
+      "fileId": "1Xf2t3K88yps5lTXOhD3tETm3Mq-RDKsQ",
+      "name": "Tabela de Vendas Wind Oceânica - Dezembro 2026.pdf",
+      "bytes": 836830,
+      "sha256": "30dac72a180cb1ad1ae41afaf3a4188fa930049397ef1b4902a72341d0f970c3",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "monier",
+      "fileId": "1WfGNg0IX0jDxAHTu9zzUSfZ5yNmPqRM_",
+      "name": "Tabela de Vendas Monier - Dezembro 2026.pdf",
+      "bytes": 77455,
+      "sha256": "43e035f5bdc5f5c3469167030556708cd3d69062c43877b2fa2959b4c0b70a3f",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "gael",
+      "fileId": "1kPz2vVDJeqMWB4b-fojLixAbXwf0vVbQ",
+      "name": "Tabela de Vendas Gael - Dezembro 2026.pdf",
+      "bytes": 125059,
+      "sha256": "c0ef17201f99cbf2d0862ecf737d05e8e3250c74964b5c83828a9ae51af2a382",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    },
+    {
+      "id": "terramarine",
+      "fileId": "1lCkR0QSSfaYUZlftQxM4mmrvX84cGhaQ",
+      "name": "Tabela de Vendas Terramarine - Dezembro 2026.pdf",
+      "bytes": 475162,
+      "sha256": "0995474d3801d187bf0af8754cfc23b71477c4fdf4e097073e28ea313d68bf06",
+      "updatedInPlace": true,
+      "publicReaderPermissionPreserved": true
+    }
+  ]
+}

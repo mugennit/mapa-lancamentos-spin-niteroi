@@ -41,7 +41,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/jardin-di-grazielle-apartamentos-e-coberturas-niteroi-2-a-3-quartos-75-a-18-367-m/23418065-SETV",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9438193,-43.0309319",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "pebe-74",
@@ -83,7 +83,7 @@
     "addressSource": "https://www.bacosconstrutora.com.br/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9050661,-43.1116521",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "singular",
@@ -97,12 +97,13 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Singular - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Singular - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1a4UsToYzZFQg-vDHosJO_MryfvAjbQtZ/view?usp=drivesdk",
-        "date": "Outubro 2026",
+        "date": "Novembro 2026",
         "commercialDate": "2026-10-01",
-        "sourceFileVersion": "Tabela de Vendas Singular - Outubro 2026.pdf",
-        "checkedAt": "2026-10-18"
+        "sourceFileVersion": "Tabela de Vendas Singular - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 484030,
@@ -130,7 +131,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9244652,-43.0945212",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "style",
@@ -176,7 +177,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/3LkUQcygPYxq3TGh6",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "oka-icarai",
@@ -225,7 +226,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9022267,-43.1134461",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "oka-sao-francisco",
@@ -271,7 +272,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9187759,-43.0938694",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "acqua",
@@ -311,7 +312,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "141-living",
@@ -362,7 +363,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9024801,-43.109361",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "it-camboinhas",
@@ -395,7 +396,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/it-camboinhas-apartamentos-coberturas-e-apartamentos-garden-niteroi-4-quartos-173-a-341-m/17332787-SETV",
     "addressReviewStatus": "Precisa de apoio",
     "addressReview": "A Spin confirma a Rua José Lobo de Medeiros; um anúncio individual aponta nº 8, mas há referência pública divergente. Número pendente de validação.",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "nomad",
@@ -445,7 +446,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9536354,-43.0859276",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "maria-maria",
@@ -488,7 +489,7 @@
     "addressSource": "https://cidadedeniteroi.com/morar-e-investir/maria-maria-o-charme-do-sul-da-italia-encontra-o-melhor-de-camboinhas/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.961083,-43.0547843",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "tao",
@@ -538,7 +539,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.954021,-43.086274",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "in-icarai",
@@ -573,7 +574,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9115981,-43.1071",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conviva-camboinhas",
@@ -616,7 +617,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9574267,-43.0519581",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conviva-charitas",
@@ -664,7 +665,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.931802,-43.097067",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "nice-camboinhas",
@@ -712,7 +713,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.96066,-43.055176",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "brise-by-conviva",
@@ -755,7 +756,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9615888,-43.0510671",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conviva-life-camboinhas",
@@ -798,7 +799,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9572371,-43.0521726",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conviva-life-inga",
@@ -846,7 +847,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9030786,-43.1219927",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conviva-icarai",
@@ -894,7 +895,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9103174,-43.1088218",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conviva-itacoa",
@@ -935,7 +936,7 @@
     "addressSource": "https://convivaengenharia.com.br/conviva-itacoa/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://maps.app.goo.gl/CGvyAbwskYpaHLj8A",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "caminhos-da-guanabara",
@@ -949,13 +950,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Caminhos da Guanabara - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Caminhos da Guanabara Financiada Repasse Imediato - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1_wAuvbPM7QNPMyuvJxj8kbru-O4cXbf1/view?usp=drivesdk",
-        "date": "Outubro 2026",
+        "date": "Novembro 2026",
         "commercialDate": "2026-10-06",
         "validUntil": "03/11/2026",
-        "sourceFileVersion": "Tabela de Vendas Caminhos da Guanabara - Outubro 2026.pdf",
-        "checkedAt": "2026-11-04"
+        "sourceFileVersion": "Tabela de Vendas Caminhos da Guanabara Financiada Repasse Imediato - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 334852.39,
@@ -980,7 +982,7 @@
     "addressSource": "https://niteroi.curyapartamentosrj.com.br/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.886865,-43.126432",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "orla-central",
@@ -994,12 +996,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Orla Central - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/16UdfuWAiS5vtXPQXxH6pgO-HikaX6Hy-/view?usp=drivesdk",
-        "date": "Outubro 2026",
+        "date": "Novembro 2026",
         "commercialDate": "2026-10-06",
-        "sourceFileVersion": "Tabela de Vendas Orla Central - Outubro 2026.pdf",
-        "checkedAt": "2026-11-04",
+        "sourceFileVersion": "Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
         "validityBySection": [
           {
             "section": "Bloco 1",
@@ -1019,7 +1021,8 @@
             "validUntil": "2026-11-02",
             "sourceCoverPage": 12
           }
-        ]
+        ],
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 332260.75,
@@ -1044,7 +1047,7 @@
     "addressSource": "https://curyconstrutoras.com.br/empreendimentos/orla-central/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8893326,-43.1253427",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "rio-branco-220",
@@ -1058,13 +1061,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Rio Branco 220 - Outubro 2026.pdf",
+        "name": "Tabela de Vendas RB220 Financiada - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1OLMmbqrqJhYJwCLOfA1G3W_Qxa_9R351/view?usp=drivesdk",
-        "date": "Outubro 2026",
+        "date": "Novembro 2026",
         "commercialDate": "2026-10-06",
         "validUntil": "02/11/2026",
-        "sourceFileVersion": "Tabela de Vendas Rio Branco 220 - Outubro 2026.pdf",
-        "checkedAt": "2026-11-03"
+        "sourceFileVersion": "Tabela de Vendas RB220 Financiada - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": null,
@@ -1097,7 +1101,7 @@
     "addressSource": "https://apecury.com.br/bora-de-ape/",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23",
+    "materialsCheckedAt": "2026-12-02",
     "locationSource": "https://maps.app.goo.gl/7UnyCUUu96a1WnLj9"
   },
   {
@@ -1112,13 +1116,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas The Pier - Outubro 2026.pdf",
+        "name": "Tabela de Vendas The Pier Financiada Repasse Imediato - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1FhhAzbumTNXtc8K8JK1_4-iyFLS1DPbO/view?usp=drivesdk",
-        "date": "Outubro 2026",
+        "date": "Novembro 2026",
         "commercialDate": "2026-10-06",
         "validUntil": "03/11/2026",
-        "sourceFileVersion": "Tabela de Vendas The Pier - Outubro 2026.pdf",
-        "checkedAt": "2026-11-04"
+        "sourceFileVersion": "Tabela de Vendas The Pier Financiada Repasse Imediato - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 374100.22,
@@ -1143,7 +1148,7 @@
     "addressSource": "https://apecury.com.br/niteroi/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8893997,-43.1269739",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "flow-santa-rosa",
@@ -1177,7 +1182,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/flow-santa-rosa-niteroi/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9037302,-43.0939723",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "alto-do-inga",
@@ -1216,7 +1221,7 @@
     "addressSource": "https://www.sindicatodosleiloeirosrj.com.br/editais/apto-de-alto-padrao-com-8465-m2-em-inga-niteroi-rj/",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conquista-oceanica",
@@ -1250,7 +1255,7 @@
     "addressSource": "https://brjimoveis.com/lancamentos/conquista-oceanica-sao-goncalo/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://maps.app.goo.gl/xkLi26uBVEoyzMBa9",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "reserva-sao-francisco",
@@ -1299,7 +1304,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/FHWYZxeu7StepKHj8",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "neo-design-icarai",
@@ -1343,7 +1348,7 @@
     "addressSource": "https://neodesignicarai.com.br/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.900402,-43.110665",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "upside-charitas",
@@ -1392,7 +1397,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9260496,-43.0932657",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "vila-gaudi",
@@ -1426,7 +1431,7 @@
     "locationCheckedAt": "2026-09-30",
     "addressSource": "https://www.lopes.com.br/busca/lancamento/br/rj/niteroi/itaipu",
     "addressReviewStatus": "Precisa de apoio",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "mok-132",
@@ -1466,7 +1471,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/mok-132-apartamentos-e-coberturas-niteroi-3-quartos-90-a-163-m/22422754-SETV",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9070526,-43.1003602",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "mb-loft",
@@ -1505,7 +1510,7 @@
     "addressSource": "https://falvesinc.com.br/empreendimentos/mb-loft",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "namas-smart-living",
@@ -1545,7 +1550,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/namas-smart-living-apartamentos-coberturas-e-studios-niteroi-1-quarto-28-a-103-m/17333452-SETV",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8990357,-43.1236131",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "cascais",
@@ -1594,7 +1599,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9148602,-43.1107234",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "trend-by-falves",
@@ -1640,7 +1645,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9025529,-43.1238653",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "arend",
@@ -1654,14 +1659,15 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Arend - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Arend - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1sipP_p9oqv24MRipbiiJgzebWmrENrFm/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Arend - Novembro 2026.pdf",
-        "checkedAt": "2026-10-31",
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Arend - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
         "commercialDate": "2026-10-30",
         "version": "18",
-        "versionDate": "2026-11-01"
+        "versionDate": "2026-11-01",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
     "price": 552315.0,
@@ -1692,7 +1698,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9186063,-43.0870009",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "duetto",
@@ -1706,14 +1712,15 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Duetto - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Duetto - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1lTTMt4XScV4tb1d-y4RPej-Z67poy-qS/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Duetto - Novembro 2026.pdf",
-        "checkedAt": "2026-10-31",
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Duetto - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
         "commercialDate": "2026-10-30",
         "version": "62",
-        "versionDate": "2026-11-01"
+        "versionDate": "2026-11-01",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
     "price": 1018167.0,
@@ -1745,7 +1752,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.8998004,-43.1021411",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "ile",
@@ -1759,14 +1766,15 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Íle - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Íle - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1-My6KLwGL-a8tJbLJDxfvn_hUr4BevLS/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Íle - Novembro 2026.pdf",
-        "checkedAt": "2026-10-31",
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Íle - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
         "commercialDate": "2026-10-30",
         "version": "3.0",
-        "versionDate": "2026-11-01"
+        "versionDate": "2026-11-01",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
     "price": 433200.0,
@@ -1796,7 +1804,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9054152,-43.103472",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "sd40",
@@ -1810,14 +1818,15 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas SD40 - Novembro 2026.pdf",
+        "name": "Tabela de Vendas SD40 - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/10NWMMbD8nlKZJNiZDh8BfuEmHhTTSoBo/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas SD40 - Novembro 2026.pdf",
-        "checkedAt": "2026-10-31",
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas SD40 - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
         "commercialDate": "2026-10-01",
         "version": "44",
-        "versionDate": "2026-11-01"
+        "versionDate": "2026-11-01",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
     "price": 856729.0,
@@ -1848,7 +1857,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9000888,-43.1070748",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "green-open",
@@ -1894,7 +1903,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.8853538,-43.0886703",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "niteroi-open-santa-rosa",
@@ -1934,7 +1943,7 @@
     "addressSource": "https://www.quintoandar.com.br/condominio/open-santa-rosa-santa-rosa-niteroi-k27sg3zxmp",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://maps.app.goo.gl/zHpp9nMgFb1hhfF37",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "lazuli",
@@ -1948,12 +1957,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Lazuli - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Lazuli - Novembro 2026 (2).pdf",
         "url": "https://drive.google.com/file/d/1m2rHn8l9763aR_V-H5hWW3xTNcvVZK1l/view?usp=drivesdk",
         "date": "Novembro 2026",
         "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Lazuli - Novembro 2026.pdf",
-        "checkedAt": "2026-11-14",
+        "sourceFileVersion": "Tabela de Vendas Lazuli - Novembro 2026 (2).pdf",
+        "checkedAt": "2026-12-02",
         "commercialDate": "Novembro 2026",
         "dateEvidence": "Cabeçalho Tabela 11.2026"
       }
@@ -1983,7 +1992,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9076375,-43.129734",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "sou-icarai",
@@ -1997,9 +2006,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Sou Mais Icaraí - Maio 2026.pdf",
+        "name": "Tabela de Vendas Sou Mais Icaraí - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1ToVWq-gwDBxpeVvIBlWAHft0NxR2ci2J/view?usp=drivesdk",
-        "date": "Maio 2026"
+        "date": "Junho 2026",
+        "sourceFileVersion": "Tabela de Vendas Sou Mais Icaraí - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 390000,
@@ -2029,7 +2041,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9011823,-43.1185904",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "sou-itacoa",
@@ -2043,12 +2055,15 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Sou Mais+ Itacoa - Agosto 2026.pdf",
+        "name": "Tabela de Vendas Sou Mais Itacoá - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/10q3tYjC_w7LWNUDZaggFLEEiz2dpFNjm/view?usp=drivesdk",
-        "date": "Agosto 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Sou Mais Itacoá - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
-    "price": 600889.91,
+    "price": 524841.45,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -2075,7 +2090,7 @@
     "addressSource": "https://apartamentoniteroi.com.br/sou-mais-itacoatiara/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9624572,-43.031481",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "sou-charitas",
@@ -2089,9 +2104,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Sou Mais Charitas - Agosto 2026.pdf",
+        "name": "Tabela de Vendas Sou Mais Charitas - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1ujNZRqo7cihmcd-y3EYJQGKj-mak0ZvE/view?usp=drivesdk",
-        "date": "Agosto 2026"
+        "date": "Agosto 2026",
+        "sourceFileVersion": "Tabela de Vendas Sou Mais Charitas - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 451776.02,
@@ -2114,7 +2132,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/W2gAkX482iwUwEez7",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "sou-wellness-charitas",
@@ -2128,14 +2146,17 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Sou Mais+ Wellness Charitas - Agosto 2026.pdf",
+        "name": "Tabela de Vendas Sou Mais Wellness Charitas - Novembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1kqtlLIbqQyg2zRUtl5PdDDj8ood9y2V-/view?usp=drivesdk",
-        "date": "Agosto 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Sou Mais Wellness Charitas - Novembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 577835.14,
-    "minArea": null,
-    "maxArea": null,
+    "minArea": 38.89,
+    "maxArea": 123.86,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -2160,7 +2181,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9312526,-43.0973633",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "marina",
@@ -2207,7 +2228,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/marina-apartamentos-e-coberturas-niteroi-2-a-4-quartos-89-a-267-m/19382823-SETV",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9548681,-43.078711",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "ravello-residenziale",
@@ -2246,7 +2267,7 @@
     "addressSource": "https://www.quintoandar.com.br/condominio/ravello-residenziale-piratininga-niteroi-p6js8yzv5k",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "triunfo",
@@ -2292,7 +2313,7 @@
     "addressSource": "https://www.waze.com/live-map/directions/br/rj/triunfo-camboinhas?to=place.ChIJLypqfieHmQARR595hwW1nu8",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9613629,-43.0529928",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "serena",
@@ -2336,7 +2357,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/serena-apartamentos-coberturas-e-apartamentos-garden-niteroi-2-a-4-quartos-91-a-266-m/24550694-SETV?from=sale",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://maps.app.goo.gl/wC5WJpW9PnowpNVQA",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "althea",
@@ -2380,7 +2401,7 @@
     "addressSource": "https://joama.com.br/althea/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8997767,-43.1049866",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "np38",
@@ -2422,7 +2443,7 @@
     "addressSource": "https://joama.com.br/np38/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8986219,-43.102034",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "terramarine",
@@ -2436,18 +2457,18 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Terramarine - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Terramarine - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1lCkR0QSSfaYUZlftQxM4mmrvX84cGhaQ/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Terramarine - Novembro 2026.pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Novembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Terramarine - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "date": "Dezembro 2026",
         "dateEvidence": "Novembro de 2026 impresso no conteúdo; dia não informado",
         "validityNote": "O conteúdo contém uma nota legada de 25/04/2015 além da validade de novembro/2026."
       }
     ],
-    "price": 710000.0,
-    "minArea": 73.86,
+    "price": 760000.0,
+    "minArea": 76.96,
     "maxArea": 209.09,
     "rooms": [],
     "delivery": null,
@@ -2473,7 +2494,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9115633,-43.1057737",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "uni-home-studios",
@@ -2525,7 +2546,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9060593,-43.1323318",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "maris",
@@ -2574,7 +2595,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9259217,-43.0948938",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "calle-sardegna",
@@ -2620,7 +2641,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.8982509,-43.0974368",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "solo",
@@ -2663,7 +2684,7 @@
     "addressSource": "https://apto.vc/br/rj/niteroi/icarai/solo-jardim-icarai",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23",
+    "materialsCheckedAt": "2026-12-02",
     "coordinateSource": "https://maps.app.goo.gl/qs1vbce6LqfHXCjJ6"
   },
   {
@@ -2713,7 +2734,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9556353,-43.0740297",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "tre-amici",
@@ -2752,7 +2773,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/tre-amici-residenziale-apartamentos-e-coberturas-niteroi-2-a-3-quartos-83-a-177-m/",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "jardim-itacoa",
@@ -2801,7 +2822,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/zfussf9ymjGv6yiH8",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "wind-itacoatiara",
@@ -2841,7 +2862,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9625347,-43.0305839",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "wind-oceanica",
@@ -2855,15 +2876,16 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Wind Oceânica - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Wind Oceânica - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1Xf2t3K88yps5lTXOhD3tETm3Mq-RDKsQ/view?usp=drivesdk",
-        "date": "Outubro 2026",
-        "sourceFileVersion": "Tabela de Vendas Wind Oceânica - Outubro 2026.pdf",
-        "checkedAt": "2026-10-23",
-        "commercialDate": "2026-10-22"
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Wind Oceânica - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "commercialDate": "2026-10-22",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
-    "price": 859000,
+    "price": 859000.0,
     "minArea": 82.58,
     "maxArea": 201.06,
     "rooms": [],
@@ -2888,7 +2910,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9545252,-43.0758152",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "wind-piratininga",
@@ -2927,7 +2949,7 @@
     "addressSource": "https://vlconstrucoes.com.br/imovel/wind-piratininga",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "bettina",
@@ -2961,7 +2983,7 @@
     "addressSource": "https://mohrengenharia.com.br/empreendimentos-bettina",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.954374,-43.0733979",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "115-tapuias",
@@ -3015,7 +3037,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.918477,-43.091176",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "m-48",
@@ -3054,7 +3076,7 @@
     "addressSource": "https://www.nexisincorporadora.com.br/M48",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "green-life",
@@ -3094,7 +3116,7 @@
     "addressSource": "https://www.novolar.com.br/imoveis/green-life/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8863149,-43.1151192",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "monier",
@@ -3108,9 +3130,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Monier - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Monier - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1WfGNg0IX0jDxAHTu9zzUSfZ5yNmPqRM_/view?usp=drivesdk",
-        "date": "Outubro 2026"
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Monier - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
     "price": 641948.93,
@@ -3138,7 +3163,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.952344,-43.0918896",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "gael",
@@ -3152,14 +3177,17 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Gael - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Gael - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1kPz2vVDJeqMWB4b-fojLixAbXwf0vVbQ/view?usp=drivesdk",
-        "date": "Outubro 2026"
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Gael - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
-    "price": 771677,
-    "minArea": null,
-    "maxArea": null,
+    "price": 787187.0,
+    "minArea": 72.75,
+    "maxArea": 137.39,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -3177,7 +3205,7 @@
     "addressSource": "https://www.pa5.com.br/empreendimento/gael",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9554166,-43.0717201",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "jardim-dos-manacas",
@@ -3226,7 +3254,7 @@
     "addressSource": "https://www.lopes.com.br/busca/lancamento/br/rj/niteroi/santa-rosa",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8986001,-43.0976362",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "up-icarai",
@@ -3279,7 +3307,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9042435,-43.1106899",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "nirvana",
@@ -3321,7 +3349,7 @@
     "addressSource": "https://proartengenharia.com/realstates/nirvana-praia-boutique/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9538548,-43.0833934",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "stage",
@@ -3372,7 +3400,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9096818,-43.1079021",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "sunset",
@@ -3421,7 +3449,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/zDVvqy2ZyoCx9pag6",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "soma",
@@ -3470,7 +3498,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9027344,-43.1222477",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "maren",
@@ -3518,7 +3546,7 @@
     "addressSource": "https://ramabe.com/portfolio/maren/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9533615,-43.0908413",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "vina-del-mar",
@@ -3557,7 +3585,7 @@
     "addressSource": "https://ramabe.com/portfolio/vina-del-mar/",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "vila-santo-antonio",
@@ -3590,7 +3618,7 @@
     "addressSource": "https://ramabe.com/portfolio/vila-santo-antonio/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9392916,-43.044496",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "soul-fonseca",
@@ -3631,7 +3659,7 @@
     "addressSource": "https://www.lopes.com.br/lancamento/REM24812/soul-fonseca-niteroi-fonseca",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8761346,-43.0973614",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "sun-in",
@@ -3672,7 +3700,7 @@
     "addressSource": "https://www.rdrengenharia.com/empreendimentos/sun-in/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8991712,-43.1232776",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "giardino-di-verona",
@@ -3686,9 +3714,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Giardino Di Verona - Agosto 2026.pdf",
+        "name": "Tabela de Venda - Giardino di Verona - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/104RhrBieqQe4z4euI1mTIkEzkH9LjdPF/view?usp=drivesdk",
-        "date": "Agosto 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Giardino di Verona - Nov_2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 549117,
@@ -3718,7 +3749,7 @@
     "addressSource": "https://www.rjengenharia.com/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9113394,-43.0826462",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "dahlia-residence",
@@ -3732,14 +3763,17 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Dahlia - Agosto 2026.pdf",
+        "name": "Tabela de Venda - Dahlia - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/11m16-F_jxLyy-PH5vYT4FgbwYgwpO8r5/view?usp=drivesdk",
-        "date": "Agosto 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Dahlia - Nov_2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
-    "price": 730494.45,
-    "minArea": null,
-    "maxArea": null,
+    "price": 850967.35,
+    "minArea": 93.23,
+    "maxArea": 162.13,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -3764,7 +3798,7 @@
     "addressSource": "https://www.rjengenharia.com/empreendimento/dahlia-residence",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9425299,-43.018168",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "dianthus",
@@ -3778,14 +3812,17 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Dianthus - Setembro 2026 (Atualizada).pdf",
+        "name": "Tabela de Venda - Dianthus - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg/view?usp=drivesdk",
-        "date": "Setembro 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Dianthus - Nov_2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
-    "price": 593589,
-    "minArea": null,
-    "maxArea": null,
+    "price": 910728.0,
+    "minArea": 83.4,
+    "maxArea": 91.81,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -3808,7 +3845,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9533094,-43.0769158",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "helianthus",
@@ -3842,7 +3879,7 @@
     "addressSource": "https://rjengenharia.amploalcance.com.br/Helianthus-RJ-Engenharia/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9522456,-43.0947068",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "tarsila",
@@ -3881,7 +3918,7 @@
     "addressSource": "https://www.empreendimentos-soter.com.br/tarsila/",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "attrium-icarai",
@@ -3925,7 +3962,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9022277,-43.1086789",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "ion-icarai",
@@ -3939,9 +3976,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Ion Icarai - Outubro 2026.pdf",
+        "name": "Tabela de Venda - Ion Icarai - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/1HYjSrxFrYisBMyuYTrOG2mhJMJrqwTcp/view?usp=drivesdk",
-        "date": "Outubro 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Ion Icarai - Nov_2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 679000,
@@ -3969,7 +4009,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9047619,-43.1105638",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "maestro",
@@ -3983,13 +4023,13 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Maestro - Novembro 2026.pdf",
+        "name": "Tabela de Venda - Maestro - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/1CQioh5ZWPBMWUq5Urgzjk6TXQr3o_fZY/view?usp=drivesdk",
         "date": "Novembro 2026",
         "fileVersionMonth": "Novembro 2026",
         "commercialDate": "01/11/2026",
-        "sourceFileVersion": "Tabela de Vendas Maestro - Novembro 2026.pdf",
-        "checkedAt": "2026-11-13"
+        "sourceFileVersion": "Tabela de Venda - Maestro - Nov_2026.pdf",
+        "checkedAt": "2026-12-02"
       }
     ],
     "price": 1749000.0,
@@ -4017,7 +4057,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.902618,-43.106622",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "mediterraneo",
@@ -4051,7 +4091,7 @@
     "addressSource": "https://www.soter.com.br/portfolio/mediterraneo-residencial",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9283575,-43.0959755",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "mud-333",
@@ -4090,7 +4130,7 @@
     "addressSource": "https://www.soter.com.br/portfolio/mud-333",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "the-edge",
@@ -4124,7 +4164,7 @@
     "addressSource": "https://www.theedgeicaraisoter.com/the-edge-localiza%C3%A7%C3%A3o",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9037805,-43.117572",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "clarice",
@@ -4138,14 +4178,17 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Clarice - Outubro 2026.pdf",
+        "name": "Tabela de Venda - Clarice - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/1NybBWiY1UGsJd_dFHMJIPhN_Bkl5xcNw/view?usp=drivesdk",
-        "date": "Outubro 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Venda - Clarice - Nov_2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
-    "price": 1199000,
-    "minArea": null,
-    "maxArea": null,
+    "price": 1199000.0,
+    "minArea": 80.07,
+    "maxArea": 114.09,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -4168,7 +4211,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9033625,-43.1044631",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "pulse",
@@ -4182,13 +4225,13 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Pulse - Novembro 2026.pdf",
+        "name": "Tabela de Venda - Pulse - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/1nk0td9Le-6Xugu93oyet9iGWL1KgXkzw/view?usp=drivesdk",
         "date": "Novembro 2026",
         "fileVersionMonth": "Novembro 2026",
         "commercialDate": "01/11/2026",
-        "sourceFileVersion": "Tabela de Vendas Pulse - Novembro 2026.pdf",
-        "checkedAt": "2026-11-13"
+        "sourceFileVersion": "Tabela de Venda - Pulse - Nov_2026.pdf",
+        "checkedAt": "2026-12-02"
       }
     ],
     "price": 2849000.0,
@@ -4216,7 +4259,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9049237,-43.1114485",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "origem",
@@ -4230,13 +4273,13 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Origem - Novembro 2026.pdf",
+        "name": "Tabela de Venda - Origem - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/1X5hjk2mc6bF1mldxMxWGKFrKGboOCo8c/view?usp=drivesdk",
         "date": "Novembro 2026",
         "fileVersionMonth": "Novembro 2026",
         "commercialDate": "01/11/2026",
-        "sourceFileVersion": "Tabela de Vendas Origem - Novembro 2026.pdf",
-        "checkedAt": "2026-11-13"
+        "sourceFileVersion": "Tabela de Venda - Origem - Nov_2026.pdf",
+        "checkedAt": "2026-12-02"
       }
     ],
     "price": 659000.0,
@@ -4264,7 +4307,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9012651,-43.1117591",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "the-grove",
@@ -4278,9 +4321,12 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas The Grove - Outubro 2026.pdf",
+        "name": "Tabela de Venda - The Grove - Nov_2026.pdf",
         "url": "https://drive.google.com/file/d/14AW8PVp0xTFEZlvcaAifRcsFy6_t-nxm/view?usp=drivesdk",
-        "date": "Outubro 2026"
+        "date": "Novembro 2026",
+        "sourceFileVersion": "Tabela de Venda - The Grove - Nov_2026.pdf",
+        "checkedAt": "2026-12-02",
+        "fileVersionMonth": "Novembro 2026"
       }
     ],
     "price": 1179000,
@@ -4308,7 +4354,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.8993345,-43.1117832",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "tropico-camboinhas",
@@ -4350,7 +4396,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/tropico-camboinhas-apartamentos-e-coberturas-niteroi-4-quartos-110-a-313-m/18866010-SETV",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://maps.app.goo.gl/s7HbvKYdw47MDhHU7",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "flua",
@@ -4396,7 +4442,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.8979521,-43.1279175",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "home-boutique",
@@ -4430,7 +4476,7 @@
     "addressSource": "https://www.tegraincorporadora.com.br/rj/niteroi/oceanica/icarai/home-boutique-by-tegra",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9105389,-43.1076513",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "tresor-dior",
@@ -4478,7 +4524,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9585007,-43.0650595",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "mare-blu",
@@ -4522,7 +4568,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.952017,-43.0918756",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "conviva-piratininga",
@@ -4562,7 +4608,7 @@
     "addressSource": "https://www.conviva.com.br/empreendimento/conviva-piratininga/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.954119,-43.0771678",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "eldorado-ii",
@@ -4598,7 +4644,7 @@
     "addressSource": "https://lrm.com.br/ficha-imovel/eldorado-ii/",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "business",
@@ -4640,7 +4686,7 @@
     "locationCheckedAt": "2026-09-30",
     "addressSource": "https://www.itauba.com.br/imovel/quality-business.html",
     "addressReviewStatus": "Precisa de apoio",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "unic-icarai",
@@ -4673,7 +4719,7 @@
     "locationCheckedAt": "2026-09-30",
     "addressSource": "https://www.zapimoveis.com.br/condominio/rj-niteroi-icarai-edificio-comercial-unic-icarai-id-2f0a188a-35ae/",
     "addressReviewStatus": "Precisa de apoio",
-    "materialsCheckedAt": "2026-11-23",
+    "materialsCheckedAt": "2026-12-02",
     "priceLabel": "Aluguel mensal a partir de"
   },
   {
@@ -4714,7 +4760,7 @@
     "addressSource": "https://www.floraimoveis.com/imoveis/apartamento/niteroi/reserva-natural",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "seven-avenue",
@@ -4757,7 +4803,7 @@
     "addressSource": "https://www.bacosconstrutora.com.br/ficha-do-imovel/seven-avenue",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9075567,-43.1038154",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "vila-moura",
@@ -4789,7 +4835,7 @@
     "addressSource": "https://www.spinimoveis.com/condominio/vila-moura-casas-niteroi-3-quartos-97-m/23314976-SETV",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9326055,-43.0748177",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "santa-barbara",
@@ -4826,7 +4872,7 @@
     "locationCheckedAt": "2026-09-30",
     "addressSource": "https://www.econodata.com.br/consulta-empresa/08223426000205-fefm-impermeabilizacao-e-administracao-ltda",
     "addressReviewStatus": "Precisa de apoio",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "golden-ville-residence",
@@ -4863,7 +4909,7 @@
     "locationCheckedAt": "2026-09-30",
     "addressSource": "https://www.natusgrupo.com.br/portfolio-item/golden-ville-residence/",
     "addressReviewStatus": "Precisa de apoio",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "davinci",
@@ -4904,7 +4950,7 @@
     "addressSource": "https://falvesinc.com.br/empreendimentos/davinci-residence",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.905833,-43.107068",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "baume",
@@ -4951,7 +4997,7 @@
     "addressSource": "https://drive.google.com/file/d/1rEN3IlzeObvi1z7Poq2ddwJh_9dZOIxC/view?usp=drivesdk",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps/place/R.+Dr.+Herotides+de+Oliveira,+18+-+Icara%C3%AD,+Niter%C3%B3i+-+RJ,+24230-230,+Brasil/@-22.9029875,-43.1065078,17z/data=!3m1!4b1!4m6!3m5!1s0x9983fac95da6c9:0x4a545f92f33877a5!8m2!3d-22.9029875!4d-43.1065078!16s%2Fg%2F11np3g9trv?entry=ttu&g_ep=EgoyMDI2MTAwNi4wIKXMDSoASAFQAw%3D%3D",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "orla-guanabara",
@@ -4998,7 +5044,7 @@
     "addressReview": null,
     "addressSource": "https://emccamp.com.br/empreendimento/orla-guanabara/",
     "addressReviewStatus": "Conferido",
-    "materialsCheckedAt": "2026-11-23",
+    "materialsCheckedAt": "2026-12-02",
     "locationSource": "https://maps.app.goo.gl/9XTgRqQXzm4Sc9FUA",
     "locationCheckedAt": "2026-11-10"
   },
@@ -5043,7 +5089,7 @@
     "locationStatus": "Endereço e ponto exato pendentes",
     "addressReviewStatus": "Pendente",
     "addressReview": "A tabela não apresenta endereço completo; aguardar material oficial.",
-    "materialsCheckedAt": "2026-11-23"
+    "materialsCheckedAt": "2026-12-02"
   },
   {
     "id": "lothus-residence",
@@ -5081,7 +5127,7 @@
     "precision": "exact",
     "photo": null,
     "checkedAt": "2026-11-20",
-    "materialsCheckedAt": "2026-11-23",
+    "materialsCheckedAt": "2026-12-02",
     "locationStatus": "Ponto exato confirmado por Frederico no Google Maps",
     "addressReviewStatus": "Conferido",
     "addressSource": "https://drive.google.com/file/d/1iyVkjrzlPkiEhfFe01vMgpn7p6KI174w/view?usp=drivesdk",

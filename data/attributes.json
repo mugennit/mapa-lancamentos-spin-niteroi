@@ -156,11 +156,11 @@
       "805 — Bloco 2",
       "806 — Bloco 2"
     ],
-    "availabilityTableDate": "Outubro 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Novembro 2029",
     "deliveryEvidence": "5 - Previsão de entrega das chaves: NOVEMBRO / 2029.",
     "deliverySource": "https://drive.google.com/file/d/1a4UsToYzZFQg-vDHosJO_MryfvAjbQtZ/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-10-18"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "style": {
     "typologies": [
@@ -616,7 +616,8 @@
     ],
     "sourceUrl": "https://www.spinimoveis.com/empreendimento/caminhos-da-guanabara-apartamentos-niteroi-1-a-2-quartos-32-a-51-m/22694088-SETV",
     "availableUnits": [],
-    "availabilityTableDate": "Outubro 2026"
+    "availabilityTableDate": "Novembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "orla-central": {
     "typologies": [
@@ -633,7 +634,8 @@
     ],
     "sourceUrl": "https://curyrj.net/",
     "availableUnits": [],
-    "availabilityTableDate": "Outubro 2026"
+    "availabilityTableDate": "Novembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "rio-branco-220": {
     "typologies": [
@@ -648,7 +650,8 @@
     "availableUnits": [
       "0 — tabela de outubro"
     ],
-    "availabilityTableDate": "Outubro 2026"
+    "availabilityTableDate": "Novembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "the-pier": {
     "typologies": [
@@ -668,7 +671,8 @@
     ],
     "sourceUrl": "https://www.spinimoveis.com/empreendimento/the-pier-residencial-apartamentos-niteroi-1-a-3-quartos-29-a-57-m/21429249-SETV",
     "availableUnits": [],
-    "availabilityTableDate": "Outubro 2026"
+    "availabilityTableDate": "Novembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "upside-charitas": {
     "typologies": [
@@ -935,7 +939,7 @@
     "delivery": "Novembro 2027",
     "deliveryEvidence": "DATA PREVISTA PARA CONCLUSÃO DA OBRA: Novembro 2027",
     "deliverySource": "https://drive.google.com/file/d/1m2rHn8l9763aR_V-H5hWW3xTNcvVZK1l/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-14"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "sou-charitas": {
     "typologies": [
@@ -995,7 +999,8 @@
     "availabilityTableDate": "Agosto 2026",
     "delivery": "Novembro 2027",
     "deliveryEvidence": "AVISO PRÉVIO 6) EMPREENDIMENTO COM PATRIMÔNIO DE AFETAÇÃO. 7) DATA PREVISTA PARA CONCLUSÃO DA OBRA: 30/11/2027.",
-    "deliverySource": "https://drive.google.com/file/d/1ujNZRqo7cihmcd-y3EYJQGKj-mak0ZvE/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1ujNZRqo7cihmcd-y3EYJQGKj-mak0ZvE/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "green-life": {
     "typologies": [
@@ -1325,7 +1330,6 @@
       "103",
       "107",
       "201",
-      "204",
       "303",
       "304",
       "308",
@@ -1342,13 +1346,14 @@
       "505",
       "506",
       "508",
-      "Cob 01",
-      "Cob 02"
+      "COB 01",
+      "COB 02"
     ],
-    "availabilityTableDate": "Outubro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": "Julho 2028",
     "deliveryEvidence": "4- Previsão para conclusão da obra: Julho de 2028.",
-    "deliverySource": "https://drive.google.com/file/d/1kPz2vVDJeqMWB4b-fojLixAbXwf0vVbQ/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1kPz2vVDJeqMWB4b-fojLixAbXwf0vVbQ/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "giardino-di-verona": {
     "typologies": [
@@ -1389,7 +1394,8 @@
       "602",
       "603"
     ],
-    "availabilityTableDate": "Agosto 2026"
+    "availabilityTableDate": "Novembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "mb-loft": {
     "typologies": [
@@ -1617,11 +1623,11 @@
       "106",
       "107",
       "108",
-      "202",
       "204",
       "102"
     ],
-    "availabilityTableDate": "Agosto 2026"
+    "availabilityTableDate": "Novembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "wind-oceanica": {
     "typologies": [
@@ -1639,6 +1645,7 @@
       "206",
       "207",
       "306",
+      "307",
       "406",
       "505",
       "506",
@@ -1646,7 +1653,8 @@
       "601",
       "602"
     ],
-    "availabilityTableDate": "Outubro 2026"
+    "availabilityTableDate": "Dezembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "terramarine": {
     "typologies": [
@@ -1658,33 +1666,28 @@
     ],
     "sourceUrl": "https://www.spinimoveis.com/empreendimento/terramarine-icarai-residence-club-apartamentos-e-coberturas-niteroi-2-a-3-quartos-71-a-220-m/21511422-SETV",
     "availableUnits": [
-      "407 — Ed. Acqua - Bloco 1",
-      "607 — Ed. Acqua - Bloco 1",
-      "608 — Ed. Acqua - Bloco 1",
-      "610 — Ed. Acqua - Bloco 1",
-      "702 — Ed. Acqua - Bloco 1",
-      "703 — Ed. Acqua - Bloco 1",
-      "707 — Ed. Acqua - Bloco 1",
-      "710 — Ed. Acqua - Bloco 1",
-      "802 — Ed. Acqua - Bloco 1",
-      "803 — Ed. Acqua - Bloco 1",
-      "807 — Ed. Acqua - Bloco 1",
-      "808 — Ed. Acqua - Bloco 1",
-      "810 — Ed. Acqua - Bloco 1",
-      "902 — Ed. Acqua - Bloco 1",
-      "1007 — Ed. Acqua - Bloco 1",
-      "1107 — Ed. Acqua - Bloco 1",
-      "1203 — Ed. Acqua - Bloco 1",
-      "1207 — Ed. Acqua - Bloco 1",
-      "1306 — Ed. Acqua - Bloco 1",
-      "1307 — Ed. Acqua - Bloco 1",
-      "1406 — Ed. Acqua - Bloco 1",
-      "806 — Ed. Mare - Bloco 2",
-      "810 — Ed. Mare - Bloco 2",
-      "1505 — Ed. Mare - Bloco 2"
+      "407",
+      "608",
+      "702",
+      "703",
+      "707",
+      "803",
+      "807",
+      "808",
+      "810",
+      "902",
+      "1007",
+      "1107",
+      "1203",
+      "1207",
+      "1307",
+      "1308",
+      "1406",
+      "806",
+      "1505"
     ],
-    "availabilityTableDate": "Novembro 2026",
-    "availabilityCheckedAt": "2026-11-06"
+    "availabilityTableDate": "Dezembro 2026",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "tropico-camboinhas": {
     "typologies": [
@@ -1840,28 +1843,32 @@
       "121",
       "122",
       "123",
+      "204",
       "218",
+      "222",
       "305",
       "307",
       "314",
       "315",
       "317",
       "319",
+      "320",
       "401",
       "405",
       "406",
       "408",
       "409",
+      "410",
       "412",
       "414",
       "417",
       "418",
       "501",
+      "502",
       "503",
       "505",
       "507",
       "508",
-      "509",
       "510",
       "511",
       "516",
@@ -1885,10 +1892,11 @@
       "622",
       "623"
     ],
-    "availabilityTableDate": "Agosto 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Junho 2028",
     "deliveryEvidence": "ENTREGA JUNHO/2028 TABELA VIGENTE: 08.2026                             REALIZAÇÃO:",
-    "deliverySource": "https://drive.google.com/file/d/10q3tYjC_w7LWNUDZaggFLEEiz2dpFNjm/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/10q3tYjC_w7LWNUDZaggFLEEiz2dpFNjm/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "flow-santa-rosa": {
     "typologies": [
@@ -2079,11 +2087,11 @@
       "504",
       "1106"
     ],
-    "availabilityTableDate": "Novembro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": "Outubro 2025",
     "deliveryEvidence": "ENTREGA OUTUBRO/2025",
     "deliverySource": "https://drive.google.com/file/d/10NWMMbD8nlKZJNiZDh8BfuEmHhTTSoBo/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-10-31"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "ion-icarai": {
     "typologies": [
@@ -2096,10 +2104,11 @@
       "Cob 1606",
       "Cob 1702"
     ],
-    "availabilityTableDate": "Outubro 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Outubro 2027",
     "deliveryEvidence": "6- Data prevista para conclusão da obra: 30/10/2027.",
-    "deliverySource": "https://drive.google.com/file/d/1HYjSrxFrYisBMyuYTrOG2mhJMJrqwTcp/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1HYjSrxFrYisBMyuYTrOG2mhJMJrqwTcp/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "pulse": {
     "typologies": [
@@ -2123,7 +2132,7 @@
     "delivery": "Abril 2028",
     "deliveryEvidence": "Data prevista para conclusão da obra: 30/04/2028",
     "deliverySource": "https://drive.google.com/file/d/1nk0td9Le-6Xugu93oyet9iGWL1KgXkzw/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-13"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "attrium-icarai": {
     "typologies": [
@@ -2160,7 +2169,7 @@
     "delivery": "Janeiro 2028",
     "deliveryEvidence": "Data prevista para conclusão da obra: 30/01/2028",
     "deliverySource": "https://drive.google.com/file/d/1CQioh5ZWPBMWUq5Urgzjk6TXQr3o_fZY/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-13"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "clarice": {
     "typologies": [
@@ -2181,7 +2190,6 @@
       "1404",
       "806",
       "1306",
-      "507",
       "1107",
       "301",
       "601",
@@ -2191,10 +2199,11 @@
       "1105",
       "1405"
     ],
-    "availabilityTableDate": "Outubro 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Janeiro 2029",
     "deliveryEvidence": "5- Data prevista para conclusão da obra: 30/01/2029.",
-    "deliverySource": "https://drive.google.com/file/d/1NybBWiY1UGsJd_dFHMJIPhN_Bkl5xcNw/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1NybBWiY1UGsJd_dFHMJIPhN_Bkl5xcNw/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "origem": {
     "typologies": [
@@ -2235,7 +2244,7 @@
     "delivery": "Agosto 2028",
     "deliveryEvidence": "Data prevista para conclusão da obra: 31/08/2028",
     "deliverySource": "https://drive.google.com/file/d/1X5hjk2mc6bF1mldxMxWGKFrKGboOCo8c/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-11-13"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "duetto": {
     "typologies": [
@@ -2247,11 +2256,11 @@
       "1703 — Bloco 1",
       "1801 — Bloco 1"
     ],
-    "availabilityTableDate": "Novembro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": "Janeiro 2024",
     "deliveryEvidence": "ENTREGA: JANEIRO/2024",
     "deliverySource": "https://drive.google.com/file/d/1lTTMt4XScV4tb1d-y4RPej-Z67poy-qS/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-10-31"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "ile": {
     "typologies": [
@@ -2377,11 +2386,11 @@
       "1509",
       "1510"
     ],
-    "availabilityTableDate": "Novembro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": "Abril 2030",
     "deliveryEvidence": "Entrega em abril/2030",
     "deliverySource": "https://drive.google.com/file/d/1-My6KLwGL-a8tJbLJDxfvn_hUr4BevLS/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-10-31"
+    "availabilityCheckedAt": "2026-12-02"
   },
   "althea": {
     "typologies": [
@@ -2701,11 +2710,11 @@
       "Loja 114",
       "Loja 115"
     ],
-    "availabilityTableDate": "Novembro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": null,
     "deliveryEvidence": "A capa informa 01/12/2027; as notas das páginas 2–4 informam 01/04/2028.",
     "deliverySource": "https://drive.google.com/file/d/1sipP_p9oqv24MRipbiiJgzebWmrENrFm/view?usp=drivesdk",
-    "availabilityCheckedAt": "2026-10-31",
+    "availabilityCheckedAt": "2026-12-02",
     "deliveryReview": "Datas divergentes no mesmo documento; confirmar com a incorporadora."
   },
   "sou-icarai": {
@@ -2732,10 +2741,11 @@
       "903",
       "904"
     ],
-    "availabilityTableDate": "Maio 2026",
+    "availabilityTableDate": "Junho 2026",
     "deliveryStatus": "Pronto",
     "deliveryStatusEvidence": "TABELA MAIO /2026. Empreendimento pronto, consulte",
-    "deliverySource": "https://drive.google.com/file/d/1ToVWq-gwDBxpeVvIBlWAHft0NxR2ci2J/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1ToVWq-gwDBxpeVvIBlWAHft0NxR2ci2J/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "sou-wellness-charitas": {
     "typologies": [
@@ -2751,15 +2761,12 @@
     "availableUnits": [
       "201",
       "301",
-      "319",
       "320",
-      "405",
       "413",
       "419",
       "420",
       "421",
       "502",
-      "504",
       "513",
       "601",
       "602",
@@ -2777,6 +2784,7 @@
       "710",
       "711",
       "712",
+      "713",
       "714",
       "715",
       "719",
@@ -2804,6 +2812,7 @@
       "220",
       "221",
       "901",
+      "905",
       "906",
       "907",
       "908",
@@ -2815,6 +2824,7 @@
       "408",
       "416",
       "417",
+      "507",
       "508",
       "516",
       "517",
@@ -2835,10 +2845,11 @@
       "903",
       "904"
     ],
-    "availabilityTableDate": "Agosto 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Novembro 2028",
     "deliveryEvidence": "Entrega em Novembro de 2028 l Tabela 08.2026",
-    "deliverySource": "https://drive.google.com/file/d/1kqtlLIbqQyg2zRUtl5PdDDj8ood9y2V-/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1kqtlLIbqQyg2zRUtl5PdDDj8ood9y2V-/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "ravello-residenziale": {
     "typologies": [
@@ -3032,10 +3043,11 @@
       "COB 02",
       "COB 05"
     ],
-    "availabilityTableDate": "Outubro 2026",
+    "availabilityTableDate": "Dezembro 2026",
     "delivery": "Março 2029",
     "deliveryEvidence": "N O T A S E X P L I C A T I VA S                                                               do Mercado).                                                                             4. Previsão para conclusão da obra: março/2029.",
-    "deliverySource": "https://drive.google.com/file/d/1WfGNg0IX0jDxAHTu9zzUSfZ5yNmPqRM_/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1WfGNg0IX0jDxAHTu9zzUSfZ5yNmPqRM_/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "up-icarai": {
     "typologies": [
@@ -3251,8 +3263,6 @@
     "features": [],
     "sourceUrl": "https://www.rjengenharia.com/empreendimento/dianthus",
     "availableUnits": [
-      "102",
-      "201",
       "203",
       "204",
       "205",
@@ -3261,10 +3271,11 @@
       "304",
       "305"
     ],
-    "availabilityTableDate": "Setembro 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Outubro 2026",
     "deliveryEvidence": "5 - A previsão de entrega do empreendimento está prevista para outubro 2026",
-    "deliverySource": "https://drive.google.com/file/d/1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "the-grove": {
     "typologies": [
@@ -3324,10 +3335,11 @@
       "1705 — Park",
       "1905 — Park"
     ],
-    "availabilityTableDate": "Outubro 2026",
+    "availabilityTableDate": "Novembro 2026",
     "delivery": "Abril 2030",
     "deliveryEvidence": "5- Data prevista para conclusão da obra: 30/04/2030",
-    "deliverySource": "https://drive.google.com/file/d/14AW8PVp0xTFEZlvcaAifRcsFy6_t-nxm/view?usp=drivesdk"
+    "deliverySource": "https://drive.google.com/file/d/14AW8PVp0xTFEZlvcaAifRcsFy6_t-nxm/view?usp=drivesdk",
+    "availabilityCheckedAt": "2026-12-02"
   },
   "home-boutique": {
     "typologies": [

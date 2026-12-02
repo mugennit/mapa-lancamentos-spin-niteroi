@@ -1,0 +1,204 @@
+{
+  "checkedAt": "2026-12-02",
+  "status": "complete",
+  "sourceFilesReviewedSince2026-11-23": 42,
+  "catalogTablesReplaced": 27,
+  "catalogUpdates": [
+    {
+      "id": "the-pier",
+      "fileName": "Tabela de Vendas The Pier Financiada Repasse Imediato - Novembro 2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1FhhAzbumTNXtc8K8JK1_4-iyFLS1DPbO"
+    },
+    {
+      "id": "orla-central",
+      "fileName": "Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "16UdfuWAiS5vtXPQXxH6pgO-HikaX6Hy-"
+    },
+    {
+      "id": "rio-branco-220",
+      "fileName": "Tabela de Vendas RB220 Financiada - Novembro 2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1OLMmbqrqJhYJwCLOfA1G3W_Qxa_9R351"
+    },
+    {
+      "id": "caminhos-da-guanabara",
+      "fileName": "Tabela de Vendas Caminhos da Guanabara Financiada Repasse Imediato - Novembro 2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1_wAuvbPM7QNPMyuvJxj8kbru-O4cXbf1"
+    },
+    {
+      "id": "sou-wellness-charitas",
+      "fileName": "Tabela de Vendas Sou Mais Wellness Charitas - Novembro 2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1kqtlLIbqQyg2zRUtl5PdDDj8ood9y2V-"
+    },
+    {
+      "id": "lazuli",
+      "fileName": "Tabela de Vendas Lazuli - Novembro 2026 (2).pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1m2rHn8l9763aR_V-H5hWW3xTNcvVZK1l"
+    },
+    {
+      "id": "sou-icarai",
+      "fileName": "Tabela de Vendas Sou Mais Icaraí - Novembro 2026.pdf",
+      "commercialDate": "Junho 2026",
+      "driveFileId": "1ToVWq-gwDBxpeVvIBlWAHft0NxR2ci2J"
+    },
+    {
+      "id": "sou-itacoa",
+      "fileName": "Tabela de Vendas Sou Mais Itacoá - Novembro 2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "10q3tYjC_w7LWNUDZaggFLEEiz2dpFNjm"
+    },
+    {
+      "id": "sou-charitas",
+      "fileName": "Tabela de Vendas Sou Mais Charitas - Novembro 2026.pdf",
+      "commercialDate": "Agosto 2026",
+      "driveFileId": "1ujNZRqo7cihmcd-y3EYJQGKj-mak0ZvE"
+    },
+    {
+      "id": "singular",
+      "fileName": "Tabela de Vendas Singular - Novembro 2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1a4UsToYzZFQg-vDHosJO_MryfvAjbQtZ"
+    },
+    {
+      "id": "maestro",
+      "fileName": "Tabela de Venda - Maestro - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1CQioh5ZWPBMWUq5Urgzjk6TXQr3o_fZY"
+    },
+    {
+      "id": "the-grove",
+      "fileName": "Tabela de Venda - The Grove - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "14AW8PVp0xTFEZlvcaAifRcsFy6_t-nxm"
+    },
+    {
+      "id": "pulse",
+      "fileName": "Tabela de Venda - Pulse - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1nk0td9Le-6Xugu93oyet9iGWL1KgXkzw"
+    },
+    {
+      "id": "ion-icarai",
+      "fileName": "Tabela de Venda - Ion Icarai - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1HYjSrxFrYisBMyuYTrOG2mhJMJrqwTcp"
+    },
+    {
+      "id": "origem",
+      "fileName": "Tabela de Venda - Origem - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1X5hjk2mc6bF1mldxMxWGKFrKGboOCo8c"
+    },
+    {
+      "id": "clarice",
+      "fileName": "Tabela de Venda - Clarice - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1NybBWiY1UGsJd_dFHMJIPhN_Bkl5xcNw"
+    },
+    {
+      "id": "giardino-di-verona",
+      "fileName": "Tabela de Venda - Giardino di Verona - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "104RhrBieqQe4z4euI1mTIkEzkH9LjdPF"
+    },
+    {
+      "id": "dianthus",
+      "fileName": "Tabela de Venda - Dianthus - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg"
+    },
+    {
+      "id": "dahlia-residence",
+      "fileName": "Tabela de Venda - Dahlia - Nov_2026.pdf",
+      "commercialDate": "Novembro 2026",
+      "driveFileId": "11m16-F_jxLyy-PH5vYT4FgbwYgwpO8r5"
+    },
+    {
+      "id": "sd40",
+      "fileName": "Tabela de Vendas SD40 - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "10NWMMbD8nlKZJNiZDh8BfuEmHhTTSoBo"
+    },
+    {
+      "id": "duetto",
+      "fileName": "Tabela de Vendas Duetto - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "1lTTMt4XScV4tb1d-y4RPej-Z67poy-qS"
+    },
+    {
+      "id": "ile",
+      "fileName": "Tabela de Vendas Íle - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "1-My6KLwGL-a8tJbLJDxfvn_hUr4BevLS"
+    },
+    {
+      "id": "arend",
+      "fileName": "Tabela de Vendas Arend - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "1sipP_p9oqv24MRipbiiJgzebWmrENrFm"
+    },
+    {
+      "id": "wind-oceanica",
+      "fileName": "Tabela de Vendas Wind Oceânica - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "1Xf2t3K88yps5lTXOhD3tETm3Mq-RDKsQ"
+    },
+    {
+      "id": "monier",
+      "fileName": "Tabela de Vendas Monier - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "1WfGNg0IX0jDxAHTu9zzUSfZ5yNmPqRM_"
+    },
+    {
+      "id": "gael",
+      "fileName": "Tabela de Vendas Gael - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "1kPz2vVDJeqMWB4b-fojLixAbXwf0vVbQ"
+    },
+    {
+      "id": "terramarine",
+      "fileName": "Tabela de Vendas Terramarine - Dezembro 2026.pdf",
+      "commercialDate": "Dezembro 2026",
+      "driveFileId": "1lCkR0QSSfaYUZlftQxM4mmrvX84cGhaQ"
+    }
+  ],
+  "documentedFilenameMismatches": [
+    {
+      "id": "sou-icarai",
+      "fileNameMonth": "Novembro 2026",
+      "commercialDate": "Junho 2026",
+      "evidence": "Cabeçalho do PDF: TABELA JUNHO/2026."
+    },
+    {
+      "id": "sou-charitas",
+      "fileNameMonth": "Novembro 2026",
+      "commercialDate": "Agosto 2026",
+      "evidence": "Cabeçalho do PDF: TABELA: AGOSTO 2026."
+    },
+    {
+      "source": "Pró-Lotes/Tabela de Venda - Solaris - Nov_2026.pdf",
+      "catalogMatch": null,
+      "commercialDate": "2025",
+      "evidence": "O PDF identifica TABELA 2025; não corresponde a empreendimento do catálogo."
+    }
+  ],
+  "nonCatalogSourcesReviewed": [
+    "Fazenda Fillomena Anasa",
+    "Fazenda Fillomena VR2",
+    "Florescer",
+    "Experience",
+    "Oceânica (completa e promocional)",
+    "Solaris",
+    "Way"
+  ],
+  "coordinateSheet": {
+    "fileId": "11AGVEMeCyXG8N4yOFaEoacUnb3FHu1r_xJ3VxGGuAk0",
+    "modifiedTime": "2026-10-31T11:24:59.217Z",
+    "newExactPoints": 0
+  }
+}
