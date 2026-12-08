@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-08",
+  "status": "partial",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "tables": {
+    "rootOpenedViaLinktree": true,
+    "zipDownloaded": true,
+    "downloadedFiles": 98,
+    "downloadedRootFolders": 29,
+    "baselineSourceFiles": 142,
+    "baselineRootFolders": 42,
+    "fullyReconciled": false,
+    "omittedFolders": [
+      "BACOS",
+      "CEU",
+      "CURY",
+      "ELVAS",
+      "FERNANDES MACIEL",
+      "HABITARE",
+      "ITAUBA",
+      "JOÃO FORTES",
+      "JPR",
+      "LRM",
+      "NOVOLAR"
+    ],
+    "catalogMatchesReviewed": 30,
+    "driveFilesReplaced": 27,
+    "driveFilesAlreadyIdentical": [
+      "wind-oceanica",
+      "monier",
+      "gael"
+    ]
+  },
+  "books": {
+    "rootOpenedViaLinktree": true,
+    "fullDownloadSucceeded": false,
+    "attempts": 2,
+    "fullyReconciled": false,
+    "decisionsChanged": 0,
+    "reason": "O download integral da pasta Books dos Lançamentos excedeu o limite de 120 s e a repetição de 60 s também expirou."
+  },
+  "coordinates": {
+    "sheetRead": true,
+    "sheetModifiedAt": "2026-10-31T11:24:59.217Z",
+    "newExactPointsIncorporated": 0
+  },
+  "catalog": {
+    "projects": 116,
+    "publicMapProjects": 84,
+    "projectsUpdated": [
+      "up-icarai",
+      "sunset",
+      "stage",
+      "soma",
+      "nirvana",
+      "jardim-dos-manacas",
+      "maren",
+      "sun-in",
+      "soul-fonseca",
+      "the-grove",
+      "pulse",
+      "origem",
+      "maestro",
+      "ion-icarai",
+      "clarice",
+      "tropico-camboinhas",
+      "davinci",
+      "tresor-dior",
+      "nice-camboinhas",
+      "conviva-piratininga-ii",
+      "conviva-piratininga",
+      "conviva-life-inga",
+      "conviva-life-camboinhas",
+      "conviva-itacoa",
+      "conviva-icarai",
+      "conviva-camboinhas",
+      "brise-by-conviva",
+      "wind-oceanica",
+      "monier",
+      "gael"
+    ]
+  },
+  "files": [
+    {
+      "projectId": "up-icarai",
+      "sourceFolder": "PROART",
+      "sourceName": "Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd",
+      "driveFileId": "1KX6S-UB-lufFuR1mGtTN038SoAWjgD6R",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado."
+      }
+    },
+    {
+      "projectId": "sunset",
+      "sourceFolder": "PROART",
+      "sourceName": "Tabela de Vendas Sunset - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "b71520fcdaaa91f4699608e870871cb7f5f8363107c9b379914a53e28b2a3ac9",
+      "driveFileId": "1QNpQwQEHVnmrsD9FxiWw4aYUS1fiE1Qi",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado."
+      }
+    },
+    {
+      "projectId": "stage",
+      "sourceFolder": "PROART",
+      "sourceName": "Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
+      "pages": 3,
+      "sha256": "e77314a62458d3417358a08145b86e7e0b5e6b79f19c0ff3b92e63b652920f07",
+      "driveFileId": "1eCTCNsVxt5dkaPS22s521bYJ9jK6U1Kf",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado."
+      }
+    },
+    {
+      "projectId": "soma",
+      "sourceFolder": "PROART",
+      "sourceName": "Tabela de Vendas Soma - Dezembro 2026.pdf",
+      "pages": 3,
+      "sha256": "d4c0091dee24b80a8e749a22fba2202980871abe2df01e51187b0ac55964bd94",
+      "driveFileId": "19TQG3m2y1S2OCqn_dsiNS0esrUeLV1MW",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "“TABELA DE VENDAS - DEZEMBRO/26” e validade até 31/12/2026 impressas no PDF."
+      }
+    },
+    {
+      "projectId": "nirvana",
+      "sourceFolder": "PROART",
+      "sourceName": "Tabela de Vendas Nirvana - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "e8a9c095e00f80c82a62e07976d587399215f0b3fbd28767f041d85a0ac886bb",
+      "driveFileId": "1ocOO14aLVLpGR6cKJIgxz6BH5QtefzKp",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado."
+      }
+    },
+    {
+      "projectId": "jardim-dos-manacas",
+      "sourceFolder": "PROART",
+      "sourceName": "Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
+      "pages": 2,
+      "sha256": "2b40dacc8620c966f66b7d3d661cb9663440c4acf798d88214a0c2e20d0199b4",
+      "driveFileId": "1y56Th9ZzUPkh59FNWbpyM3jUD7hfQAeD",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "“TABELA - DEZEMBRO/26” e validade até 31/12/2026 impressas no PDF."
+      }
+    },
+    {
+      "projectId": "maren",
+      "sourceFolder": "RAMABE",
+      "sourceName": "Tabela de Vendas Maren By RAMABE - Dezembro 2026.pdf",
+      "pages": 2,
+      "sha256": "0a1a4d6d534ddeaae38980cd459d83044b0798c090b8de63200e4f328b682336",
+      "driveFileId": "1SwzmO762LF1NW-dURK55elt-S2VH8RTX",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "dateEvidence": "“Tabela de Lançamento | Dezembro de 2026” impressa no PDF; dia não informado."
+      }
+    },
+    {
+      "projectId": "sun-in",
+      "sourceFolder": "RDR",
+      "sourceName": "Tabela de Vendas Sun In - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "130db865acabe864fac56d7f5020598da4deed86088d3509026b4b38bc0d7880",
+      "driveFileId": "1lHibm7bG2KMgSTDPUjpWAeY_lLBxLiVG",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "dateEvidence": "“SUN IN - DEZEMBRO DE 2026” impresso no PDF; dia não informado."
+      }
+    },
+    {
+      "projectId": "soul-fonseca",
+      "sourceFolder": "RDR",
+      "sourceName": "Tabela de Vendas Soul Fonseca - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "f3c2870a58ebb0f35dc50fdde39ffc4a2c23ba1291887bc5b51107d5cace6183",
+      "driveFileId": "1VYKFjkrKCvXa1GOxTZk0gHC1k0DOWl8p",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "dateEvidence": "“SOUL FONSECA - DEZEMBRO DE 2026” impresso no PDF; dia não informado."
+      }
+    },
+    {
+      "projectId": "the-grove",
+      "sourceFolder": "SOTER",
+      "sourceName": "Tabela de Vendas The Grove - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "a5d5c20aba2bdef71d52d1d376979c4a89cb0075073b4cef8cecb0b661ef24be",
+      "driveFileId": "14AW8PVp0xTFEZlvcaAifRcsFy6_t-nxm",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "01/12/2026 impresso nas notas explicativas do PDF."
+      }
+    },
+    {
+      "projectId": "pulse",
+      "sourceFolder": "SOTER",
+      "sourceName": "Tabela de Vendas Pulse - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "55a67804b48be43a6db075b63d07fa41026fd553f5ee45d440656177a393a28a",
+      "driveFileId": "1nk0td9Le-6Xugu93oyet9iGWL1KgXkzw",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "01/12/2026 impresso no PDF."
+      }
+    },
+    {
+      "projectId": "origem",
+      "sourceFolder": "SOTER",
+      "sourceName": "Tabela de Vendas Origem - Dezembro 2026.pdf",
+      "pages": 2,
+      "sha256": "d51c95b4221f7d6619cb30a8b312bac05b04e5dd6d428e80e8e3729cf9f96474",
+      "driveFileId": "1X5hjk2mc6bF1mldxMxWGKFrKGboOCo8c",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "01/12/2026 impresso no PDF."
+      }
+    },
+    {
+      "projectId": "maestro",
+      "sourceFolder": "SOTER",
+      "sourceName": "Tabela de Vendas Maestro - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "a424080b70387fe7e237714af2445402bb226a83ad6f4bdbebfdffc65fc413ec",
+      "driveFileId": "1CQioh5ZWPBMWUq5Urgzjk6TXQr3o_fZY",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "01/12/2026 impresso no PDF."
+      }
+    },
+    {
+      "projectId": "ion-icarai",
+      "sourceFolder": "SOTER",
+      "sourceName": "Tabela de Vendas Íon Icaraí - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "03799aef49581f69e303f62b376ef74c0b1f4e125a1d10ef20844ec2399067dd",
+      "driveFileId": "1HYjSrxFrYisBMyuYTrOG2mhJMJrqwTcp",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "01/12/2026 impresso no PDF."
+      }
+    },
+    {
+      "projectId": "clarice",
+      "sourceFolder": "SOTER",
+      "sourceName": "Tabela de Vendas Clarice - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "81fbdfe9ab3e8f6374f8dbf1c11f15e42093a9a11bfe125cd6cbd752914dbe2f",
+      "driveFileId": "1NybBWiY1UGsJd_dFHMJIPhN_Bkl5xcNw",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "01/12/2026 impresso no PDF."
+      }
+    },
+    {
+      "projectId": "tropico-camboinhas",
+      "sourceFolder": "TECCONSTRU",
+      "sourceName": "Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "4c93e7574ff4ea260fdadef342a2edd3803911640c96e44c7bf7a39bffec135d",
+      "driveFileId": "1_kOO_JMmfSa779-qQNO85wzvf1qz7PdM",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-03",
+        "validFrom": "2026-12-01",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "Tabela datada de 03/12/2026, válida de 01/12/2026 a 31/12/2026."
+      }
+    },
+    {
+      "projectId": "davinci",
+      "sourceFolder": "TECCONSTRU",
+      "sourceName": "Tabela de Vendas DaVinci - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "87cc14bd45644f8cc4c9bba36622bb62fc63c3caf49e3900e1f70bedf8f1c105",
+      "driveFileId": "1bPydbMAmX32fcmnDQ3Ed6KoYYtTrOAlY",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-11-30",
+        "validFrom": "2026-12-01",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "PDF revisado em 30/11/2026 e válido de 01/12/2026 a 31/12/2026."
+      }
+    },
+    {
+      "projectId": "tresor-dior",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Trésor Dior - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "525f296a0912f7361c0eb0e96ba876b0fefccf9c28bbebeeebef0054f997957c",
+      "driveFileId": "1zwlzyaYFjUt0sCHaRF6MADFegzsfl5To",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Não informada",
+        "dateEvidence": "O conteúdo imprime “DEZEMBRO026”, grafia incompleta; o mês comercial não foi normalizado por estimativa.",
+        "dateConflict": "O nome do arquivo indica Dezembro 2026, mas a data impressa está incompleta (“DEZEMBRO026”)."
+      }
+    },
+    {
+      "projectId": "nice-camboinhas",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Nice Camboinhas - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "565d2cd4b665ddfe03844f8c2f6588bb835d44cd6f80cbe9d2f18b29ed2566df",
+      "driveFileId": "1_uxci3s9JmL2CVpfR8iZtjAGfRCZkPwh",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-09",
+        "dateEvidence": "Tabela datada de 09/12/2026 no PDF; a data impressa é posterior à conferência de 08/12/2026."
+      }
+    },
+    {
+      "projectId": "conviva-piratininga-ii",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Conviva Piratininga II - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "4e4776fcb0f2af8c88562d4ad2b8bbff3bf3c9500232ef91edb970301f8215f2",
+      "driveFileId": "1NTF3PbWzuVJmAdN1BkE6jgo2eiK4tt-1",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Tabela emitida em 01/12/2026, conforme texto do PDF."
+      }
+    },
+    {
+      "projectId": "conviva-piratininga",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Conviva Piratininga - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "6605d6f401ffb5efc6caba851cc09e42502f921d852e6476750caa30e472f578",
+      "driveFileId": "1oST13WgpeRVGfHyU7RimlSWxvKEtEFpH",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Tabela vigente e datada de 01/12/2026, conforme texto do PDF."
+      }
+    },
+    {
+      "projectId": "conviva-life-inga",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Conviva Life Ingá - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "020ee6ff81d3eee8f531dd1a34392bacdab8ae2697cf6410ff61f793d67a1c11",
+      "driveFileId": "1k0z7Su4Ac3rykKW_406DtqF_ZM8zVqoV",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Novembro 2026",
+        "commercialDate": "2026-11-01",
+        "dateEvidence": "O PDF está datado de 01/11/2026.",
+        "dateConflict": "O nome do arquivo indica Dezembro 2026, mas o conteúdo está datado de 01/11/2026."
+      }
+    },
+    {
+      "projectId": "conviva-life-camboinhas",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Conviva Life Camboinhas - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "c0440fe2f06506ba55bc02c5daf1bddc2101519e32ceed656f6a0b2a5a754cfe",
+      "driveFileId": "1Mh4rLa2xExJgNioZ0PCapHF5jNMyWmna",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Tabela datada de 01/12/2026, conforme texto do PDF."
+      }
+    },
+    {
+      "projectId": "conviva-itacoa",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Conviva Itacoá - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "817512d2617d9db19ef34279ff094558f182bba6ee519611eb46bad5e1cc7485",
+      "driveFileId": "1o0nDAH2dEWX-M2kzmhWBKy-sr-z9nI1y",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Tabela datada de 01/12/2026, conforme texto do PDF."
+      }
+    },
+    {
+      "projectId": "conviva-icarai",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Conviva Icaraí - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "45425e37fcc0c2c0a56e17775a0b8bdacac73d565d515a6158bce7d79ebe5f99",
+      "driveFileId": "1C4l4zpx1OO_9DPG1xXJ99Wp83S88mmPr",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Tabela datada de 01/12/2026, conforme texto do PDF."
+      }
+    },
+    {
+      "projectId": "conviva-camboinhas",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Conviva Camboinhas - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "431b2e0d8eac56b16b09d8ed8d58d8b61a14591f51460973ea10b539db6489a5",
+      "driveFileId": "1zhIcVmyzwIthC6Pvp3K-MWySvdOEIauf",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-09",
+        "dateEvidence": "Tabela datada de 09/12/2026 no PDF; a data impressa é posterior à conferência de 08/12/2026."
+      }
+    },
+    {
+      "projectId": "brise-by-conviva",
+      "sourceFolder": "CONVIVA",
+      "sourceName": "Tabela de Vendas Brise By Conviva - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "8fdd42559aadfa7f83f8fc29abb3e42c25aed6915b1a58a89fa097a87033e406",
+      "driveFileId": "15V6YkKGI1OU-fGzuBungO2JG__Z9ONn_",
+      "driveAction": "replaced-in-place",
+      "commercialConclusion": {
+        "date": "Novembro 2026",
+        "commercialDate": "2026-11-01",
+        "dateEvidence": "O PDF está datado de 01/11/2026.",
+        "dateConflict": "O nome do arquivo indica Dezembro 2026, mas o conteúdo está datado de 01/11/2026."
+      }
+    },
+    {
+      "projectId": "wind-oceanica",
+      "sourceFolder": "METTA",
+      "sourceName": "Tabela de Vendas Wind Oceânica - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "30dac72a180cb1ad1ae41afaf3a4188fa930049397ef1b4902a72341d0f970c3",
+      "driveFileId": "1Xf2t3K88yps5lTXOhD3tETm3Mq-RDKsQ",
+      "driveAction": "already-identical",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "“ATUALIZADA EM: 01/12/2026” impresso no PDF."
+      }
+    },
+    {
+      "projectId": "monier",
+      "sourceFolder": "PA5",
+      "sourceName": "Tabela de Vendas Monier - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "43e035f5bdc5f5c3469167030556708cd3d69062c43877b2fa2959b4c0b70a3f",
+      "driveFileId": "1WfGNg0IX0jDxAHTu9zzUSfZ5yNmPqRM_",
+      "driveAction": "already-identical",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "“Dezembro 2026” e data-base 01/12/2026 impressos no PDF."
+      }
+    },
+    {
+      "projectId": "gael",
+      "sourceFolder": "PA5",
+      "sourceName": "Tabela de Vendas Gael - Dezembro 2026.pdf",
+      "pages": 1,
+      "sha256": "c0ef17201f99cbf2d0862ecf737d05e8e3250c74964b5c83828a9ae51af2a382",
+      "driveFileId": "1kPz2vVDJeqMWB4b-fojLixAbXwf0vVbQ",
+      "driveAction": "already-identical",
+      "commercialConclusion": {
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "“Dezembro/26” e data-base 01/12/2026 impressos no PDF."
+      }
+    }
+  ],
+  "unmatchedNewSourceFiles": [
+    "Tabela de Vendas Viva Búzios 2 - Dezembro 2026.pdf",
+    "Tabela de Vendas Orla Bardot - Dezembro 2026.pdf",
+    "Tabela de Vendas Fazenda Fillomena Anasa - Dezembro 2026.pdf",
+    "Tabela de Vendas Experience - Dezembro 2026.pdf",
+    "Tabela de Vendas Ibiza 2 Fase - Dezembro 2026 - Permutante.pdf",
+    "Tabela de Vendas Oceânica - Dezembro 2026.pdf",
+    "Tabela de vendas Oceânica Promocional - Dezembro 2026 (2).pdf",
+    "Tabela de Vendas Riviera - Dezembro 2026.pdf",
+    "Tabela de Vendas Solaris - Dezembro 2026.pdf",
+    "Tabela de Vendas Way Última Fase - Dezembro 2026.pdf"
+  ],
+  "notes": [
+    "Stage possui duas condições oficiais de dezembro; foi mantida a variante Financiamento, que já era a tabela vinculada ao empreendimento.",
+    "Attrium Icaraí não apareceu no pacote atual da pasta SOTER; como a auditoria de Books e 11 pastas de Tabelas ficou incompleta, o empreendimento não foi removido automaticamente."
+  ]
+}
