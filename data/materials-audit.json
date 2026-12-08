@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-12-02",
   "entrypoint": "https://linktr.ee/corretorSPIN",
-  "status": "complete",
+  "status": "partial",
   "scope": {
     "tableFolders": 42,
     "tableSourceFiles": 142,
@@ -1010,7 +1010,7 @@
     }
   ],
   "lastInventoryCheckedAt": "2026-12-02",
-  "lastTablesUpdatedAt": "2026-12-02",
+  "lastTablesUpdatedAt": "2026-12-08",
   "lastBooksComparedAt": "2026-12-02",
   "lastTablesInventoryCheckedAt": "2026-12-02",
   "lastFullSourceAuditAt": "2026-12-02",
@@ -1046,5 +1046,17 @@
     "bookBinaryComparison": "complete; 134 identical SHA-256 vs 2026-11-23",
     "driveMapFoldersChecked": 84,
     "lastFullAuditAt": "2026-12-02"
+  },
+  "partialUpdate": {
+    "date": "2026-12-08",
+    "report": "data/table-update-2026-12-08.json",
+    "tablesDownloaded": 98,
+    "catalogTablesReviewed": 30,
+    "driveFilesReplaced": 27,
+    "booksFullyReconciled": false,
+    "blockedScopes": [
+      "11 pastas de Tabelas ausentes do ZIP integral",
+      "download integral de Books expirou em duas tentativas"
+    ]
   }
 }
