@@ -1,0 +1,1224 @@
+{
+  "checkedAt": "2026-12-09",
+  "type": "tables",
+  "current": [
+    {
+      "path": "NOVOLAR/Tabela de Vendas Green Life - Agosto 2026.pdf",
+      "bytes": 959938,
+      "sha256": "27b6d88432c4b714f7585298bd1d4f88fe61c032d0bba4b1db4b14e37f7c69c9"
+    },
+    {
+      "path": "LRM/Tabela de Vendas Calle Sardegna - Julho 2026.pdf",
+      "bytes": 294406,
+      "sha256": "8bac0443d498ea67506ff7d259f373aac5684d46e15413be988c5d66caf7a995"
+    },
+    {
+      "path": "LRM/Tabela de Vendas Scenarium - Outubro 2026.pdf",
+      "bytes": 296541,
+      "sha256": "ac892ad32f015d33bd9cf9251113efe48aa2ed1e413464bf04ecde6f03301c86"
+    },
+    {
+      "path": "LRM/Tabela de Vendas Solo - Dezembro 2026 (2).pdf",
+      "bytes": 313438,
+      "sha256": "a5f6f2650198cc6e534c0e5053bfc584af449a5076368c4aa25be9d54f4609ac"
+    },
+    {
+      "path": "JPR/Tabela de Vendas Uni Home Studio - Novembro 2026 (2).pdf",
+      "bytes": 69323,
+      "sha256": "1f68b5cbf5e50cf3586698b43fec34ae2c947ddcaccb863f585369e701adae83"
+    },
+    {
+      "path": "JOÃO FORTES/Tabela de Vendas Terramarine - Dezembro 2026.pdf",
+      "bytes": 475162,
+      "sha256": "0995474d3801d187bf0af8754cfc23b71477c4fdf4e097073e28ea313d68bf06"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Business - Dezembro 2026.pdf",
+      "bytes": 171109,
+      "sha256": "f37f769e3ded852d37dd7c9856b65dec34ec94334b17dceaa31d2d2d310a5e0c"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Marina - Dezembro 2026.pdf",
+      "bytes": 270051,
+      "sha256": "ccbab16e5df28ff27dae5821afa4d4a4d046c2b2444c7f5fb7bccb26fd9dc58e"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Serena - Dezembro 2026.pdf",
+      "bytes": 271702,
+      "sha256": "9e6d81038e66492e71f06f9335cf97699bdba0b2a9f82deac258b5a28d9b8ac1"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Triunfo - Dezembro 2026.pdf",
+      "bytes": 327136,
+      "sha256": "61de6b248eab34bef1abd1411b622e1333b17a45f8e84502aa98ee918ffe78e1"
+    },
+    {
+      "path": "HABITARE/Tabela de Vendas Lazuli - Novembro 2026 (2).pdf",
+      "bytes": 407993,
+      "sha256": "7d1557d5a7679507cfbfffbb50632b84d534b31ec52b255e519c7bdfa099ba4a"
+    },
+    {
+      "path": "HABITARE/Tabela de Vendas Sou Mais Charitas - Novembro 2026.pdf",
+      "bytes": 358444,
+      "sha256": "9be29e6623203c77a950ebc54aa05aaa313239a3a4d96cae85d12f97b539f3a7"
+    },
+    {
+      "path": "HABITARE/Tabela de Vendas Sou Mais Icaraí - Novembro 2026.pdf",
+      "bytes": 515977,
+      "sha256": "29fda80abbaf2e9af7ce26e96638eaabdd37dcdca88087db008985b02919b9fe"
+    },
+    {
+      "path": "HABITARE/Tabela de Vendas Sou Mais Itacoá - Novembro 2026.pdf",
+      "bytes": 171857,
+      "sha256": "8fedcad87340e3e373056240bcd1fd1b1382afd1ad14bcb9bc70b12ff1bc552a"
+    },
+    {
+      "path": "HABITARE/Tabela de Vendas Sou Mais Wellness Charitas - Novembro 2026.pdf",
+      "bytes": 305404,
+      "sha256": "1bae4036fc2323061bf3a550faf105d4f304d6872160db1cae3f46d344af111a"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Arend - Dezembro 2026.pdf",
+      "bytes": 1885707,
+      "sha256": "d8fcd435d9156172b2d9fa913128d76d33f7c6c1a4492ff95cf6f8b1cf1f0476"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Duetto - Dezembro 2026 (Atualizada).pdf",
+      "bytes": 1127063,
+      "sha256": "44845e01cd1a2ccc9983e99fc0de91b54065622338beced3306338ad8dd0b439"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Duetto - Diretor Vinicius - Dezembro 2026.pdf",
+      "bytes": 183217,
+      "sha256": "d7ee4681280f351d37b8bff1b25cf6c6078498b0911705ce7fe6a29eaf8147c9"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Fazenda Fillomena VR2 - Dezembro 2026.pdf",
+      "bytes": 980079,
+      "sha256": "edb49eb96c4c55e191aa81eb4d99f8edf448ca4b7f960b8b58ebfd9f40747211"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Íle - Dezembro 2026.pdf",
+      "bytes": 1914071,
+      "sha256": "85d4aff90a6d858c2a3f9527708aba9c07ce6ea92f79d70cb878222c55844c35"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas SD40 - Dezembro 2026 (Atualizada).pdf",
+      "bytes": 871564,
+      "sha256": "606c4a9db40b56b52a4b1588c9376bf1f06972c4f18a823a5caed374a36c2fca"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas SD40 - Unidades do socio Vinicius - Dezembro 2026.pdf",
+      "bytes": 135479,
+      "sha256": "f02a2b98a73bf42c128366e02bb140314f948cf4150888ca0e3d2a4ff5e206d7"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Maris - Dezembro 2026.pdf",
+      "bytes": 570154,
+      "sha256": "2bb32c25f956f621dfc3a42b3773eb42fed10150dec79283d06c633b0ec57884"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Neo Design - Dezembro 2026.pdf",
+      "bytes": 492679,
+      "sha256": "38dcac3d63faaf95c916e83906a632d7018bc4ef8f4bd2140e6822f6bf10f8dc"
+    },
+    {
+      "path": "ELVAS/Tabela de vendas Reserva dezembro - 2026 1 (1).pdf",
+      "bytes": 668725,
+      "sha256": "00cd57c457029b4a0e6aba7f6b27fb6f3a5c6277675a69c95513502614e376ec"
+    },
+    {
+      "path": "ELVAS/Tabela de vendas Upside - dezembro 2026 (1).pdf",
+      "bytes": 446743,
+      "sha256": "166a70dd50e7c58c5e18ab7b4c68fe1084e36103b31fdd23b7218399d122e14a"
+    },
+    {
+      "path": "CURY/Tabela de Vendas Caminhos da Guanabara Financiada Repasse Imediato - Novembro 2026.pdf",
+      "bytes": 557653,
+      "sha256": "22b3c246454e606ead7ff75263b1f23720bfd1da0704a290bec9f6b5aa06290c"
+    },
+    {
+      "path": "CURY/Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf",
+      "bytes": 897492,
+      "sha256": "b6474fffa94d682c258d1d344ceab63b06ae9d55eb2215cadc06e3b0525c1ded"
+    },
+    {
+      "path": "CURY/Tabela de Vendas RB220 Financiada - Novembro 2026.pdf",
+      "bytes": 185441,
+      "sha256": "1be56c1fbc8c0f8854b05e10f5835c30bd70ccbc02f91db38f5c414668e8329d"
+    },
+    {
+      "path": "CURY/Tabela de Vendas The Pier Financiada Repasse Imediato - Novembro 2026.pdf",
+      "bytes": 241656,
+      "sha256": "78537292e1d7f48887036c5833d9a3aa91343743fd7a678f33d4518c1613b9ee"
+    },
+    {
+      "path": "CEU/Tabela de Venda - 141 Living - Dezembro_26.pdf",
+      "bytes": 322978,
+      "sha256": "7836b050b98514220b2ce201bd99094939db3b7df69d3adedd6934462c5948a4"
+    },
+    {
+      "path": "CEU/Tabela de Venda - Bäume - Dezembro_26.pdf",
+      "bytes": 321625,
+      "sha256": "4112668c34b32755cd0bf0154634f22c893508eafa773bafa7d6e46366b60d67"
+    },
+    {
+      "path": "CEU/Tabela de Venda - Maria Maria - Dezembro_26.pdf",
+      "bytes": 349368,
+      "sha256": "358c77dfc4e5706dab3913b86087365bc9aa1d60ed7bad4a999f8b5eee225a13"
+    },
+    {
+      "path": "CEU/Tabela de Venda - Nomad - Dezembro_26.pdf",
+      "bytes": 323883,
+      "sha256": "78dfab09b5033632f00f9cf73fba5bb277fca36626f867a95c9e4755940ce227"
+    },
+    {
+      "path": "CEU/Tabela de Venda - Tao - Dezembro_26.pdf",
+      "bytes": 575740,
+      "sha256": "8d85d7c21262c22a6bf9ba7fc9e8836a645d7d1a66e3642555789c04daffad7d"
+    },
+    {
+      "path": "CEU/Tabela de Vendas 141 Living (Permutante) - Junho 2026.pdf",
+      "bytes": 62463,
+      "sha256": "eacf3fe85b3f91f9d37b9ef33177d73f3b02b20c2963e6cd9133c932730f4753"
+    },
+    {
+      "path": "BACOS/Tabela de Venda PEBE 74 - Outubro 2026.pdf",
+      "bytes": 187103,
+      "sha256": "e2b3b2fe394ccdda856581219610d0f706e9c9a38d5a7f20339ab5a478472536"
+    },
+    {
+      "path": "BACOS/Tabela de Vendas  Oka Icarai - Outubro 2026.pdf",
+      "bytes": 178748,
+      "sha256": "342a91b77b3a8f0c1373458aec1be57f3cf71127fcfdc0d2d862f05850db62ab"
+    },
+    {
+      "path": "BACOS/Tabela de Vendas Oka São Francisco - Junho 2026.pdf",
+      "bytes": 328312,
+      "sha256": "2ed9519a6dbd167c039944dab1536517cd1772780ed6a8728c1c590857c282b2"
+    },
+    {
+      "path": "BACOS/Tabela de Vendas Seven Avenue - Novembro 2026.pdf",
+      "bytes": 136010,
+      "sha256": "b09ccb206a6f6d6ef46acdad22d36fbc93631ae42f5d18e6c3af65c51afd1e72"
+    },
+    {
+      "path": "BACOS/Tabela de Vendas Singular - Novembro 2026.pdf",
+      "bytes": 234339,
+      "sha256": "dbd4f47bfb379bc96e2cac8dbfbd685402125e61e00200b4b47281ccb65b1a7d"
+    },
+    {
+      "path": "BACOS/Tabela de Vendas Style - Outubro 2026.pdf",
+      "bytes": 154584,
+      "sha256": "eb57ccec7fbcc78068f2f6b6d6b31b557a8355c896dddfa2d7eb9478b831329f"
+    },
+    {
+      "path": "FALVES/Tabela de Vendas  Mok 132 - Agosto 2026.pdf",
+      "bytes": 640200,
+      "sha256": "dc467d7189dd2b0cd39b67861d2e1771b6472581ec4489eab32128d21d54b7cf"
+    },
+    {
+      "path": "FALVES/Tabela de Vendas Cascais Estrada Froes - Novembro 2026.pdf",
+      "bytes": 635500,
+      "sha256": "d565e62b01148b6743195207270519e9c30d32da7cb222891f2b5dc6d4f55357"
+    },
+    {
+      "path": "FALVES/Tabela de Vendas Namas - Março 2026.pdf",
+      "bytes": 426163,
+      "sha256": "a04a27a0b4b1970567223638ee9bccae92edaa7a614ce233f7270cead25075e7"
+    },
+    {
+      "path": "FALVES/Tabela de Vendas Trend By Falves - Maio 2026 (Lançamento).pdf",
+      "bytes": 285750,
+      "sha256": "1550d6221819be701085e3d03f079d19c5fd314dc1956d68fee0b0cb74b536b4"
+    },
+    {
+      "path": "Emccamp/Espelho de preços Orla Guanabara.pdf",
+      "bytes": 269894,
+      "sha256": "cb77848cfdd669d9ec30343911a0448248a0395eb71942f22d6cf208964feb88"
+    },
+    {
+      "path": "Emccamp/Tabela de Vendas Orla Guanabara - Novembro 2026 - Lançamento.pdf",
+      "bytes": 730250,
+      "sha256": "9bcb5229781ac4cc314111f353d28586858b896303da7d68e406b34309231825"
+    },
+    {
+      "path": "MRC/Tabela de Vendas 115 Tapuias - Outubro 2026.pdf",
+      "bytes": 208642,
+      "sha256": "7242a76d7cc0d868b56b7de52c5f7228d4dfa04ae3a5306344daccfc879053d7"
+    },
+    {
+      "path": "Smart Ville/Tabela de Vendas Smart Ville - Modulo 1  - Outubro 2026.pdf",
+      "bytes": 272565,
+      "sha256": "09b68b82af8033342390b89da5dfacde87f4db51c565cfe3d8f0ddcadda6fde9"
+    },
+    {
+      "path": "Fazenda Fillomena/Tabela de Vendas Fazenda Fillomena Anasa - Dezembro 2026.pdf",
+      "bytes": 402743,
+      "sha256": "29a0212dfca6ea168129168f50cfb4842c246d183aac6db4c5834c2a38988d9a"
+    },
+    {
+      "path": "Fazenda Fillomena/Tabela de Vendas Fazenda Fillomena VR2 - Outubro 2026.pdf",
+      "bytes": 1212398,
+      "sha256": "0c7f756581c3e4eea7b89aefc3e01f0a2e9b6a094b84d7b44c6bdceead9bc4b3"
+    },
+    {
+      "path": "Golden Realty/Tabela de Vendas Velas ao Vento - Junho 2026.pdf",
+      "bytes": 25190663,
+      "sha256": "f1d744464b45c648bbc8e1a0acc23e3bde022a7c4d73515f07966526c11852f5"
+    },
+    {
+      "path": "JM/Tabela de Vendas JM - 141 Living - Fev_2026.pdf",
+      "bytes": 31939,
+      "sha256": "0bab0cb75134a102c6b335c3907a260b01d96531120b1edcc65bee72da59d462"
+    },
+    {
+      "path": "EQUIPE/Tabela de Vendas Mare Blu - Setembro 2026.pdf",
+      "bytes": 298240,
+      "sha256": "b33fd3a3e79c6edd58378593a49782f2b0c55d803839f43b77b2cb94b342535b"
+    },
+    {
+      "path": "NATUS/Tabela de Venda - Golden Ville Residence - Julho_2026.pdf",
+      "bytes": 17219,
+      "sha256": "1e17ad204d14d181d7e344cf6f6ee261b77d60784fde017e5a032f19a63cc3b1"
+    },
+    {
+      "path": "FEFM/Tabela de Vendas Santa Bárbara - Março 2026.pdf",
+      "bytes": 576853,
+      "sha256": "a620f087a000a085dfbbc7dee34b4fd68af0964d5ac291e107192fa45728f789"
+    },
+    {
+      "path": "GPCON/Tabela de Vendas Green Open - Julho 2026.pdf",
+      "bytes": 940833,
+      "sha256": "90ce4931b52b4c03318bb1c81295258910a7dcfa38f69b7c214b864b7296c5cb"
+    },
+    {
+      "path": "GPCON/Tabela de Vendas Niterói Open - Fevereiro 2026.pdf",
+      "bytes": 923799,
+      "sha256": "d698f27856663e4ed02b11b7b52cf006ddac3bd0a1d493aab8113127286800c3"
+    },
+    {
+      "path": "PA5/Tabela de Vendas Gael - Dezembro 2026.pdf",
+      "bytes": 125059,
+      "sha256": "c0ef17201f99cbf2d0862ecf737d05e8e3250c74964b5c83828a9ae51af2a382"
+    },
+    {
+      "path": "PA5/Tabela de Vendas Monier - Dezembro 2026.pdf",
+      "bytes": 77455,
+      "sha256": "43e035f5bdc5f5c3469167030556708cd3d69062c43877b2fa2959b4c0b70a3f"
+    },
+    {
+      "path": "4MX/Tabela de Vendas Jardin Di Grazielle - Novembro 2026.pdf",
+      "bytes": 359985,
+      "sha256": "bfc0e9a96b1689fb31f2ef661f151987dd1b5d2e03da2b32d6c243c328394418"
+    },
+    {
+      "path": "SELLING/Tabela de Vendas Selling - Flua - Set_2026.pdf",
+      "bytes": 112431,
+      "sha256": "6b558c4448eb26ecdb9dcb86532b306036530c92331a246fc6a2f61cd6a774ee"
+    },
+    {
+      "path": "SELLING/Tabela de Vendas Selling - Jardim Itacoa - Set_2026.pdf",
+      "bytes": 140103,
+      "sha256": "a79e6ce3bc1f5d0508b86eaa39b9b53ae0644b47e4f4675f759b6465e069a098"
+    },
+    {
+      "path": "SELLING/Tabela de Vendas Selling - Jardim Ubá Maricá - Set_2026.pdf",
+      "bytes": 109930,
+      "sha256": "068c5cc0a3c28a4499a00feb927ebfd32595707f6cad3b18e8017cf855bfa9f2"
+    },
+    {
+      "path": "SELLING/Tabela de Vendas Selling - Living 141 - Set_2026.pdf",
+      "bytes": 80765,
+      "sha256": "217124b64cf22a4c3120835d544ff0c570c1a09d8c7a7c8505631013cdead102"
+    },
+    {
+      "path": "SELLING/Tabela de Vendas Selling - Oka Icarai _ Set_2026.pdf",
+      "bytes": 144592,
+      "sha256": "57f5fe95981e5419fc1f8a4ed58617b37c443f6c6c8a2d56b190ebd5f9970b0c"
+    },
+    {
+      "path": "SELLING/Tabela de Vendas Selling - Reserva Natural - Set_2026.pdf",
+      "bytes": 83500,
+      "sha256": "261baaa621494874bf7189b5e19133074c043692b0cba8507d5b41300662571b"
+    },
+    {
+      "path": "SELLING/Tabela de Vendas Selling - Viva Búzios 2 - Set_2026.pdf",
+      "bytes": 127428,
+      "sha256": "b86e7cd9cfe8c71edf31a32b93e8c68bb1d5842fcfacc6bb6f8dffea751bb13d"
+    },
+    {
+      "path": "ARETÊ BUZIOS/Tabela de Vendas Arandu Fase 1, 2 e 3 - Outubro 2026.pdf",
+      "bytes": 340840,
+      "sha256": "610978a1dc3e4b047a8eae97194a9edcd3efc12f192c89aef39f6968fb1e738a"
+    },
+    {
+      "path": "ARETÊ BUZIOS/Tabela de Vendas Casas Decoradas - Outubro 2026.pdf",
+      "bytes": 125982,
+      "sha256": "0f3028e511f1e75f6fde7390464a27fe59bd0f71094a08efb1548c0a9cadc05a"
+    },
+    {
+      "path": "ARETÊ BUZIOS/Tabela de Vendas Lotes Ybira - Outubro 2026.pdf",
+      "bytes": 128480,
+      "sha256": "8cf84801782f11cb8bbba480f7cadfdccc5e8cd10057e3e5898c65a6dedd211f"
+    },
+    {
+      "path": "ARETÊ BUZIOS/Tabela de Vendas Marina Lotes Q72 e 76 - Outubro 2026.pdf",
+      "bytes": 74599,
+      "sha256": "a82fa59bd9e69906e0fd6ae468eda73802f05c549f77bc4526257ce751cfa0db"
+    },
+    {
+      "path": "ARETÊ BUZIOS/Tabela de Vendas Toriba NO Q20 - Outubro 2026.pdf",
+      "bytes": 148394,
+      "sha256": "37dde523b12880227394b72d0a7e1faba7ba68e77015d74cce7d28f234e5d160"
+    },
+    {
+      "path": "ARETÊ BUZIOS/Tabela de Vendas Toriba Sul - Outubro 2026.pdf",
+      "bytes": 107896,
+      "sha256": "a44888aaf2cfe8786fc18ae98787842b9d571b08fd54c2cf877875e8769e33cd"
+    },
+    {
+      "path": "ARETÊ BUZIOS/Tabela de Vendas Vista Ybira - Outubro 2026.pdf",
+      "bytes": 120308,
+      "sha256": "0ceba17b24f5389487ae1c9cc295766bdffd375108b1794149fb6298ed2a300a"
+    },
+    {
+      "path": "MEDEIROS/Tabela de Vendas Jardim Itacoá - Novembro 2026.pdf",
+      "bytes": 268202,
+      "sha256": "eb805f04c4e30a10201d3215d0792e4423c81122909e64864c434556caf66de9"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Venda - Dahlia - Nov_2026.pdf",
+      "bytes": 222466,
+      "sha256": "f35b8d080f212a580465f7b3bb47dc129f6223dfd4539dec41f069e2ea0fc1d0"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Venda - Dianthus - Nov_2026.pdf",
+      "bytes": 234625,
+      "sha256": "43d15dd73b113471d3c9bd269a608a696492d93f699d60d231bf1d3e0ef2f08b"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Venda - Florescer - Nov_2026.pdf",
+      "bytes": 274397,
+      "sha256": "df310672ebde8d19ce937f8ddb5f05915f0adb92bceb47c274b0b4b5cbfd3ea7"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Venda - Giardino di Verona - Nov_2026.pdf",
+      "bytes": 222366,
+      "sha256": "a5db9d60b7752267ab79cbf25bb56436815593fee3517113732d5ac97240e026"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Vendas Bougainvillea - Maio 2026.pdf",
+      "bytes": 54789,
+      "sha256": "c65ca05bdf60a10196dcf78cae81da8699057dd83e40d84704693ea6b7a12b5a"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Vendas Flores de Maio - Maio 2026.pdf",
+      "bytes": 65061,
+      "sha256": "60a371737d670f593e36f4027ae0276e6c8d41cc45fc061f9a3170829d147fbd"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Vendas Hortensia - Maio 2026.pdf",
+      "bytes": 60488,
+      "sha256": "bae02c9270bb6b6412096623f2b48a9df50111c19db086c9ef52e17220dcf3cf"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Vendas Lirios do Vale - Maio 2026.pdf",
+      "bytes": 55636,
+      "sha256": "837605bab5da084a838a07092f8d77879be19b2fbff01a0c90960a191dd2a29f"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Vendas Lothus - Novembro 2026.pdf",
+      "bytes": 316358,
+      "sha256": "d0f4e2280557f8e0e384a0757b59ba284eb21c3e05408537cda1273cac6e0991"
+    },
+    {
+      "path": "RJ ENGENHARIA/Tabela de Vendas Violeta - Maio 2026.pdf",
+      "bytes": 53908,
+      "sha256": "39002a17af3c18bc393c26fbad9f51ff03b802078e85d866c052b5b0e829768a"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Experience - Dezembro 2026.pdf",
+      "bytes": 641399,
+      "sha256": "0cfa3e6586245d478e97829fc001cfafdee243b8f2a04311f9ac13724d9413b4"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Ibiza 2 Fase - Dezembro 2026 - Permutante.pdf",
+      "bytes": 1254804,
+      "sha256": "e410f160d74fffdac23c2c1338b363e148e2800c35c8b87523e5849afef7405f"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Oceanica - Dezembro 2026.pdf",
+      "bytes": 965596,
+      "sha256": "7ad63f3b1d49808cf611c3b3cddf6e49b124c547a573066d3aebe594ba43ff09"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de vendas Oceanica Promocional - Dezembro 2026 (2).pdf",
+      "bytes": 530041,
+      "sha256": "b3a8ad66f13a2712c94caec83ee3a7fb1f26e19fdc8d145a2451e30f44a67bd0"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Riviera - Dezembro 2026.pdf",
+      "bytes": 274497,
+      "sha256": "9d026d6d43ad4260cb87f5ad0632cc73768c3d542597953b09ca136afd412f8d"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Solaris - Dezembro 2026.pdf",
+      "bytes": 379261,
+      "sha256": "f6bc30826741d3c1afaa24e7d4a685780532cbc6c4c6ad62ad577b5d86155c2b"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Way Última Fase - Dezembro 2026.pdf",
+      "bytes": 501892,
+      "sha256": "0d739c657a97880b2c91b9a42a5daae136639fbeb6d502f8d131b471df45d46a"
+    },
+    {
+      "path": "JOAMA/Tabela de Vendas Althea - Novembro 2026.pdf",
+      "bytes": 334322,
+      "sha256": "44b1ae180dbce7977e2287c36a95ae82d8eb0d3b1173b723496b050ad5f17eca"
+    },
+    {
+      "path": "JOAMA/Tabela de Vendas NP38 - Novembro 2026.pdf",
+      "bytes": 322326,
+      "sha256": "78b81f4bf4c5b4fc27e6ad22cf2ed09b6cdd49adeb3e96c93a46e28e495a9149"
+    },
+    {
+      "path": "Meu Crescer/Tabela de Vendas Meu Crescer Niterói - Junho 2026.pdf",
+      "bytes": 181552,
+      "sha256": "b4cc99bf77eb7dd6f8eef7f497d3284851890b049ce8e83846a34b64add07b20"
+    },
+    {
+      "path": "MRV/Tabela de Vendas Bosque das Amendoeiras - Março 2026.pdf",
+      "bytes": 440481,
+      "sha256": "6c4e458f7f6fb2a4d57a3c732a766cfcb9132be38bddbf9e896972156bc317a2"
+    },
+    {
+      "path": "MRV/Tabela de Vendas estoque geral - MRV - Março 2026.pdf",
+      "bytes": 1271855,
+      "sha256": "d652277158d05aa7722bbc220a00d083c0a4a527db74426d1e589ab361a76b3b"
+    },
+    {
+      "path": "MRV/Tabela de Vendas Império do Ouro - Março 2026.pdf",
+      "bytes": 455383,
+      "sha256": "1aec85ed5b9d11454e6fb52138267424ea99e720b9084376adc07a67cc96cd7c"
+    },
+    {
+      "path": "MRV/Tabela de Vendas Mar de Trindade - Março 2026.pdf",
+      "bytes": 450133,
+      "sha256": "03c1da18422a71df479bcc947ca8ebfbcfd9dff157be61b29b347223e99f396f"
+    },
+    {
+      "path": "METTA/Tabela de Vendas Wind Oceânica - Dezembro 2026.pdf",
+      "bytes": 836830,
+      "sha256": "30dac72a180cb1ad1ae41afaf3a4188fa930049397ef1b4902a72341d0f970c3"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Brise By Conviva - Dezembro 2026.pdf",
+      "bytes": 156991,
+      "sha256": "8fdd42559aadfa7f83f8fc29abb3e42c25aed6915b1a58a89fa097a87033e406"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Camboinhas - Dezembro 2026.pdf",
+      "bytes": 165437,
+      "sha256": "431b2e0d8eac56b16b09d8ed8d58d8b61a14591f51460973ea10b539db6489a5"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Charitas - Novembro 2026.pdf",
+      "bytes": 202760,
+      "sha256": "734970c8228a0f56525933e3678919ba47022045b684e0d01d929558e7aff0dc"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Icaraí - Dezembro 2026.pdf",
+      "bytes": 494471,
+      "sha256": "45425e37fcc0c2c0a56e17775a0b8bdacac73d565d515a6158bce7d79ebe5f99"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Itacoá - Dezembro 2026.pdf",
+      "bytes": 151068,
+      "sha256": "817512d2617d9db19ef34279ff094558f182bba6ee519611eb46bad5e1cc7485"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Life Camboinhas - Dezembro 2026.pdf",
+      "bytes": 309882,
+      "sha256": "c0440fe2f06506ba55bc02c5daf1bddc2101519e32ceed656f6a0b2a5a754cfe"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Life Ingá - Dezembro 2026.pdf",
+      "bytes": 157654,
+      "sha256": "020ee6ff81d3eee8f531dd1a34392bacdab8ae2697cf6410ff61f793d67a1c11"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Piratininga - Dezembro 2026.pdf",
+      "bytes": 169283,
+      "sha256": "6605d6f401ffb5efc6caba851cc09e42502f921d852e6476750caa30e472f578"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Piratininga II - Dezembro 2026.pdf",
+      "bytes": 117106,
+      "sha256": "4e4776fcb0f2af8c88562d4ad2b8bbff3bf3c9500232ef91edb970301f8215f2"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Nice Camboinhas - Dezembro 2026.pdf",
+      "bytes": 113701,
+      "sha256": "565d2cd4b665ddfe03844f8c2f6588bb835d44cd6f80cbe9d2f18b29ed2566df"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Tresor Dior - Dezembro 2026.pdf",
+      "bytes": 165760,
+      "sha256": "525f296a0912f7361c0eb0e96ba876b0fefccf9c28bbebeeebef0054f997957c"
+    },
+    {
+      "path": "TEGRA/Tabela de Vendas Claris - Novembro 2026.pdf",
+      "bytes": 1738386,
+      "sha256": "3e0df5048332018057bbb75e0a98067d052188946c6379b009d449e77bc3bb03"
+    },
+    {
+      "path": "TEGRA/Tabela de Vendas Flua permutante - Janeiro 2026.pdf",
+      "bytes": 70644,
+      "sha256": "a4118bf53aff5b7744cf7b4e75b6163cf036ec129bde7f1dd7592cd58e6ecf8e"
+    },
+    {
+      "path": "TEGRA/Tabela de Vendas Gaea - Novembro 2026.pdf",
+      "bytes": 1971701,
+      "sha256": "05057db637e1553aff3ec56a9a6883e2b9b07be295ab32fb7d90a62f690b107a"
+    },
+    {
+      "path": "TEGRA/Tabela de Vendas Kronos By Tegra - Novembro 2026.pdf",
+      "bytes": 455720,
+      "sha256": "5aeb1e24ec3250671ea8ccdf34cd3a026218ceba9c476bf69a5fe4ba15b10736"
+    },
+    {
+      "path": "TEGRA/Tabela de Vendas Península Gran Thai - Novembro 2026.pdf",
+      "bytes": 1435617,
+      "sha256": "8ba4ee2ec1864eaacb1b35d952a130775203b17b0828dfed6099ec2357ae2245"
+    },
+    {
+      "path": "TEGRA/Tabela de Vendas Península Singular - Novembro 2026.pdf",
+      "bytes": 1240909,
+      "sha256": "9d614c9a77f03481d7bf525546d03277db983e603cafee299a7e43a0231a2eab"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas DaVinci - Dezembro 2026.pdf",
+      "bytes": 474565,
+      "sha256": "87cc14bd45644f8cc4c9bba36622bb62fc63c3caf49e3900e1f70bedf8f1c105"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Orla Bardot - Dezembro 2026.pdf",
+      "bytes": 166826,
+      "sha256": "5368f8264d0bbd0e86a067acd8dcddb9057ab0d331edc7db83bc7a5ea52e06c0"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
+      "bytes": 323080,
+      "sha256": "4c93e7574ff4ea260fdadef342a2edd3803911640c96e44c7bf7a39bffec135d"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Viva Búzios 2 - Dezembro 2026.pdf",
+      "bytes": 505328,
+      "sha256": "572f7c6711a80c42bf710f2b07be6edbecd2242af2658d61908992ea180361a2"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Clarice - Dezembro 2026.pdf",
+      "bytes": 238734,
+      "sha256": "81fbdfe9ab3e8f6374f8dbf1c11f15e42093a9a11bfe125cd6cbd752914dbe2f"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Ion Icaraí - Dezembro 2026.pdf",
+      "bytes": 565275,
+      "sha256": "03799aef49581f69e303f62b376ef74c0b1f4e125a1d10ef20844ec2399067dd"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Maestro - Dezembro 2026.pdf",
+      "bytes": 411020,
+      "sha256": "a424080b70387fe7e237714af2445402bb226a83ad6f4bdbebfdffc65fc413ec"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Origem - Dezembro 2026.pdf",
+      "bytes": 631922,
+      "sha256": "d51c95b4221f7d6619cb30a8b312bac05b04e5dd6d428e80e8e3729cf9f96474"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Pulse - Dezembro 2026.pdf",
+      "bytes": 275276,
+      "sha256": "55a67804b48be43a6db075b63d07fa41026fd553f5ee45d440656177a393a28a"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas The Grove - Dezembro 2026.pdf",
+      "bytes": 367620,
+      "sha256": "a5d5c20aba2bdef71d52d1d376979c4a89cb0075073b4cef8cecb0b661ef24be"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Visi - Julho 2026.pdf",
+      "bytes": 571242,
+      "sha256": "8b1938b8a9cf03d7f88fd6929eb35d42d44f94ccd787fd613f2317ba27a81d6b"
+    },
+    {
+      "path": "RDR/Tabela de Vendas Soul Fonseca - Dezembro 2026.pdf",
+      "bytes": 261745,
+      "sha256": "f3c2870a58ebb0f35dc50fdde39ffc4a2c23ba1291887bc5b51107d5cace6183"
+    },
+    {
+      "path": "RDR/Tabela de Vendas Sun In - Dezembro 2026.pdf",
+      "bytes": 261083,
+      "sha256": "130db865acabe864fac56d7f5020598da4deed86088d3509026b4b38bc0d7880"
+    },
+    {
+      "path": "RAMABE/Tabela de Vendas Maren By RAMABE - Dezembro 2026.pdf",
+      "bytes": 563661,
+      "sha256": "0a1a4d6d534ddeaae38980cd459d83044b0798c090b8de63200e4f328b682336"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
+      "bytes": 333364,
+      "sha256": "2b40dacc8620c966f66b7d3d661cb9663440c4acf798d88214a0c2e20d0199b4"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Nirvana - Dezembro 2026.pdf",
+      "bytes": 257044,
+      "sha256": "e8a9c095e00f80c82a62e07976d587399215f0b3fbd28767f041d85a0ac886bb"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Soma - Dezembro 2026.pdf",
+      "bytes": 599304,
+      "sha256": "d4c0091dee24b80a8e749a22fba2202980871abe2df01e51187b0ac55964bd94"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Stage - 100% na Obra - Dezembro 2026.pdf",
+      "bytes": 374601,
+      "sha256": "d634891ab8e5425d37b9be43720aa0607759377ca46e06bdb827190df30e1cf4"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
+      "bytes": 375252,
+      "sha256": "e77314a62458d3417358a08145b86e7e0b5e6b79f19c0ff3b92e63b652920f07"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Sunset - Dezembro 20266.pdf",
+      "bytes": 294356,
+      "sha256": "b71520fcdaaa91f4699608e870871cb7f5f8363107c9b379914a53e28b2a3ac9"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
+      "bytes": 252779,
+      "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd"
+    }
+  ],
+  "addedByHash": [
+    {
+      "path": "LRM/Tabela de Vendas Solo - Dezembro 2026 (2).pdf",
+      "bytes": 313438,
+      "sha256": "a5f6f2650198cc6e534c0e5053bfc584af449a5076368c4aa25be9d54f4609ac"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Business - Dezembro 2026.pdf",
+      "bytes": 171109,
+      "sha256": "f37f769e3ded852d37dd7c9856b65dec34ec94334b17dceaa31d2d2d310a5e0c"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Marina - Dezembro 2026.pdf",
+      "bytes": 270051,
+      "sha256": "ccbab16e5df28ff27dae5821afa4d4a4d046c2b2444c7f5fb7bccb26fd9dc58e"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Serena - Dezembro 2026.pdf",
+      "bytes": 271702,
+      "sha256": "9e6d81038e66492e71f06f9335cf97699bdba0b2a9f82deac258b5a28d9b8ac1"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Triunfo - Dezembro 2026.pdf",
+      "bytes": 327136,
+      "sha256": "61de6b248eab34bef1abd1411b622e1333b17a45f8e84502aa98ee918ffe78e1"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Duetto - Dezembro 2026 (Atualizada).pdf",
+      "bytes": 1127063,
+      "sha256": "44845e01cd1a2ccc9983e99fc0de91b54065622338beced3306338ad8dd0b439"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Fazenda Fillomena VR2 - Dezembro 2026.pdf",
+      "bytes": 980079,
+      "sha256": "edb49eb96c4c55e191aa81eb4d99f8edf448ca4b7f960b8b58ebfd9f40747211"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas SD40 - Dezembro 2026 (Atualizada).pdf",
+      "bytes": 871564,
+      "sha256": "606c4a9db40b56b52a4b1588c9376bf1f06972c4f18a823a5caed374a36c2fca"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas SD40 - Unidades do socio Vinicius - Dezembro 2026.pdf",
+      "bytes": 135479,
+      "sha256": "f02a2b98a73bf42c128366e02bb140314f948cf4150888ca0e3d2a4ff5e206d7"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Maris - Dezembro 2026.pdf",
+      "bytes": 570154,
+      "sha256": "2bb32c25f956f621dfc3a42b3773eb42fed10150dec79283d06c633b0ec57884"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Neo Design - Dezembro 2026.pdf",
+      "bytes": 492679,
+      "sha256": "38dcac3d63faaf95c916e83906a632d7018bc4ef8f4bd2140e6822f6bf10f8dc"
+    },
+    {
+      "path": "ELVAS/Tabela de vendas Reserva dezembro - 2026 1 (1).pdf",
+      "bytes": 668725,
+      "sha256": "00cd57c457029b4a0e6aba7f6b27fb6f3a5c6277675a69c95513502614e376ec"
+    },
+    {
+      "path": "ELVAS/Tabela de vendas Upside - dezembro 2026 (1).pdf",
+      "bytes": 446743,
+      "sha256": "166a70dd50e7c58c5e18ab7b4c68fe1084e36103b31fdd23b7218399d122e14a"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Experience - Dezembro 2026.pdf",
+      "bytes": 641399,
+      "sha256": "0cfa3e6586245d478e97829fc001cfafdee243b8f2a04311f9ac13724d9413b4"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Ibiza 2 Fase - Dezembro 2026 - Permutante.pdf",
+      "bytes": 1254804,
+      "sha256": "e410f160d74fffdac23c2c1338b363e148e2800c35c8b87523e5849afef7405f"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Oceanica - Dezembro 2026.pdf",
+      "bytes": 965596,
+      "sha256": "7ad63f3b1d49808cf611c3b3cddf6e49b124c547a573066d3aebe594ba43ff09"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de vendas Oceanica Promocional - Dezembro 2026 (2).pdf",
+      "bytes": 530041,
+      "sha256": "b3a8ad66f13a2712c94caec83ee3a7fb1f26e19fdc8d145a2451e30f44a67bd0"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Riviera - Dezembro 2026.pdf",
+      "bytes": 274497,
+      "sha256": "9d026d6d43ad4260cb87f5ad0632cc73768c3d542597953b09ca136afd412f8d"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Solaris - Dezembro 2026.pdf",
+      "bytes": 379261,
+      "sha256": "f6bc30826741d3c1afaa24e7d4a685780532cbc6c4c6ad62ad577b5d86155c2b"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Vendas Way Última Fase - Dezembro 2026.pdf",
+      "bytes": 501892,
+      "sha256": "0d739c657a97880b2c91b9a42a5daae136639fbeb6d502f8d131b471df45d46a"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Brise By Conviva - Dezembro 2026.pdf",
+      "bytes": 156991,
+      "sha256": "8fdd42559aadfa7f83f8fc29abb3e42c25aed6915b1a58a89fa097a87033e406"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Camboinhas - Dezembro 2026.pdf",
+      "bytes": 165437,
+      "sha256": "431b2e0d8eac56b16b09d8ed8d58d8b61a14591f51460973ea10b539db6489a5"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Icaraí - Dezembro 2026.pdf",
+      "bytes": 494471,
+      "sha256": "45425e37fcc0c2c0a56e17775a0b8bdacac73d565d515a6158bce7d79ebe5f99"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Itacoá - Dezembro 2026.pdf",
+      "bytes": 151068,
+      "sha256": "817512d2617d9db19ef34279ff094558f182bba6ee519611eb46bad5e1cc7485"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Life Camboinhas - Dezembro 2026.pdf",
+      "bytes": 309882,
+      "sha256": "c0440fe2f06506ba55bc02c5daf1bddc2101519e32ceed656f6a0b2a5a754cfe"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Life Ingá - Dezembro 2026.pdf",
+      "bytes": 157654,
+      "sha256": "020ee6ff81d3eee8f531dd1a34392bacdab8ae2697cf6410ff61f793d67a1c11"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Piratininga - Dezembro 2026.pdf",
+      "bytes": 169283,
+      "sha256": "6605d6f401ffb5efc6caba851cc09e42502f921d852e6476750caa30e472f578"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Piratininga II - Dezembro 2026.pdf",
+      "bytes": 117106,
+      "sha256": "4e4776fcb0f2af8c88562d4ad2b8bbff3bf3c9500232ef91edb970301f8215f2"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Nice Camboinhas - Dezembro 2026.pdf",
+      "bytes": 113701,
+      "sha256": "565d2cd4b665ddfe03844f8c2f6588bb835d44cd6f80cbe9d2f18b29ed2566df"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Tresor Dior - Dezembro 2026.pdf",
+      "bytes": 165760,
+      "sha256": "525f296a0912f7361c0eb0e96ba876b0fefccf9c28bbebeeebef0054f997957c"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas DaVinci - Dezembro 2026.pdf",
+      "bytes": 474565,
+      "sha256": "87cc14bd45644f8cc4c9bba36622bb62fc63c3caf49e3900e1f70bedf8f1c105"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Orla Bardot - Dezembro 2026.pdf",
+      "bytes": 166826,
+      "sha256": "5368f8264d0bbd0e86a067acd8dcddb9057ab0d331edc7db83bc7a5ea52e06c0"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
+      "bytes": 323080,
+      "sha256": "4c93e7574ff4ea260fdadef342a2edd3803911640c96e44c7bf7a39bffec135d"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Viva Búzios 2 - Dezembro 2026.pdf",
+      "bytes": 505328,
+      "sha256": "572f7c6711a80c42bf710f2b07be6edbecd2242af2658d61908992ea180361a2"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Clarice - Dezembro 2026.pdf",
+      "bytes": 238734,
+      "sha256": "81fbdfe9ab3e8f6374f8dbf1c11f15e42093a9a11bfe125cd6cbd752914dbe2f"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Ion Icaraí - Dezembro 2026.pdf",
+      "bytes": 565275,
+      "sha256": "03799aef49581f69e303f62b376ef74c0b1f4e125a1d10ef20844ec2399067dd"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Maestro - Dezembro 2026.pdf",
+      "bytes": 411020,
+      "sha256": "a424080b70387fe7e237714af2445402bb226a83ad6f4bdbebfdffc65fc413ec"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Origem - Dezembro 2026.pdf",
+      "bytes": 631922,
+      "sha256": "d51c95b4221f7d6619cb30a8b312bac05b04e5dd6d428e80e8e3729cf9f96474"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Pulse - Dezembro 2026.pdf",
+      "bytes": 275276,
+      "sha256": "55a67804b48be43a6db075b63d07fa41026fd553f5ee45d440656177a393a28a"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas The Grove - Dezembro 2026.pdf",
+      "bytes": 367620,
+      "sha256": "a5d5c20aba2bdef71d52d1d376979c4a89cb0075073b4cef8cecb0b661ef24be"
+    },
+    {
+      "path": "RDR/Tabela de Vendas Soul Fonseca - Dezembro 2026.pdf",
+      "bytes": 261745,
+      "sha256": "f3c2870a58ebb0f35dc50fdde39ffc4a2c23ba1291887bc5b51107d5cace6183"
+    },
+    {
+      "path": "RDR/Tabela de Vendas Sun In - Dezembro 2026.pdf",
+      "bytes": 261083,
+      "sha256": "130db865acabe864fac56d7f5020598da4deed86088d3509026b4b38bc0d7880"
+    },
+    {
+      "path": "RAMABE/Tabela de Vendas Maren By RAMABE - Dezembro 2026.pdf",
+      "bytes": 563661,
+      "sha256": "0a1a4d6d534ddeaae38980cd459d83044b0798c090b8de63200e4f328b682336"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
+      "bytes": 333364,
+      "sha256": "2b40dacc8620c966f66b7d3d661cb9663440c4acf798d88214a0c2e20d0199b4"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Nirvana - Dezembro 2026.pdf",
+      "bytes": 257044,
+      "sha256": "e8a9c095e00f80c82a62e07976d587399215f0b3fbd28767f041d85a0ac886bb"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Soma - Dezembro 2026.pdf",
+      "bytes": 599304,
+      "sha256": "d4c0091dee24b80a8e749a22fba2202980871abe2df01e51187b0ac55964bd94"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Stage - 100% na Obra - Dezembro 2026.pdf",
+      "bytes": 374601,
+      "sha256": "d634891ab8e5425d37b9be43720aa0607759377ca46e06bdb827190df30e1cf4"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
+      "bytes": 375252,
+      "sha256": "e77314a62458d3417358a08145b86e7e0b5e6b79f19c0ff3b92e63b652920f07"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Sunset - Dezembro 20266.pdf",
+      "bytes": 294356,
+      "sha256": "b71520fcdaaa91f4699608e870871cb7f5f8363107c9b379914a53e28b2a3ac9"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
+      "bytes": 252779,
+      "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd"
+    }
+  ],
+  "removedByHash": [
+    {
+      "path": "Pró-Lotes/Tabela de Venda - Experience - Nov_2026.pdf",
+      "bytes": 463169,
+      "sha256": "527e4bc2e2f8fb94456f33a4d2b35616b4993f1c393090dc31396b446d27c5b6"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Venda - Oceânica - Nov_2026 - Completa.pdf",
+      "bytes": 520046,
+      "sha256": "4c6e4d772a54cec40715668913ff13601583ac57a5b52fdef573c4e12b8604f4"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Venda - Oceânica - Nov_2026 - Promocional.pdf",
+      "bytes": 396290,
+      "sha256": "4f6f2513848dc4194d23e61e4c72ebd1a3b837fc839e46439e03b644a46f4905"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Venda - Solaris - Nov_2026.pdf",
+      "bytes": 245398,
+      "sha256": "c8fa32503e9f5854f6848cac77025583595e4460e946a2695e3ea6d92ca8a3c8"
+    },
+    {
+      "path": "Pró-Lotes/Tabela de Venda - Way - Nov_2026 - Promocional.pdf",
+      "bytes": 402948,
+      "sha256": "a3f352708429e31a139dd98effcbee56d3447298452ce82676b5a1f4ff865510"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Brise - Novembro 2026.pdf",
+      "bytes": 156991,
+      "sha256": "21b212020b1e8e900edf3704a5589a017e446e5e874290e80aa483bcfba2a61c"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Camboinhas - Novembro 2026.pdf",
+      "bytes": 166599,
+      "sha256": "58bf69eadfb74ad71a779359f5cc816ef959220890d6ae7ce97f61019e0706e6"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Icaraí - Novembro 2026.pdf",
+      "bytes": 494510,
+      "sha256": "30eff76665c99b664fc9fdb862603b4ebf63a569be95ebe4f74440d3fc9401f3"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Itacoa - Novembro 2026.pdf",
+      "bytes": 151093,
+      "sha256": "6d84768bb9bdedfeb47dbdef42c2752c5e077ab6b1268d46ac2d4a20341460c7"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Life Camboinhas - Novembro 2026.pdf",
+      "bytes": 310120,
+      "sha256": "5d276e6a0172f59cc4bde10509de7830d98d330e01c81754dc5e9784c877f52a"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Life Ingá - Novembro 2026.pdf",
+      "bytes": 157653,
+      "sha256": "7025ef7655c3812f65bdb387534a062e5211c9b9366efae9daed27a58ea04a07"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Piratininga - Outubro 2026.pdf",
+      "bytes": 154349,
+      "sha256": "2cda426daf725e68b0f68902939e4265a7908c9b47f5abc3d3ef67beebb83b1d"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Conviva Piratininga II - Novembro 2026.pdf",
+      "bytes": 117557,
+      "sha256": "ac6b3c2ddf096dea09ca95f8fb48490fea14404783ae0894f63187f44d0fa5a7"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Nice Camboinhas - Novembro 2026.pdf",
+      "bytes": 113206,
+      "sha256": "75022be39e9260dc5ea5ede64af044e8534d59f5e326ea26b20c9539e88e09e4"
+    },
+    {
+      "path": "CONVIVA/Tabela de Vendas Tresor Dior - Novembro 2026.pdf",
+      "bytes": 165250,
+      "sha256": "6ab015b57bdfb1fcb1eb56b96798dee67903d30fe4cdb6158939b41a6ae0bad7"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas DaVinci - Novembro 2026.pdf",
+      "bytes": 473294,
+      "sha256": "d99af5015b90f241f32799946ae33f96185786ab38da5b97bef874f7b44369e4"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Orla Bardot - Novembro 2026.pdf",
+      "bytes": 167382,
+      "sha256": "441f729633cf8643b0a1211d583798ac5a803bf0da938ef2eecb426c21d3517f"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Trópico Camboinhas - Novembro 2026 (1).pdf",
+      "bytes": 323252,
+      "sha256": "48f71c8eec6a0228dfdb954ffaf95a3f74c6873961f1c3bd02f8f1d43b56534b"
+    },
+    {
+      "path": "TECCONSTRU/Tabela de Vendas Viva Búzios 2 - Novembro 2026.pdf",
+      "bytes": 505273,
+      "sha256": "755fe3f7f956590b1a3cc3aba4aeddbd563bcc65f835fdb3c614fcfbd522fa65"
+    },
+    {
+      "path": "SOTER/Tabela de Venda - Clarice - Nov_2026.pdf",
+      "bytes": 246019,
+      "sha256": "0085d58b20c53cad378ea650e4768e76aa07fbfa8a91823fa6932896eede9c5d"
+    },
+    {
+      "path": "SOTER/Tabela de Venda - Ion Icarai - Nov_2026.pdf",
+      "bytes": 597453,
+      "sha256": "8892685479c692c6a4cb49324cf1ce9b1d29beeda845260a2653a966860bd1ad"
+    },
+    {
+      "path": "SOTER/Tabela de Venda - Maestro - Nov_2026.pdf",
+      "bytes": 434423,
+      "sha256": "c69baebb635ccba9b85d432e8f46c3eb8c39768d282d5672d67eeb5260b94f86"
+    },
+    {
+      "path": "SOTER/Tabela de Venda - Origem - Nov_2026.pdf",
+      "bytes": 637294,
+      "sha256": "b1211b5518a3aa8336d0ab66675a598efbaf4d2eb4b585d3ae2b08b53966a6ab"
+    },
+    {
+      "path": "SOTER/Tabela de Venda - Pulse - Nov_2026.pdf",
+      "bytes": 282940,
+      "sha256": "3ed2d136afd63667abfbc4c981abba5b4b7b0892778a045e97976c83657fa0cd"
+    },
+    {
+      "path": "SOTER/Tabela de Venda - The Grove - Nov_2026.pdf",
+      "bytes": 377998,
+      "sha256": "d0dc317fa8fc19b81636b029ff27e24392dd6004036548b60b3064c91de9d86d"
+    },
+    {
+      "path": "SOTER/Tabela de Vendas Attrium Icaraí - Outubro 2026.pdf",
+      "bytes": 561287,
+      "sha256": "d4a1b8d6e73627b67e2c62afc8ffa4d00a7be41c1bb3ad5e3d1bbc0f6e267e1c"
+    },
+    {
+      "path": "RDR/Tabela de Vendas Soul Fonseca - Novembro 2026.pdf",
+      "bytes": 262785,
+      "sha256": "ea2066ec1d52dcb3cf5424c32bee590e5532054cfb2b0707a9e1ca4a3d063e76"
+    },
+    {
+      "path": "RDR/Tabela de Vendas Sun In - Novembro 2026.pdf",
+      "bytes": 261162,
+      "sha256": "147dd3390532ec19693f8dc9d7f67f577897d941790e9ad10da53e1c0b05d575"
+    },
+    {
+      "path": "RAMABE/Tabela de Vendas Maren By RAMABE - Novembro 2026.pdf",
+      "bytes": 658399,
+      "sha256": "91b362022cc260e02be7ae8e78d39ea95f988eb0cf9706201ce03e44e2e5a4da"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Jardim dos Manacás - Novembro 2026.pdf",
+      "bytes": 333608,
+      "sha256": "d8bd3c3b82129c214af4f35a6134fa671ff4b1ca9e7f9efc4c3d20f071186829"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Nirvana - Novembro 2026.pdf",
+      "bytes": 257042,
+      "sha256": "2f2d55391d9f7ed20aef27d518e1fde0eb8a538b853242e984f5bf2b5f43eff9"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Soma - Novembro 2026.pdf",
+      "bytes": 600106,
+      "sha256": "af430602fb4174c8694c03e0f2975fd466f0dc0bece7b0041f574d230d14104e"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Stage - 100% na Obra - Novembro 2026.pdf",
+      "bytes": 374630,
+      "sha256": "73a6048c2708a4743de36fa14e573e5f47215fee180b2deaf7bd4d4e3840f867"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Stage - Financiamento - Novembro 2026.pdf",
+      "bytes": 375395,
+      "sha256": "0c5ce33ce5260afa38a3485bbfafcf7c69baafc3a77d56ac5924e0cbe7c98cff"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Sunset - Novembro 2026.pdf",
+      "bytes": 296236,
+      "sha256": "db549cd6497f38d481c62e99b7c324aadf406b6093b2def6d26d4582d947817f"
+    },
+    {
+      "path": "PROART/Tabela de Vendas Up Icaraí - Novembro 2026.pdf",
+      "bytes": 251895,
+      "sha256": "d04b2d5a1f87dffc73a572ee8ef498d3f94eab3ea3c88b4e1f9fce2c700a6fac"
+    },
+    {
+      "path": "NOVOLAR/Simulador Novolar Green Life 1 e 2  Março 26 (2).xlsx",
+      "bytes": 171575,
+      "sha256": "db240104197b5a41d10a69b5b4c55eae4fc13a0df2c96dcad1681e623b2596d7"
+    },
+    {
+      "path": "NOVOLAR/Simulador Novolar Green Life Torre 3 - Março 26.xlsx",
+      "bytes": 141467,
+      "sha256": "14a54a2dabed9743a7ef28b54e9a4c692f967fa18464b33445b53f4f7c8b4baf"
+    },
+    {
+      "path": "NOVOLAR/Simulador Novolar Green Life Torre 4 - Março 26.xlsx",
+      "bytes": 141884,
+      "sha256": "aaa8463971752c23db6235a2458176e431e520ce44b7c35b5a6f9f20a253df13"
+    },
+    {
+      "path": "LRM/Tabela de Vendas Solo - Outubro 2026.pdf",
+      "bytes": 313422,
+      "sha256": "8e02a91025870f1866f13a149f8805b4abc9ba5b4a4d0039e27d9215efea6c93"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Business - Novembro 2026.pdf",
+      "bytes": 171388,
+      "sha256": "11665764a114aa124e805c2ea27db53947d862a6ff5cb0038ee3309fc0692de6"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Marina - Novembro 2026 (2).pdf",
+      "bytes": 269562,
+      "sha256": "cf005b078c43a67e89e0564ddf951065f0c501804eaa5a315ab1c6d5b3b9d9fd"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Serena - Novembro 2026 (3).pdf",
+      "bytes": 274155,
+      "sha256": "3daf7f237a1ea128190728499c4ee7325376d23ccb8e591f2a3a373c94054307"
+    },
+    {
+      "path": "ITAUBA/Tabela de Vendas Triunfo - Novembro 2026.pdf",
+      "bytes": 327141,
+      "sha256": "334165982caa3c00555b3abc001800040be9ec9a9853fee60092011055cf1576"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Duetto - Dezembro 2026.pdf",
+      "bytes": 1127059,
+      "sha256": "c4638b79fee9f567729ebd8f49a05b51d17202790b17581e382b40942bafc389"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas Fazenda Fillomena - VR2 - Dezembro 2026.pdf",
+      "bytes": 2188616,
+      "sha256": "d036e0856b9a1a03844a728a9199a827d45f40d4b2153a1ac193f55518ba3053"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas SD 40 - Diretor Vinicius - Dezembro 2026.pdf",
+      "bytes": 183595,
+      "sha256": "de4a6c4d88ec4f66654f6dbaa898a2d7015181aa1846c56e88cef6bdfd2508e9"
+    },
+    {
+      "path": "FERNANDES MACIEL/Tabela de Vendas SD40 - Dezembro 2026.pdf",
+      "bytes": 484106,
+      "sha256": "25a8ed8b6cf41b409fd94e0c49be134079991efbfaa29967a75d6c72d7141372"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Maris - Novembro 2026.pdf",
+      "bytes": 571479,
+      "sha256": "7ca91f13e5a057c8365c186ea9761145c58f6337d8379a2817e72438b1c965b3"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Neo Design - Novembro 2026.pdf",
+      "bytes": 492653,
+      "sha256": "62c6f9c6fdac3556aba7336c979025e1a689d4353e08701f70e992ef0d38b64b"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Reserva São Francisco - Novembro 2026.pdf",
+      "bytes": 668634,
+      "sha256": "92b77b1f3aa6864d2e10ff7b326ebb0fe803106e275364d72b1fb38fd8c96268"
+    },
+    {
+      "path": "ELVAS/Tabela de Vendas Upside Charitas - Novembro 2026.pdf",
+      "bytes": 489980,
+      "sha256": "b1daf28acd63837504534de223ee6e0c7f06425264385246f8e766b9bc5517fe"
+    }
+  ],
+  "sameHashMoves": [],
+  "changedSamePath": [],
+  "status": "complete",
+  "baseline": "2026-12-02"
+}

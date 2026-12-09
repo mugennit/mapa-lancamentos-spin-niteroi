@@ -1285,14 +1285,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Reserva São Francisco - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Reserva São Francisco - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Niterói, 01 de dezembro de 2026.",
+        "sourceFileVersion": "Tabela de vendas Reserva dezembro - 2026 1 (1).pdf",
         "url": "https://drive.google.com/file/d/1R6ctsGXaEEEbabm-4naMsOJ6415fGV_7/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Reserva São Francisco - Novembro 2026.pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Novembro 2026",
-        "commercialDate": "2026-11-01",
-        "dateEvidence": "Niterói, 01 de novembro de 2026"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 717000.0,
@@ -1320,7 +1320,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/FHWYZxeu7StepKHj8",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "neo-design-icarai",
@@ -1334,14 +1334,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Neo Design - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Neo Design - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Niterói, 01 de dezembro de 2026.",
+        "sourceFileVersion": "Tabela de Vendas Neo Design - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1IiEZlVby-xPJ4nuUuAm3tsd9xMcy9BG0/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Neo Design - Novembro 2026.pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Novembro 2026",
-        "commercialDate": "2026-11-01",
-        "dateEvidence": "Niterói, 01 de novembro de 2026"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 535000.0,
@@ -1364,7 +1364,7 @@
     "addressSource": "https://neodesignicarai.com.br/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.900402,-43.110665",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "upside-charitas",
@@ -1378,14 +1378,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Upside Charitas - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Upside Charitas - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Niterói, 01 de dezembro de 2026.",
+        "sourceFileVersion": "Tabela de vendas Upside - dezembro 2026 (1).pdf",
         "url": "https://drive.google.com/file/d/1JmZPfIJGqIdZ4QmK7sP5h3ZTfSy-R6iH/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Upside Charitas - Novembro 2026.pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Novembro 2026",
-        "commercialDate": "2026-11-01",
-        "dateEvidence": "Niterói, 01 de novembro de 2026"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 818000.0,
@@ -1413,7 +1413,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9260496,-43.0932657",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "vila-gaudi",
@@ -1728,15 +1728,16 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Duetto - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1lTTMt4XScV4tb1d-y4RPej-Z67poy-qS/view?usp=drivesdk",
+        "name": "Tabela de Vendas Duetto - Dezembro 2026 (Atualizada).pdf",
         "date": "Dezembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Duetto - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-02",
-        "commercialDate": "2026-10-30",
-        "version": "62",
-        "versionDate": "2026-11-01",
-        "fileVersionMonth": "Dezembro 2026"
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Versão 63 — 01/12/2026 impressa no PDF.",
+        "version": "63",
+        "versionDate": "2026-12-01",
+        "sourceFileVersion": "Tabela de Vendas Duetto - Dezembro 2026 (Atualizada).pdf",
+        "url": "https://drive.google.com/file/d/1lTTMt4XScV4tb1d-y4RPej-Z67poy-qS/view?usp=drivesdk",
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 1018167.0,
@@ -1768,7 +1769,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.8998004,-43.1021411",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "ile",
@@ -1834,15 +1835,16 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas SD40 - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/10NWMMbD8nlKZJNiZDh8BfuEmHhTTSoBo/view?usp=drivesdk",
+        "name": "Tabela de Vendas SD40 - Dezembro 2026 (Atualizada).pdf",
         "date": "Dezembro 2026",
-        "sourceFileVersion": "Tabela de Vendas SD40 - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-02",
-        "commercialDate": "2026-10-01",
-        "version": "44",
-        "versionDate": "2026-11-01",
-        "fileVersionMonth": "Dezembro 2026"
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Versão 45 — 01/12/2026 impressa no PDF.",
+        "version": "45",
+        "versionDate": "2026-12-01",
+        "sourceFileVersion": "Tabela de Vendas SD40 - Dezembro 2026 (Atualizada).pdf",
+        "url": "https://drive.google.com/file/d/10NWMMbD8nlKZJNiZDh8BfuEmHhTTSoBo/view?usp=drivesdk",
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 856729.0,
@@ -1873,7 +1875,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9000888,-43.1070748",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "green-open",
@@ -2211,16 +2213,16 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Marina - Novembro 2026 (2).pdf",
+        "name": "Tabela de Vendas Marina - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-02",
+        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
+        "validityMonth": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "sourceFileVersion": "Tabela de Vendas Marina - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1DvBUtPq3WRDOOeENxZiQYN4duoqIEpDh/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Marina - Novembro 2026 (2).pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Outubro 2026",
-        "commercialDate": "2026-10-30",
-        "dateEvidence": "Emitida em 30/10/2026; validade em novembro de 2026",
-        "validityMonth": "Novembro 2026",
-        "validUntil": "2026-11-30"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 2680000,
@@ -2244,7 +2246,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/marina-apartamentos-e-coberturas-niteroi-2-a-4-quartos-89-a-267-m/19382823-SETV",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9548681,-43.078711",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "ravello-residenziale",
@@ -2297,16 +2299,16 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Triunfo - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Triunfo - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-02",
+        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
+        "validityMonth": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "sourceFileVersion": "Tabela de Vendas Triunfo - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1OQlPPL6l9fF6PA2_Lg5dw6HL0FyS0p21/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Triunfo - Novembro 2026.pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Outubro 2026",
-        "commercialDate": "2026-10-30",
-        "dateEvidence": "Emitida em 30/10/2026; validade em novembro de 2026",
-        "validityMonth": "Novembro 2026",
-        "validUntil": "2026-11-30"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 2550000,
@@ -2329,7 +2331,7 @@
     "addressSource": "https://www.waze.com/live-map/directions/br/rj/triunfo-camboinhas?to=place.ChIJLypqfieHmQARR595hwW1nu8",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9613629,-43.0529928",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "serena",
@@ -2343,16 +2345,16 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Serena - Novembro 2026 (3).pdf",
+        "name": "Tabela de Vendas Serena - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-02",
+        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
+        "validityMonth": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "sourceFileVersion": "Tabela de Vendas Serena - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1-yR6UgPvOq6aR_xojjuWHMp5wUTWiI8O/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Serena - Novembro 2026 (3).pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Outubro 2026",
-        "commercialDate": "2026-10-30",
-        "dateEvidence": "Emitida em 30/10/2026; validade em novembro de 2026",
-        "validityMonth": "Novembro 2026",
-        "validUntil": "2026-11-30"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 1230000,
@@ -2373,7 +2375,7 @@
     "addressSource": "https://www.spinimoveis.com/empreendimento/serena-apartamentos-coberturas-e-apartamentos-garden-niteroi-2-a-4-quartos-91-a-266-m/24550694-SETV?from=sale",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://maps.app.goo.gl/wC5WJpW9PnowpNVQA",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "althea",
@@ -2576,14 +2578,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Maris - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Maris - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "dateEvidence": "Niterói, 01 de dezembro de 2026.",
+        "sourceFileVersion": "Tabela de Vendas Maris - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1mbvW0ToHYf7ErGkweRdge99lA1vIKyi8/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Maris - Novembro 2026.pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Novembro 2026",
-        "commercialDate": "2026-11-01",
-        "dateEvidence": "Niterói, 01 de novembro de 2026"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 806000.0,
@@ -2611,7 +2613,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9259217,-43.0948938",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "calle-sardegna",
@@ -2671,9 +2673,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Solo - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Solo - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-03",
+        "dateEvidence": "Niterói, 03 de dezembro de 2026",
+        "sourceFileVersion": "Tabela de Vendas Solo - Dezembro 2026 (2).pdf",
         "url": "https://drive.google.com/file/d/1TBOsaFUDNSnQXol6WbC3vZXFc7yZGDeC/view?usp=drivesdk",
-        "date": "Setembro 2026"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 749000,
@@ -2700,7 +2707,7 @@
     "addressSource": "https://apto.vc/br/rj/niteroi/icarai/solo-jardim-icarai",
     "addressReviewStatus": "Conferido",
     "addressReview": null,
-    "materialsCheckedAt": "2026-12-02",
+    "materialsCheckedAt": "2026-12-09",
     "coordinateSource": "https://maps.app.goo.gl/qs1vbce6LqfHXCjJ6"
   },
   {
@@ -3961,13 +3968,7 @@
       "name": "Attrium Icaraí - Minibook_compressed.pdf",
       "url": "https://drive.google.com/file/d/1R6enihImp0aLEYaC8seZToXpaeW4ORDC/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Attrium Icaraí - Outubro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1VuvjYNxUP6iAIolXEA4Ut0pVUwDqd5-p/view?usp=drivesdk",
-        "date": "Outubro 2026"
-      }
-    ],
+    "tables": [],
     "price": 1849000,
     "minArea": null,
     "maxArea": null,
@@ -3979,7 +3980,9 @@
     "precision": "exact",
     "photo": "/empreendimentos/attrium-icarai.jpg",
     "checkedAt": "2026-10-09",
-    "notes": [],
+    "notes": [
+      "A tabela deixou de constar da pasta oficial Tabelas de Vendas > SOTER na varredura integral de 09/12/2026; mantido na lista interna e retirado do mapa/vitrine até nova tabela oficial."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
       "provider": "Nominatim / OpenStreetMap",
@@ -3993,7 +3996,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9022277,-43.1086789",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "ion-icarai",
@@ -4712,15 +4715,15 @@
     "book": null,
     "tables": [
       {
-        "name": "Tabela de Vendas Business - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Business - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-02",
+        "dateEvidence": "Data de emissão: 02/12/2026; validade informada como 12/2026.",
+        "validityMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Business - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1D808AQHFwhhUYlOaGeLNfc7wnfnQgiw4/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Business - Novembro 2026.pdf",
-        "checkedAt": "2026-11-06",
-        "date": "Outubro 2026",
-        "commercialDate": "2026-10-30",
-        "dateEvidence": "Emitida em 30/10/2026; validade em novembro de 2026",
-        "validityMonth": "Novembro 2026"
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
       }
     ],
     "price": 200000,
@@ -4743,7 +4746,7 @@
     "locationCheckedAt": "2026-09-30",
     "addressSource": "https://www.itauba.com.br/imovel/quality-business.html",
     "addressReviewStatus": "Precisa de apoio",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-09"
   },
   {
     "id": "unic-icarai",

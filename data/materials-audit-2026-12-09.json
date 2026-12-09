@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "status": "complete",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "tables": {
+    "rootItemsSelected": 42,
+    "sourceFiles": 140,
+    "binaryComparisonComplete": true,
+    "driveFilesReplaced": 11,
+    "catalogTablesUpdated": 11,
+    "removedFromOfficialSource": [
+      "Attrium Icaraí"
+    ],
+    "uncataloguedTableOnly": [
+      "Fazenda Fillomena VR2",
+      "Experience",
+      "Ibiza 2 Fase",
+      "Riviera",
+      "Solaris",
+      "Way Última Fase"
+    ],
+    "uncataloguedBookAndTableWithoutValidatedCoordinates": [
+      "Oceânica Green Club"
+    ]
+  },
+  "books": {
+    "rootItems": 42,
+    "rootFolders": 41,
+    "sourceFiles": 133,
+    "pdfs": 132,
+    "binaryComparisonComplete": true,
+    "pdfsAdded": 0,
+    "pdfsRemoved": 0,
+    "nonPdfRemoved": [
+      "Soter/Clarice/20260317_010744000_iOS.MP4"
+    ],
+    "baume": {
+      "officialSourceNowPresent": true,
+      "sourceName": "Spin_BOOK-BAUME-DIGITAL.pdf",
+      "sourceSha256": "6d0bc21c204c83fdc061d02f35e7a5b0f80065bff69fa4d50058fc1cc0cbb51a",
+      "pagesReviewed": 51,
+      "decision": "rejected-needs-client-version",
+      "reason": "A página 44 mantém a instrução editorial interna para conferir os números do R3 no memorial descritivo e no registro de incorporação."
+    }
+  },
+  "coordinates": {
+    "sheetRead": true,
+    "sheetModifiedAt": "2026-10-31T11:24:59.217Z",
+    "newExactPointsIncorporated": 0
+  },
+  "catalog": {
+    "projects": 116,
+    "publicMapProjectsBefore": 84,
+    "publicMapProjectsAfter": 83,
+    "projectsUpdated": [
+      "solo",
+      "business",
+      "marina",
+      "serena",
+      "triunfo",
+      "duetto",
+      "sd40",
+      "maris",
+      "neo-design-icarai",
+      "reserva-sao-francisco",
+      "upside-charitas"
+    ],
+    "projectsKeptInternalOnly": [
+      "Attrium Icaraí"
+    ]
+  }
+}
