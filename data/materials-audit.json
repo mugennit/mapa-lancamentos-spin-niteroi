@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "complete",
   "scope": {
     "tableFolders": 42,
-    "tableSourceFiles": 140,
+    "tableSourceFiles": 141,
     "bookRootFolders": 41,
     "bookSubfolders": 3,
-    "bookSourceFiles": 133,
+    "bookSourceFiles": 134,
     "catalogProjects": 116,
     "projectsWithBookAndTable": 83,
     "projectsWithTable": 91,
@@ -16,34 +16,38 @@
     "mapEligibleProjects": 83
   },
   "validation": {
-    "tableComparison": "All 140 current table PDFs were downloaded and read; 11 catalog tables were replaced in Drive.",
+    "tableComparison": "All 141 current table PDFs were downloaded and read; 3 current Cury tables were replaced in Drive. One one-day Fazenda Fillomena special was documented but not adopted as the regular current table.",
     "identicalTables": 137,
-    "differentTables": 5,
+    "differentTables": 4,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 83,
-    "bookComparison": "All 132 current Book PDFs were downloaded and SHA-256 reconciled; no book PDF was added, removed or changed versus 02/12.",
+    "bookComparison": "All 132 current Book PDFs plus the two non-PDF root items were downloaded and SHA-256 reconciled; no book file was added, removed or changed versus 09/12.",
     "newUncataloguedNiteroiProjects": [],
-    "newTables": 5,
-    "bookContentReport": "data/books-content-comparison-2026-12-09.json",
+    "newTables": 4,
+    "bookContentReport": "data/books-content-comparison-2026-12-10.json",
     "bookNormalizationReport": "data/books-normalization-verification-2026-11-05.json",
     "pendingBookReplacements": 0,
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-09",
-      "baseline": "2026-12-02",
-      "tableFilesCurrent": 140,
+      "date": "2026-12-10",
+      "baseline": "2026-12-09",
+      "tableFilesCurrent": 141,
       "bookPdfsCurrent": 132,
       "bookPdfsAdded": 0,
       "bookPdfsRemoved": 0,
-      "catalogTablesUpdated": 11,
-      "newOfficialBooks": 1,
+      "catalogTablesUpdated": 3,
+      "newOfficialBooks": 0,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0
     },
-    "sourceTableVersionReplacements": 11,
-    "catalogTablesUpdated": 11,
-    "catalogValidityMetadataCorrections": [],
+    "sourceTableVersionReplacements": 3,
+    "catalogTablesUpdated": 3,
+    "catalogValidityMetadataCorrections": [
+      "caminhos-da-guanabara",
+      "rio-branco-220",
+      "the-pier"
+    ],
     "commercialValidityReview": "data/table-commercial-review-2026-12-02.json",
     "driveFoldersWithSupplementaryBooks": 1,
     "historicalBookNormalizationReport": "data/books-normalization-verification-2026-10-16.json",
@@ -198,6 +202,29 @@
       "fileNameMonth": "Novembro 2026",
       "commercialDate": "Agosto 2026",
       "evidence": "Cabeçalho do PDF: TABELA: AGOSTO 2026."
+    },
+    {
+      "id": "caminhos-da-guanabara",
+      "date": "2026-12-10",
+      "action": "December financed immediate-transfer table replaced in place; validity 03/12/2026–04/01/2027, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1_wAuvbPM7QNPMyuvJxj8kbru-O4cXbf1/view?usp=drivesdk"
+    },
+    {
+      "id": "rio-branco-220",
+      "date": "2026-12-10",
+      "action": "December financed table replaced in place; validity 03/12/2026–04/01/2027, all quantities zero, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1OLMmbqrqJhYJwCLOfA1G3W_Qxa_9R351/view?usp=drivesdk"
+    },
+    {
+      "id": "the-pier",
+      "date": "2026-12-10",
+      "action": "December financed immediate-transfer table replaced in place; validity 03/12/2026–04/01/2027, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1FhhAzbumTNXtc8K8JK1_4-iyFLS1DPbO/view?usp=drivesdk"
+    },
+    {
+      "name": "Fazenda Fillomena — tabela especial",
+      "date": "2026-12-10",
+      "action": "One-day special found and read. It is valid only on Saturday 12/12/2026 and explicitly directs use of regular v32 before and after; regular catalog/Drive table was therefore preserved."
     }
   ],
   "exceptions": [
@@ -795,11 +822,13 @@
     },
     {
       "id": "caminhos-da-guanabara",
-      "name": "Tabela de Vendas Caminhos da Guanabara - Outubro 2026.pdf",
-      "sha256": "62b351df7171c5944e94f0cc8ebbfc35f653339ecd0a12a31c349e13d55e913b",
-      "bytes": 598934,
+      "name": "Tabela de Vendas Caminhos da Guanabara - Financiada Repasse Imediato - Dezembro 2026.pdf",
+      "sha256": "14e714f36fbfc582017d8b0ac765075f21baf0a8886dd1b68bf45450d839e217",
+      "bytes": 557651,
       "driveIdentical": true,
-      "verifiedAt": "2026-10-25"
+      "verifiedAt": "2026-12-10",
+      "date": "Dezembro 2026",
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "orla-central",
@@ -811,19 +840,23 @@
     },
     {
       "id": "the-pier",
-      "name": "Tabela de Vendas The Pier - Outubro 2026.pdf",
-      "sha256": "e3042ef3b959a8d993d4c4d6d38f0685285775732a0fbce53eccb9aff8b8c2a6",
-      "bytes": 352342,
+      "name": "Tabela de Vendas The Pier - Dezembro 2026 - Financiada Repasse Imediato.pdf",
+      "sha256": "95e2e60a85cb0ab43e2e8bc75fe0ef95f4d7f1ee48bb1804b46fd299101adc7e",
+      "bytes": 281722,
       "driveIdentical": true,
-      "verifiedAt": "2026-10-25"
+      "verifiedAt": "2026-12-10",
+      "date": "Dezembro 2026",
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "rio-branco-220",
-      "name": "Tabela de Vendas Rio Branco 220 - Outubro 2026.pdf",
-      "sha256": "8cf63e91e090af1a046c85fde9a4673cf24cc043b1ebb5b325f4596816652a0b",
-      "bytes": 221139,
+      "name": "Tabela de Vendas Rio Branco 220 - Dezembro 2026 - Financiada.pdf",
+      "sha256": "cbab711bffd5bc5ad6f6d281481704065657f97f6f7e2387c2f748c9ab8c0c6a",
+      "bytes": 230122,
       "driveIdentical": true,
-      "verifiedAt": "2026-10-25"
+      "verifiedAt": "2026-12-10",
+      "date": "Dezembro 2026",
+      "checkedAt": "2026-12-10"
     },
     {
       "id": "orla-guanabara",
@@ -1006,16 +1039,16 @@
       "commercialDate": null
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-09",
-  "lastTablesUpdatedAt": "2026-12-09",
-  "lastBooksComparedAt": "2026-12-09",
-  "lastTablesInventoryCheckedAt": "2026-12-09",
-  "lastFullSourceAuditAt": "2026-12-09",
-  "lastTablesComparedAt": "2026-12-09",
+  "lastInventoryCheckedAt": "2026-12-10",
+  "lastTablesUpdatedAt": "2026-12-10",
+  "lastBooksComparedAt": "2026-12-10",
+  "lastTablesInventoryCheckedAt": "2026-12-10",
+  "lastFullSourceAuditAt": "2026-12-10",
+  "lastTablesComparedAt": "2026-12-10",
   "sourceAuditReport": "data/materials-audit.json",
   "lastCoordinatesUpdatedAt": "2026-11-23",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
-  "lastCatalogMetadataUpdatedAt": "2026-12-02",
+  "lastCatalogMetadataUpdatedAt": "2026-12-10",
   "lastBooksUpdatedAt": "2026-11-20",
   "primarySourcesStatus": "complete",
   "lastPrimarySourceAuditAt": "2026-12-09",
