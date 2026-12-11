@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "complete",
   "scope": {
@@ -16,37 +16,35 @@
     "mapEligibleProjects": 83
   },
   "validation": {
-    "tableComparison": "All 141 current table PDFs were downloaded and read; 3 current Cury tables were replaced in Drive. One one-day Fazenda Fillomena special was documented but not adopted as the regular current table.",
-    "identicalTables": 137,
-    "differentTables": 4,
+    "tableComparison": "All 141 current table PDFs were downloaded and read; the Orla Central December table was the only source replacement and was replaced in Drive in place.",
+    "identicalTables": 140,
+    "differentTables": 1,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 83,
-    "bookComparison": "All 132 current Book PDFs plus the two non-PDF root items were downloaded and SHA-256 reconciled; no book file was added, removed or changed versus 09/12.",
+    "bookComparison": "All 132 current Book PDFs plus the DOCX and MP4 were downloaded and SHA-256 reconciled; no book file was added, removed or changed versus 10/12.",
     "newUncataloguedNiteroiProjects": [],
-    "newTables": 4,
-    "bookContentReport": "data/books-content-comparison-2026-12-10.json",
+    "newTables": 1,
+    "bookContentReport": "data/books-content-comparison-2026-12-11.json",
     "bookNormalizationReport": "data/books-normalization-verification-2026-11-05.json",
     "pendingBookReplacements": 0,
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-10",
-      "baseline": "2026-12-09",
+      "date": "2026-12-11",
+      "baseline": "2026-12-10",
       "tableFilesCurrent": 141,
       "bookPdfsCurrent": 132,
       "bookPdfsAdded": 0,
       "bookPdfsRemoved": 0,
-      "catalogTablesUpdated": 3,
+      "catalogTablesUpdated": 1,
       "newOfficialBooks": 0,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0
     },
-    "sourceTableVersionReplacements": 3,
-    "catalogTablesUpdated": 3,
+    "sourceTableVersionReplacements": 1,
+    "catalogTablesUpdated": 1,
     "catalogValidityMetadataCorrections": [
-      "caminhos-da-guanabara",
-      "rio-branco-220",
-      "the-pier"
+      "orla-central"
     ],
     "commercialValidityReview": "data/table-commercial-review-2026-12-02.json",
     "driveFoldersWithSupplementaryBooks": 1,
@@ -225,6 +223,13 @@
       "name": "Fazenda Fillomena — tabela especial",
       "date": "2026-12-10",
       "action": "One-day special found and read. It is valid only on Saturday 12/12/2026 and explicitly directs use of regular v32 before and after; regular catalog/Drive table was therefore preserved."
+    },
+    {
+      "id": "orla-central",
+      "date": "2026-12-11",
+      "action": "December financed immediate-transfer table replaced in place; validity 03/12/2026–04/01/2027, minimum available type price R$ 335,925.59, aggregate availability 304, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/16UdfuWAiS5vtXPQXxH6pgO-HikaX6Hy-/view?usp=drivesdk",
+      "sourceSha256": "a8fd1db651bc5d59d58565fc02bb007dce794a979cd50fffd50d103b18b3a3f7"
     }
   ],
   "exceptions": [
@@ -832,11 +837,11 @@
     },
     {
       "id": "orla-central",
-      "name": "Tabela de Vendas Orla Central - Outubro 2026.pdf",
-      "sha256": "f9c800fbc1213b7d97f2635c37627809d1d74d71e5d0e93cc627674d437d471a",
-      "bytes": 2140830,
+      "name": "Tabela de Vendas Orla Central - Financiada Repasse Imediato - Dezembro 2026.pdf",
+      "sha256": "a8fd1db651bc5d59d58565fc02bb007dce794a979cd50fffd50d103b18b3a3f7",
+      "bytes": 906368,
       "driveIdentical": true,
-      "verifiedAt": "2026-10-25"
+      "verifiedAt": "2026-12-11"
     },
     {
       "id": "the-pier",
@@ -1039,19 +1044,19 @@
       "commercialDate": null
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-10",
-  "lastTablesUpdatedAt": "2026-12-10",
-  "lastBooksComparedAt": "2026-12-10",
-  "lastTablesInventoryCheckedAt": "2026-12-10",
-  "lastFullSourceAuditAt": "2026-12-10",
-  "lastTablesComparedAt": "2026-12-10",
+  "lastInventoryCheckedAt": "2026-12-11",
+  "lastTablesUpdatedAt": "2026-12-11",
+  "lastBooksComparedAt": "2026-12-11",
+  "lastTablesInventoryCheckedAt": "2026-12-11",
+  "lastFullSourceAuditAt": "2026-12-11",
+  "lastTablesComparedAt": "2026-12-11",
   "sourceAuditReport": "data/materials-audit.json",
   "lastCoordinatesUpdatedAt": "2026-11-23",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
-  "lastCatalogMetadataUpdatedAt": "2026-12-10",
+  "lastCatalogMetadataUpdatedAt": "2026-12-11",
   "lastBooksUpdatedAt": "2026-11-20",
   "primarySourcesStatus": "complete",
-  "lastPrimarySourceAuditAt": "2026-12-09",
+  "lastPrimarySourceAuditAt": "2026-12-11",
   "limitations": [],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1062,16 +1067,16 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "status": "complete",
     "tableFolders": 42,
-    "tableFiles": 140,
-    "catalogTablesUpdated": 11,
+    "tableFiles": 141,
+    "catalogTablesUpdated": 1,
     "bookRootItems": 42,
     "bookRootFolders": 41,
-    "bookFilesListed": 133,
+    "bookFilesListed": 134,
     "bookPdfs": 132,
-    "bookBinaryComparison": "complete; 132 PDFs reconciled by SHA-256 vs 2026-12-02",
-    "lastFullAuditAt": "2026-12-09"
+    "bookBinaryComparison": "complete; 132 PDFs plus DOCX and MP4 reconciled by SHA-256 vs 2026-12-10",
+    "lastFullAuditAt": "2026-12-11"
   }
 }

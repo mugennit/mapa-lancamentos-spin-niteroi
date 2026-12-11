@@ -1,0 +1,1082 @@
+{
+  "checkedAt": "2026-12-11",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "status": "complete",
+  "scope": {
+    "tableFolders": 42,
+    "tableSourceFiles": 141,
+    "bookRootFolders": 41,
+    "bookSubfolders": 3,
+    "bookSourceFiles": 134,
+    "catalogProjects": 116,
+    "projectsWithBookAndTable": 83,
+    "projectsWithTable": 91,
+    "driveProjectFolders": 84,
+    "driveFilesInProjectFolders": 169,
+    "mapEligibleProjects": 83
+  },
+  "validation": {
+    "tableComparison": "All 141 current table PDFs were downloaded and read; the Orla Central December table was the only source replacement and was replaced in Drive in place.",
+    "identicalTables": 140,
+    "differentTables": 1,
+    "missingCatalogDriveFiles": 0,
+    "driveFoldersWithExactlyTwoFiles": 83,
+    "bookComparison": "All 132 current Book PDFs plus the DOCX and MP4 were downloaded and SHA-256 reconciled; no book file was added, removed or changed versus 10/12.",
+    "newUncataloguedNiteroiProjects": [],
+    "newTables": 1,
+    "bookContentReport": "data/books-content-comparison-2026-12-11.json",
+    "bookNormalizationReport": "data/books-normalization-verification-2026-11-05.json",
+    "pendingBookReplacements": 0,
+    "verifiedOptimizedBooks": 16,
+    "verifiedOptimizedPages": 779,
+    "latestSourceComparison": {
+      "date": "2026-12-11",
+      "baseline": "2026-12-10",
+      "tableFilesCurrent": 141,
+      "bookPdfsCurrent": 132,
+      "bookPdfsAdded": 0,
+      "bookPdfsRemoved": 0,
+      "catalogTablesUpdated": 1,
+      "newOfficialBooks": 0,
+      "ownerSuppliedBooksPreserved": 1,
+      "ownerProvidedExactPointsIncorporated": 0
+    },
+    "sourceTableVersionReplacements": 1,
+    "catalogTablesUpdated": 1,
+    "catalogValidityMetadataCorrections": [
+      "orla-central"
+    ],
+    "commercialValidityReview": "data/table-commercial-review-2026-12-02.json",
+    "driveFoldersWithSupplementaryBooks": 1,
+    "historicalBookNormalizationReport": "data/books-normalization-verification-2026-10-16.json",
+    "catalogProjectsAdded": [],
+    "completeProjectsPendingCoordinates": []
+  },
+  "corrections": [
+    {
+      "id": "maren",
+      "field": "tables[0].date",
+      "before": "Outubro 2026",
+      "after": "Setembro 2026",
+      "evidence": "Both PDF pages identify Setembro 2026; file name says Outubro 2026.",
+      "supersededAt": "2026-11-06",
+      "currentCommercialMonth": "Novembro 2026"
+    },
+    {
+      "name": "Conquista Oceânica",
+      "action": "Official original replaced in place; SHA-256 and public reader permission verified",
+      "url": "https://drive.google.com/file/d/1cljCujTNBvuBEMWlBN1NGOiJjW4UkLL3/view?usp=drivesdk"
+    },
+    {
+      "name": "Lazuli — União Construções",
+      "action": "Incorrect alias to Habitare's 119-page book replaced with separate official 114-page PDF. Upload re-fetched and SHA-256 verified; public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1bz4Tb3XDe0-CVDyIJTlL5fyKvaAC4UAG/view?usp=drivesdk"
+    },
+    {
+      "name": "Book Conviva Camboinhas_ver4.pdf",
+      "action": "Replaced the existing Drive PDF with a complete validated compressed derivative of the current official source; re-fetched SHA-256, unchanged file ID and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1gnQnRPiC273s9Bxis_VLIyCBSDdkJvVN/view?usp=drivesdk",
+      "sourceSha256": "fba1db8301c637bc4b74460c7b5395d886616e695d49e35ef9c9c863373b7ec9",
+      "driveSha256": "04c0b165262eb529c9ed7b7780b2ba7acb164c390dd3a4f1f3bbfe7859abdd45",
+      "pages": 36
+    },
+    {
+      "name": "Spin_Book Althea 10.03 LOW.pdf",
+      "action": "Replaced the existing Drive PDF with a complete validated compressed derivative of the current official source; re-fetched SHA-256, unchanged file ID and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1v7dk3ucVZucumOTBW35fcu0vNIqZh806/view?usp=drivesdk",
+      "sourceSha256": "0e0df993d13ce37b41d75a6df4b443b3ce45befac80361b2649b8484814a9ced",
+      "driveSha256": "a43eb5159269cf1910b5f93f04d84e7655c3cd7d95c51aba31617f5b5a6bcc98",
+      "pages": 60
+    },
+    {
+      "name": "BooK Digital Tresor Dior.pdf",
+      "action": "Replaced the existing Drive PDF with a complete validated compressed derivative of the current official source; re-fetched SHA-256, unchanged file ID and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1t8e1RXEKQWfedIodJyfxfnyclKcRjzOR/view?usp=drivesdk",
+      "sourceSha256": "e02f90d8b4ee26a58a3133a0a9c6643ccc2b880fae1fe5298531c2e8ef005d93",
+      "driveSha256": "ffd7bd212663cb85195f18d887ff35fb2411a6120c9701a2a3e0a9b949431696",
+      "pages": 33
+    },
+    {
+      "id": "marina",
+      "date": "2026-10-21",
+      "action": "Replaced and renamed in place to the latest official source revision; same commercial text, Spin logo changed. Re-fetched SHA-256, single table, stable URL and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1DvBUtPq3WRDOOeENxZiQYN4duoqIEpDh/view?usp=drivesdk"
+    },
+    {
+      "id": "style",
+      "date": "2026-10-23",
+      "action": "Latest official October table replaced in place; unit availability refreshed; re-fetched SHA-256, single current table and public reader verified.",
+      "url": "https://drive.google.com/file/d/1AC39rZkdciQWeOvK0JdJojNvd5wet85q/view?usp=drivesdk"
+    },
+    {
+      "id": "seven-avenue",
+      "date": "2026-10-23",
+      "action": "Latest official October table replaced in place; unit availability refreshed; re-fetched SHA-256, single current table and public reader verified.",
+      "url": "https://drive.google.com/file/d/1mO7ydxBg_6BbFdGG17B7ywdIazMnr0_v/view?usp=drivesdk"
+    },
+    {
+      "id": "wind-oceanica",
+      "date": "2026-10-23",
+      "action": "Latest official October table replaced in place; unit availability refreshed; re-fetched SHA-256, single current table and public reader verified.",
+      "url": "https://drive.google.com/file/d/1Xf2t3K88yps5lTXOhD3tETm3Mq-RDKsQ/view?usp=drivesdk"
+    },
+    {
+      "id": "115-tapuias",
+      "date": "2026-10-30",
+      "action": "Replaced April table with the official October table in place; stable URL; downloaded-back SHA-256 verified; restored the complete public-reader pair and exact pin.",
+      "url": "https://drive.google.com/file/d/1nbbfAzSWnMjGvzeAhFeSU2m1qMCFuPUA/view?usp=drivesdk",
+      "sourceSha256": "7242a76d7cc0d868b56b7de52c5f7228d4dfa04ae3a5306344daccfc879053d7"
+    },
+    {
+      "id": "arend",
+      "date": "2026-10-31",
+      "action": "replaced-in-place",
+      "from": "Tabela de Vendas Arend - Outubro 2026.pdf",
+      "to": "Tabela de Vendas Arend - Novembro 2026.pdf",
+      "reason": "New official November version, re-downloaded from Drive and SHA-256 verified."
+    },
+    {
+      "id": "duetto",
+      "date": "2026-10-31",
+      "action": "replaced-in-place",
+      "from": "Tabela de Vendas Duetto - Outubro 2026 (V. 61).pdf",
+      "to": "Tabela de Vendas Duetto - Novembro 2026.pdf",
+      "reason": "New official November version, re-downloaded from Drive and SHA-256 verified."
+    },
+    {
+      "id": "ile",
+      "date": "2026-10-31",
+      "action": "replaced-in-place",
+      "from": "Tabela de Vendas Íle - Outubro 2026 (V. 2.0).pdf",
+      "to": "Tabela de Vendas Íle - Novembro 2026.pdf",
+      "reason": "New official November version, re-downloaded from Drive and SHA-256 verified."
+    },
+    {
+      "id": "sd40",
+      "date": "2026-10-31",
+      "action": "replaced-in-place",
+      "from": "Tabela de Vendas SD40 - Outubro 2026.pdf",
+      "to": "Tabela de Vendas SD40 - Novembro 2026.pdf",
+      "reason": "New official November version, re-downloaded from Drive and SHA-256 verified."
+    },
+    {
+      "id": "marina",
+      "date": "2026-10-31",
+      "action": "replaced-in-place",
+      "from": "Tabela de Vendas Marina - Outubro 2026 (2).pdf",
+      "to": "Tabela de Vendas Marina - Novembro 2026.pdf",
+      "reason": "New official November version, re-downloaded from Drive and SHA-256 verified."
+    },
+    {
+      "id": "serena",
+      "date": "2026-10-31",
+      "action": "replaced-in-place",
+      "from": "Tabela de Vendas Serena - Outubro 2026.pdf",
+      "to": "Tabela de Vendas Serena - Novembro 2026.pdf",
+      "reason": "New official November version, re-downloaded from Drive and SHA-256 verified."
+    },
+    {
+      "id": "cascais",
+      "date": "2026-11-10",
+      "action": "updated-current-table-and-unit-offers",
+      "url": "https://drive.google.com/file/d/1zYQzLDkhVzWmGD_160L51CsuVKrqSYA7/view?usp=drivesdk",
+      "sourceSha256": "d565e62b01148b6743195207270519e9c30d32da7cb222891f2b5dc6d4f55357"
+    },
+    {
+      "id": "orla-guanabara",
+      "date": "2026-11-10",
+      "action": "added-first-confirmed-table",
+      "url": "https://drive.google.com/file/d/1DfYPtTSe3lNyJpz7g_qWKwM5zHfbQS1J/view?usp=drivesdk",
+      "sourceSha256": "9bcb5229781ac4cc314111f353d28586858b896303da7d68e406b34309231825"
+    },
+    {
+      "id": "sou-icarai",
+      "fileNameMonth": "Novembro 2026",
+      "commercialDate": "Junho 2026",
+      "evidence": "Cabeçalho do PDF: TABELA JUNHO/2026."
+    },
+    {
+      "id": "sou-charitas",
+      "fileNameMonth": "Novembro 2026",
+      "commercialDate": "Agosto 2026",
+      "evidence": "Cabeçalho do PDF: TABELA: AGOSTO 2026."
+    },
+    {
+      "id": "caminhos-da-guanabara",
+      "date": "2026-12-10",
+      "action": "December financed immediate-transfer table replaced in place; validity 03/12/2026–04/01/2027, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1_wAuvbPM7QNPMyuvJxj8kbru-O4cXbf1/view?usp=drivesdk"
+    },
+    {
+      "id": "rio-branco-220",
+      "date": "2026-12-10",
+      "action": "December financed table replaced in place; validity 03/12/2026–04/01/2027, all quantities zero, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1OLMmbqrqJhYJwCLOfA1G3W_Qxa_9R351/view?usp=drivesdk"
+    },
+    {
+      "id": "the-pier",
+      "date": "2026-12-10",
+      "action": "December financed immediate-transfer table replaced in place; validity 03/12/2026–04/01/2027, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/1FhhAzbumTNXtc8K8JK1_4-iyFLS1DPbO/view?usp=drivesdk"
+    },
+    {
+      "name": "Fazenda Fillomena — tabela especial",
+      "date": "2026-12-10",
+      "action": "One-day special found and read. It is valid only on Saturday 12/12/2026 and explicitly directs use of regular v32 before and after; regular catalog/Drive table was therefore preserved."
+    },
+    {
+      "id": "orla-central",
+      "date": "2026-12-11",
+      "action": "December financed immediate-transfer table replaced in place; validity 03/12/2026–04/01/2027, minimum available type price R$ 335,925.59, aggregate availability 304, SHA-256 and public reader permission verified.",
+      "url": "https://drive.google.com/file/d/16UdfuWAiS5vtXPQXxH6pgO-HikaX6Hy-/view?usp=drivesdk",
+      "sourceSha256": "a8fd1db651bc5d59d58565fc02bb007dce794a979cd50fffd50d103b18b3a3f7"
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "baume",
+      "note": "Official 51-page book found in Books/CEU on 05/11. Visually verified reading copy is linked from the catalog; the owner-provided 22-page presentation remains alongside it and a single current sales table."
+    }
+  ],
+  "tables": [
+    {
+      "id": "jardin-di-grazielle",
+      "name": "Tabela de Vendas Jardin Di Grazielle - Novembro 2026.pdf",
+      "sha256": "bfc0e9a96b1689fb31f2ef661f151987dd1b5d2e03da2b32d6c243c328394418",
+      "bytes": 359985,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-05"
+    },
+    {
+      "id": "pebe-74",
+      "name": "Tabela de Venda PEBE 74 - Outubro 2026.pdf",
+      "sha256": "e2b3b2fe394ccdda856581219610d0f706e9c9a38d5a7f20339ab5a478472536",
+      "bytes": 187103,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-18"
+    },
+    {
+      "id": "singular",
+      "name": "Tabela de Vendas Singular - Outubro 2026.pdf",
+      "sha256": "297b0033fbe35a67b9ed67bc00b3f0b8b6746ba91fb83d8db4951dd1a848ec6c",
+      "bytes": 330391,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-18"
+    },
+    {
+      "id": "style",
+      "name": "Tabela de Vendas Style - Outubro 2026.pdf",
+      "sha256": "eb57ccec7fbcc78068f2f6b6d6b31b557a8355c896dddfa2d7eb9478b831329f",
+      "bytes": 154584,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-23"
+    },
+    {
+      "id": "oka-icarai",
+      "name": "Tabela de Vendas  Oka Icarai - Outubro 2026.pdf",
+      "sha256": "342a91b77b3a8f0c1373458aec1be57f3cf71127fcfdc0d2d862f05850db62ab",
+      "bytes": 178748,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-18"
+    },
+    {
+      "id": "oka-sao-francisco",
+      "name": "Tabela de Vendas Oka São Francisco - Junho 2026.pdf",
+      "sha256": "2ed9519a6dbd167c039944dab1536517cd1772780ed6a8728c1c590857c282b2",
+      "bytes": 328312,
+      "driveIdentical": true
+    },
+    {
+      "id": "141-living",
+      "name": "Tabela de Vendas 141 Living - Novembro 2026.pdf",
+      "sha256": "2e9a42bd401b4bf0176cf12b40c7aa4e60bd08bb0b86775025acd903877a34a7",
+      "bytes": 421896,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-05"
+    },
+    {
+      "id": "nomad",
+      "name": "Tabela de Vendas Nomad - Novembro 2026.pdf",
+      "sha256": "f62f8e9e66bc13dfef5dd6165fe2fbd139a52e6c273050cc33541d3339d65fc6",
+      "bytes": 325155,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-05"
+    },
+    {
+      "id": "maria-maria",
+      "name": "Tabela de Vendas Maria Maria - Novembro 2026.pdf",
+      "sha256": "64f1459e81d3276b088d428373e3543ef95f04bdb65a68c083f61c282504f5d9",
+      "bytes": 347645,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-05"
+    },
+    {
+      "id": "tao",
+      "name": "Tabela de Vendas Tao - Novembro 2026.pdf",
+      "sha256": "df38372d38ed536ae33af3e78456cc73e97a0263e297e6a89f71deac3f77745e",
+      "bytes": 539953,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-05"
+    },
+    {
+      "id": "in-icarai",
+      "name": "Tabela de Vendas In Icaraí Cheade - Junho 2026 - Com Logo.pdf",
+      "sha256": "c986009aa36b731632fffdc2f4b66ad3f0d2d38c7d41b261d2baf3fedffcca94",
+      "bytes": 625326,
+      "driveIdentical": true
+    },
+    {
+      "id": "conquista-oceanica",
+      "name": "Tabela de Vendas Conquista Oceânica - Abril 2026.pdf",
+      "sha256": "557ee47d903a9e9820813d04ceffed3e0e3abb95f9ec56ec296d2061dfbe84e7",
+      "bytes": 287574,
+      "driveIdentical": true
+    },
+    {
+      "id": "reserva-sao-francisco",
+      "name": "Tabela de Vendas Reserva São Francisco - Novembro 2026.pdf",
+      "sha256": "92b77b1f3aa6864d2e10ff7b326ebb0fe803106e275364d72b1fb38fd8c96268",
+      "bytes": 668634,
+      "driveIdentical": true,
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06",
+      "verifiedAt": "2026-11-06"
+    },
+    {
+      "id": "neo-design-icarai",
+      "name": "Tabela de Vendas Neo Design - Novembro 2026.pdf",
+      "sha256": "62c6f9c6fdac3556aba7336c979025e1a689d4353e08701f70e992ef0d38b64b",
+      "bytes": 492653,
+      "driveIdentical": true,
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06",
+      "verifiedAt": "2026-11-06"
+    },
+    {
+      "id": "upside-charitas",
+      "name": "Tabela de Vendas Upside Charitas - Novembro 2026.pdf",
+      "sha256": "b1daf28acd63837504534de223ee6e0c7f06425264385246f8e766b9bc5517fe",
+      "bytes": 489980,
+      "driveIdentical": true,
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06",
+      "verifiedAt": "2026-11-06"
+    },
+    {
+      "id": "mok-132",
+      "name": "Tabela de Vendas  Mok 132 - Agosto 2026.pdf",
+      "sha256": "dc467d7189dd2b0cd39b67861d2e1771b6472581ec4489eab32128d21d54b7cf",
+      "bytes": 640200,
+      "driveIdentical": true
+    },
+    {
+      "id": "namas-smart-living",
+      "name": "Tabela de Vendas Namas - Março 2026.pdf",
+      "sha256": "a04a27a0b4b1970567223638ee9bccae92edaa7a614ce233f7270cead25075e7",
+      "bytes": 426163,
+      "driveIdentical": true
+    },
+    {
+      "id": "cascais",
+      "name": "Tabela de Vendas Cascais Estrada Froes - Novembro 2026.pdf",
+      "sha256": "d565e62b01148b6743195207270519e9c30d32da7cb222891f2b5dc6d4f55357",
+      "bytes": 635500,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-10",
+      "date": "Não informada",
+      "checkedAt": "2026-11-10"
+    },
+    {
+      "id": "trend-by-falves",
+      "name": "Tabela de Vendas Trend By Falves - Maio 2026 (Lançamento).pdf",
+      "sha256": "1550d6221819be701085e3d03f079d19c5fd314dc1956d68fee0b0cb74b536b4",
+      "bytes": 285750,
+      "driveIdentical": true
+    },
+    {
+      "id": "arend",
+      "name": "Tabela de Vendas Arend - Novembro 2026.pdf",
+      "sha256": "9e90abc27a9503bead8042e89629c78fa07a9a6a4b5b71ae27179055bcd0ac7e",
+      "bytes": 1588179,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-31"
+    },
+    {
+      "id": "duetto",
+      "name": "Tabela de Vendas Duetto - Novembro 2026.pdf",
+      "sha256": "1b74dc4399c437d29eceb3779fba43defb197e0a758e09f6c4f2b799f1a1cb59",
+      "bytes": 1456990,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-31"
+    },
+    {
+      "id": "ile",
+      "name": "Tabela de Vendas Íle - Novembro 2026.pdf",
+      "sha256": "c3600d20f725624288db490e256b8eeee4822d9a7e07f64a5ebd05b2123398a9",
+      "bytes": 648726,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-31"
+    },
+    {
+      "id": "sd40",
+      "name": "Tabela de Vendas SD40 - Novembro 2026.pdf",
+      "sha256": "c9691da9f871a566f9441762092a88ef19986f946790b2dfcef59bce8da72315",
+      "bytes": 358879,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-31"
+    },
+    {
+      "id": "green-open",
+      "name": "Tabela de Vendas Green Open - Julho 2026.pdf",
+      "sha256": "90ce4931b52b4c03318bb1c81295258910a7dcfa38f69b7c214b864b7296c5cb",
+      "bytes": 940833,
+      "driveIdentical": true
+    },
+    {
+      "id": "niteroi-open-santa-rosa",
+      "name": "Tabela de Vendas Niterói Open - Fevereiro 2026.pdf",
+      "sha256": "d698f27856663e4ed02b11b7b52cf006ddac3bd0a1d493aab8113127286800c3",
+      "bytes": 923799,
+      "driveIdentical": true
+    },
+    {
+      "id": "sou-icarai",
+      "name": "Tabela de Vendas Sou Mais Icaraí - Maio 2026.pdf",
+      "sha256": "e9b6b86ee2ba99f2096c1083250c75673119193f2e91f8ba620e21cfadce7449",
+      "bytes": 488278,
+      "driveIdentical": true
+    },
+    {
+      "id": "sou-itacoa",
+      "name": "Tabela de Vendas Sou Mais+ Itacoa - Agosto 2026.pdf",
+      "sha256": "45f162d5892939293fb9277abc1d17ca7e3eae38406a45b186ddee56cfe1e4d0",
+      "bytes": 251539,
+      "driveIdentical": true
+    },
+    {
+      "id": "sou-charitas",
+      "name": "Tabela de Vendas Sou Mais Charitas - Agosto 2026.pdf",
+      "sha256": "70e749f95a4cbb4f1ca0c5fccb06776ff034c3a358b771eaf07bd636fd87bdb0",
+      "bytes": 132731,
+      "driveIdentical": true
+    },
+    {
+      "id": "sou-wellness-charitas",
+      "name": "Tabela de Vendas Sou Mais+ Wellness Charitas - Agosto 2026.pdf",
+      "sha256": "2246a0fb2df4c2ad3b4dd4084d121232f211ec06af686147e8ee56c23e24308f",
+      "bytes": 215232,
+      "driveIdentical": true
+    },
+    {
+      "id": "marina",
+      "name": "Tabela de Vendas Marina - Novembro 2026 (2).pdf",
+      "sha256": "cf005b078c43a67e89e0564ddf951065f0c501804eaa5a315ab1c6d5b3b9d9fd",
+      "bytes": 269562,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-06",
+      "date": "Outubro 2026",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "id": "triunfo",
+      "name": "Tabela de Vendas Triunfo - Novembro 2026.pdf",
+      "sha256": "334165982caa3c00555b3abc001800040be9ec9a9853fee60092011055cf1576",
+      "bytes": 327141,
+      "driveIdentical": true,
+      "date": "Outubro 2026",
+      "checkedAt": "2026-11-06",
+      "verifiedAt": "2026-11-06"
+    },
+    {
+      "id": "serena",
+      "name": "Tabela de Vendas Serena - Novembro 2026 (3).pdf",
+      "sha256": "3daf7f237a1ea128190728499c4ee7325376d23ccb8e591f2a3a373c94054307",
+      "bytes": 274155,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-06",
+      "date": "Outubro 2026",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "id": "althea",
+      "name": "Tabela de Vendas Althea - Novembro 2026.pdf",
+      "sha256": "44b1ae180dbce7977e2287c36a95ae82d8eb0d3b1173b723496b050ad5f17eca",
+      "bytes": 334322,
+      "driveIdentical": true
+    },
+    {
+      "id": "np38",
+      "name": "Tabela de Vendas NP38 - Novembro 2026.pdf",
+      "sha256": "78b81f4bf4c5b4fc27e6ad22cf2ed09b6cdd49adeb3e96c93a46e28e495a9149",
+      "bytes": 322326,
+      "driveIdentical": true
+    },
+    {
+      "id": "terramarine",
+      "name": "Tabela de Vendas Terramarine - Novembro 2026.pdf",
+      "sha256": "567294873d791fe3411c70b69adf220c71dd26baca9ca0e661dbd81724a2d263",
+      "bytes": 477819,
+      "driveIdentical": true,
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06",
+      "verifiedAt": "2026-11-06"
+    },
+    {
+      "id": "maris",
+      "name": "Tabela de Vendas Maris - Novembro 2026.pdf",
+      "sha256": "7ca91f13e5a057c8365c186ea9761145c58f6337d8379a2817e72438b1c965b3",
+      "bytes": 571479,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-06",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "id": "calle-sardegna",
+      "name": "Tabela de Vendas Calle Sardegna - Julho 2026.pdf",
+      "sha256": "8bac0443d498ea67506ff7d259f373aac5684d46e15413be988c5d66caf7a995",
+      "bytes": 294406,
+      "driveIdentical": true
+    },
+    {
+      "id": "solo",
+      "name": "Tabela de Vendas Solo - Outubro 2026.pdf",
+      "sha256": "8e02a91025870f1866f13a149f8805b4abc9ba5b4a4d0039e27d9215efea6c93",
+      "bytes": 313422,
+      "driveIdentical": true
+    },
+    {
+      "id": "scenarium-piratininga",
+      "name": "Tabela de Vendas Scenarium - Outubro 2026.pdf",
+      "sha256": "ac892ad32f015d33bd9cf9251113efe48aa2ed1e413464bf04ecde6f03301c86",
+      "bytes": 296541,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-18"
+    },
+    {
+      "id": "wind-itacoatiara",
+      "name": "Tabela de Vendas Wind Itacoatiara - Março 2026.pdf",
+      "sha256": "2bfbedad77ab27f4a43784d88e8fd98bd71f55d9c5973f426b0de855cceabea0",
+      "bytes": 714566,
+      "driveIdentical": true,
+      "archivedOn": "2026-11-04"
+    },
+    {
+      "id": "wind-oceanica",
+      "name": "Tabela de Vendas Wind Oceânica - Outubro 2026.pdf",
+      "sha256": "d6938a3ffe39200ab74d8a6c5cb5a2369d5dd6d59240678db10335aff5f69a4f",
+      "bytes": 837323,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-23"
+    },
+    {
+      "id": "115-tapuias",
+      "name": "Tabela de Vendas 115 Tapuias - Outubro 2026.pdf",
+      "sha256": "7242a76d7cc0d868b56b7de52c5f7228d4dfa04ae3a5306344daccfc879053d7",
+      "bytes": 208642,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-30"
+    },
+    {
+      "id": "green-life",
+      "name": "Tabela de Vendas Green Life - Agosto 2026.pdf",
+      "sha256": "27b6d88432c4b714f7585298bd1d4f88fe61c032d0bba4b1db4b14e37f7c69c9",
+      "bytes": 959938,
+      "driveIdentical": true
+    },
+    {
+      "id": "monier",
+      "name": "Tabela de Vendas Monier - Outubro 2026.pdf",
+      "sha256": "300ac77a1873a025b8b2b640933418a25b98b47f237a04df4117e91c50b0317a",
+      "bytes": 78527,
+      "driveIdentical": true
+    },
+    {
+      "id": "gael",
+      "name": "Tabela de Vendas Gael - Outubro 2026.pdf",
+      "sha256": "b370a3e3318e48c83a1c342078372c960e633da6db29e25a96447413b727fbab",
+      "bytes": 590228,
+      "driveIdentical": true
+    },
+    {
+      "id": "jardim-dos-manacas",
+      "name": "Tabela de Vendas Jardim dos Manacás - Novembro 2026.pdf",
+      "sha256": "d8bd3c3b82129c214af4f35a6134fa671ff4b1ca9e7f9efc4c3d20f071186829",
+      "bytes": 333608,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-16"
+    },
+    {
+      "id": "up-icarai",
+      "name": "Tabela de Vendas Up Icaraí - Novembro 2026.pdf",
+      "sha256": "d04b2d5a1f87dffc73a572ee8ef498d3f94eab3ea3c88b4e1f9fce2c700a6fac",
+      "bytes": 251895,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-16"
+    },
+    {
+      "id": "nirvana",
+      "name": "Tabela de Vendas Nirvana - Novembro 2026.pdf",
+      "sha256": "2f2d55391d9f7ed20aef27d518e1fde0eb8a538b853242e984f5bf2b5f43eff9",
+      "bytes": 257042,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-16"
+    },
+    {
+      "id": "stage",
+      "name": "Tabela de Vendas Stage - Financiamento - Novembro 2026.pdf",
+      "sha256": "0c5ce33ce5260afa38a3485bbfafcf7c69baafc3a77d56ac5924e0cbe7c98cff",
+      "bytes": 375395,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-16"
+    },
+    {
+      "id": "sunset",
+      "name": "Tabela de Vendas Sunset - Novembro 2026.pdf",
+      "sha256": "db549cd6497f38d481c62e99b7c324aadf406b6093b2def6d26d4582d947817f",
+      "bytes": 296236,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-16"
+    },
+    {
+      "id": "soma",
+      "name": "Tabela de Vendas Soma - Novembro 2026.pdf",
+      "sha256": "af430602fb4174c8694c03e0f2975fd466f0dc0bece7b0041f574d230d14104e",
+      "bytes": 600106,
+      "driveIdentical": true,
+      "verifiedAt": "2026-10-16"
+    },
+    {
+      "id": "maren",
+      "name": "Tabela de Vendas Maren By RAMABE - Novembro 2026.pdf",
+      "sha256": "91b362022cc260e02be7ae8e78d39ea95f988eb0cf9706201ce03e44e2e5a4da",
+      "bytes": 658399,
+      "driveIdentical": true,
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06",
+      "verifiedAt": "2026-11-06"
+    },
+    {
+      "id": "sun-in",
+      "name": "Tabela de Vendas Sun In - Novembro 2026.pdf",
+      "sha256": "147dd3390532ec19693f8dc9d7f67f577897d941790e9ad10da53e1c0b05d575",
+      "bytes": 261162,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-06",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "id": "giardino-di-verona",
+      "name": "Tabela de Vendas Giardino Di Verona - Agosto 2026.pdf",
+      "sha256": "3eab7585c1b9ff291d447a0d9a9075c23751fecb394f97fd7f36e5dbabd3c5bf",
+      "bytes": 168930,
+      "driveIdentical": true
+    },
+    {
+      "id": "dahlia-residence",
+      "name": "Tabela de Vendas Dahlia - Agosto 2026.pdf",
+      "sha256": "9c4c06959a543a82bfbdf8780d26afa60b967f23816f1e1885d3e229e6c7e82f",
+      "bytes": 252115,
+      "driveIdentical": true
+    },
+    {
+      "id": "dianthus",
+      "name": "Tabela de Vendas Dianthus - Setembro 2026 (Atualizada).pdf",
+      "sha256": "ce81645d48bdbeb129b6a7370c5b96edd35f287372e4bf3bedc91068d93bdb09",
+      "bytes": 141969,
+      "driveIdentical": true
+    },
+    {
+      "id": "attrium-icarai",
+      "name": "Tabela de Vendas Attrium Icaraí - Outubro 2026.pdf",
+      "sha256": "d4a1b8d6e73627b67e2c62afc8ffa4d00a7be41c1bb3ad5e3d1bbc0f6e267e1c",
+      "bytes": 561287,
+      "driveIdentical": true
+    },
+    {
+      "id": "ion-icarai",
+      "name": "Tabela de Vendas Ion Icarai - Outubro 2026.pdf",
+      "sha256": "2b3a1fcf2234184a434175caf3a331c5e3240cbc1e7151258bbb2afd19dd71f8",
+      "bytes": 597934,
+      "driveIdentical": true
+    },
+    {
+      "id": "clarice",
+      "name": "Tabela de Vendas Clarice - Outubro 2026.pdf",
+      "sha256": "25b3f7e742d7e8a883985ad90e72ed3620dec46cbccd369c76d85fbdc7dd5a2f",
+      "bytes": 246473,
+      "driveIdentical": true
+    },
+    {
+      "id": "the-grove",
+      "name": "Tabela de Vendas The Grove - Outubro 2026.pdf",
+      "sha256": "881d6256ee7e8b9813f24ad61c00c6649e72d581e603be293471a3cc53f3e273",
+      "bytes": 388026,
+      "driveIdentical": true
+    },
+    {
+      "id": "tropico-camboinhas",
+      "name": "Tabela de Vendas Trópico Camboinhas - Novembro 2026.pdf",
+      "bytes": 323252,
+      "sha256": "48f71c8eec6a0228dfdb954ffaf95a3f74c6873961f1c3bd02f8f1d43b56534b",
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-04"
+    },
+    {
+      "id": "flua",
+      "name": "Tabela de Vendas Selling - Flua - Set_2026.pdf",
+      "sha256": "6b558c4448eb26ecdb9dcb86532b306036530c92331a246fc6a2f61cd6a774ee",
+      "bytes": 112431,
+      "driveIdentical": true
+    },
+    {
+      "id": "mare-blu",
+      "name": "Tabela de Vendas Mare Blu - Setembro 2026.pdf",
+      "sha256": "b33fd3a3e79c6edd58378593a49782f2b0c55d803839f43b77b2cb94b342535b",
+      "bytes": 298240,
+      "driveIdentical": true
+    },
+    {
+      "id": "conviva-piratininga",
+      "name": "Tabela de Vendas Conviva Piratininga - Outubro 2026.pdf",
+      "sha256": "2cda426daf725e68b0f68902939e4265a7908c9b47f5abc3d3ef67beebb83b1d",
+      "bytes": 154349,
+      "driveIdentical": true
+    },
+    {
+      "id": "business",
+      "name": "Tabela de Vendas Business - Novembro 2026.pdf",
+      "sha256": "11665764a114aa124e805c2ea27db53947d862a6ff5cb0038ee3309fc0692de6",
+      "bytes": 171388,
+      "driveIdentical": true,
+      "date": "Outubro 2026",
+      "checkedAt": "2026-11-06",
+      "verifiedAt": "2026-11-06"
+    },
+    {
+      "id": "unic-icarai",
+      "name": "Tabela de Vendas Unic - Abril 2026.pdf",
+      "sha256": "a2c76ceb8d921871af480a31e156fde7096b6c3f827b48e5904cedcba8ad1d62",
+      "bytes": 293214,
+      "driveIdentical": true
+    },
+    {
+      "id": "reserva-natural",
+      "name": "Tabela de Vendas Selling - Reserva Natural - Set_2026.pdf",
+      "sha256": "261baaa621494874bf7189b5e19133074c043692b0cba8507d5b41300662571b",
+      "bytes": 83500,
+      "driveIdentical": true
+    },
+    {
+      "id": "seven-avenue",
+      "name": "Tabela de Vendas Seven Avenue - Novembro 2026.pdf",
+      "sha256": "b09ccb206a6f6d6ef46acdad22d36fbc93631ae42f5d18e6c3af65c51afd1e72",
+      "bytes": 136010,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-19",
+      "date": "Não informada",
+      "commercialDate": null
+    },
+    {
+      "id": "vila-moura",
+      "name": "Tabela de Vendas Vila Moura - Março 2026.pdf",
+      "sha256": "8f1699f7414cf4271d6ced9feca2dac4b0a981b25070a1f7ff497b2eab7e308b",
+      "bytes": 56759,
+      "driveIdentical": true
+    },
+    {
+      "id": "santa-barbara",
+      "name": "Tabela de Vendas Santa Bárbara - Março 2026.pdf",
+      "sha256": "a620f087a000a085dfbbc7dee34b4fd68af0964d5ac291e107192fa45728f789",
+      "bytes": 576853,
+      "driveIdentical": true
+    },
+    {
+      "id": "golden-ville-residence",
+      "name": "Tabela de Venda - Golden Ville Residence - Julho_2026.pdf",
+      "sha256": "1e17ad204d14d181d7e344cf6f6ee261b77d60784fde017e5a032f19a63cc3b1",
+      "bytes": 17219,
+      "driveIdentical": true
+    },
+    {
+      "id": "davinci",
+      "name": "Tabela de Vendas DaVinci - Novembro 2026.pdf",
+      "bytes": 473294,
+      "sha256": "d99af5015b90f241f32799946ae33f96185786ab38da5b97bef874f7b44369e4",
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-04"
+    },
+    {
+      "id": "baume",
+      "name": "Tabela de Vendas Bäume - Novembro 2026.pdf",
+      "sha256": "7fe29fcc3d89ca1dc3107608b8c2b83159ab100dc90d5f30bf89b743f1d75e76",
+      "bytes": 415254,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-05"
+    },
+    {
+      "id": "soul-fonseca",
+      "name": "Tabela de Vendas Soul Fonseca - Novembro 2026.pdf",
+      "sha256": "ea2066ec1d52dcb3cf5424c32bee590e5532054cfb2b0707a9e1ca4a3d063e76",
+      "bytes": 262785,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-06",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "id": "caminhos-da-guanabara",
+      "name": "Tabela de Vendas Caminhos da Guanabara - Financiada Repasse Imediato - Dezembro 2026.pdf",
+      "sha256": "14e714f36fbfc582017d8b0ac765075f21baf0a8886dd1b68bf45450d839e217",
+      "bytes": 557651,
+      "driveIdentical": true,
+      "verifiedAt": "2026-12-10",
+      "date": "Dezembro 2026",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "orla-central",
+      "name": "Tabela de Vendas Orla Central - Financiada Repasse Imediato - Dezembro 2026.pdf",
+      "sha256": "a8fd1db651bc5d59d58565fc02bb007dce794a979cd50fffd50d103b18b3a3f7",
+      "bytes": 906368,
+      "driveIdentical": true,
+      "verifiedAt": "2026-12-11"
+    },
+    {
+      "id": "the-pier",
+      "name": "Tabela de Vendas The Pier - Dezembro 2026 - Financiada Repasse Imediato.pdf",
+      "sha256": "95e2e60a85cb0ab43e2e8bc75fe0ef95f4d7f1ee48bb1804b46fd299101adc7e",
+      "bytes": 281722,
+      "driveIdentical": true,
+      "verifiedAt": "2026-12-10",
+      "date": "Dezembro 2026",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "rio-branco-220",
+      "name": "Tabela de Vendas Rio Branco 220 - Dezembro 2026 - Financiada.pdf",
+      "sha256": "cbab711bffd5bc5ad6f6d281481704065657f97f6f7e2387c2f748c9ab8c0c6a",
+      "bytes": 230122,
+      "driveIdentical": true,
+      "verifiedAt": "2026-12-10",
+      "date": "Dezembro 2026",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "orla-guanabara",
+      "name": "Tabela de Vendas Orla Guanabara - Novembro 2026 - Lançamento.pdf",
+      "sha256": "9bcb5229781ac4cc314111f353d28586858b896303da7d68e406b34309231825",
+      "bytes": 730250,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-10",
+      "date": "Outubro 2026",
+      "checkedAt": "2026-11-10"
+    },
+    {
+      "id": "nice-camboinhas",
+      "name": "Tabela de Vendas Nice Camboinhas - Novembro 2026.pdf",
+      "sha256": "75022be39e9260dc5ea5ede64af044e8534d59f5e326ea26b20c9539e88e09e4",
+      "bytes": 113206,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-11",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "brise-by-conviva",
+      "name": "Tabela de Vendas Brise - Novembro 2026.pdf",
+      "sha256": "21b212020b1e8e900edf3704a5589a017e446e5e874290e80aa483bcfba2a61c",
+      "bytes": 156991,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-11",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "conviva-life-inga",
+      "name": "Tabela de Vendas Conviva Life Ingá - Novembro 2026.pdf",
+      "sha256": "7025ef7655c3812f65bdb387534a062e5211c9b9366efae9daed27a58ea04a07",
+      "bytes": 157653,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-11",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "conviva-icarai",
+      "name": "Tabela de Vendas Conviva Icaraí - Novembro 2026.pdf",
+      "sha256": "30eff76665c99b664fc9fdb862603b4ebf63a569be95ebe4f74440d3fc9401f3",
+      "bytes": 494510,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-11",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-11"
+    },
+    {
+      "id": "conviva-camboinhas",
+      "name": "Tabela de Vendas Conviva Camboinhas - Novembro 2026.pdf",
+      "sha256": "58bf69eadfb74ad71a779359f5cc816ef959220890d6ae7ce97f61019e0706e6",
+      "bytes": 166599,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-12",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-12"
+    },
+    {
+      "id": "conviva-charitas",
+      "name": "Tabela de Vendas Conviva Charitas - Novembro 2026.pdf",
+      "sha256": "734970c8228a0f56525933e3678919ba47022045b684e0d01d929558e7aff0dc",
+      "bytes": 202760,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-12",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-12"
+    },
+    {
+      "id": "conviva-life-camboinhas",
+      "name": "Tabela de Vendas Conviva Life Camboinhas - Novembro 2026.pdf",
+      "sha256": "5d276e6a0172f59cc4bde10509de7830d98d330e01c81754dc5e9784c877f52a",
+      "bytes": 310120,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-12",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-12"
+    },
+    {
+      "id": "conviva-itacoa",
+      "name": "Tabela de Vendas Conviva Itacoa - Novembro 2026.pdf",
+      "sha256": "6d84768bb9bdedfeb47dbdef42c2752c5e077ab6b1268d46ac2d4a20341460c7",
+      "bytes": 151093,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-12",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-12"
+    },
+    {
+      "id": "tresor-dior",
+      "name": "Tabela de Vendas Tresor Dior - Novembro 2026.pdf",
+      "sha256": "6ab015b57bdfb1fcb1eb56b96798dee67903d30fe4cdb6158939b41a6ae0bad7",
+      "bytes": 165250,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-12",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-12"
+    },
+    {
+      "id": "maestro",
+      "name": "Tabela de Vendas Maestro - Novembro 2026.pdf",
+      "sha256": "02ca8590c0e70671bc75132a59071ef72b77e1716af6713be1b93072058a832a",
+      "bytes": 434424,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-13",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-13"
+    },
+    {
+      "id": "pulse",
+      "name": "Tabela de Vendas Pulse - Novembro 2026.pdf",
+      "sha256": "f7be2c8e4397443ba16e0c193f66056619f737c2689381e42989413866cdfeca",
+      "bytes": 282938,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-13",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-13"
+    },
+    {
+      "id": "origem",
+      "name": "Tabela de Vendas Origem - Novembro 2026.pdf",
+      "sha256": "ea03999ca32c3cd61d76d352df4ca099144ba7288ce0ea37f76f5896e42ee9c2",
+      "bytes": 661542,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-13",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-13"
+    },
+    {
+      "id": "lazuli",
+      "name": "Tabela de Vendas Lazuli - Novembro 2026.pdf",
+      "sha256": "9af1ecf76c18614827dadfffbb7aab12456e2b8aa312c31d3d6f636c90cc85af",
+      "bytes": 407996,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-14",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "id": "uni-home-studios",
+      "name": "Tabela de Vendas Uni Home Studio - Novembro 2026 (2).pdf",
+      "sha256": "1f68b5cbf5e50cf3586698b43fec34ae2c947ddcaccb863f585369e701adae83",
+      "bytes": 69323,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-14",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "id": "jardim-itacoa",
+      "name": "Tabela de Vendas Jardim Itacoá - Novembro 2026.pdf",
+      "sha256": "eb805f04c4e30a10201d3215d0792e4423c81122909e64864c434556caf66de9",
+      "bytes": 268202,
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-14",
+      "date": "Novembro 2026",
+      "checkedAt": "2026-11-14"
+    },
+    {
+      "id": "conviva-piratininga-ii",
+      "name": "Tabela de Vendas Conviva Piratininga II - Novembro 2026.pdf",
+      "bytes": 117557,
+      "sha256": "ac6b3c2ddf096dea09ca95f8fb48490fea14404783ae0894f63187f44d0fa5a7",
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-19",
+      "date": "Novembro 2026",
+      "commercialDate": "2026-11-09"
+    },
+    {
+      "id": "lothus-residence",
+      "name": "Tabela de Vendas Lothus - Novembro 2026.pdf",
+      "bytes": 316358,
+      "sha256": "d0f4e2280557f8e0e384a0757b59ba284eb21c3e05408537cda1273cac6e0991",
+      "driveIdentical": true,
+      "verifiedAt": "2026-11-20",
+      "date": "Não informada",
+      "commercialDate": null
+    }
+  ],
+  "lastInventoryCheckedAt": "2026-12-11",
+  "lastTablesUpdatedAt": "2026-12-11",
+  "lastBooksComparedAt": "2026-12-11",
+  "lastTablesInventoryCheckedAt": "2026-12-11",
+  "lastFullSourceAuditAt": "2026-12-11",
+  "lastTablesComparedAt": "2026-12-11",
+  "sourceAuditReport": "data/materials-audit.json",
+  "lastCoordinatesUpdatedAt": "2026-11-23",
+  "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
+  "lastCatalogMetadataUpdatedAt": "2026-12-11",
+  "lastBooksUpdatedAt": "2026-11-20",
+  "primarySourcesStatus": "complete",
+  "lastPrimarySourceAuditAt": "2026-12-11",
+  "limitations": [],
+  "ownerCoordinateConfirmation": {
+    "date": "2026-11-23",
+    "projectId": "lothus-residence",
+    "source": "https://maps.app.goo.gl/T2buv5Qv49Udh1S38",
+    "lat": -22.9279849,
+    "lng": -43.0940902,
+    "report": "data/lothus-location-confirmation-2026-11-23.json"
+  },
+  "latestAttempt": {
+    "date": "2026-12-11",
+    "status": "complete",
+    "tableFolders": 42,
+    "tableFiles": 141,
+    "catalogTablesUpdated": 1,
+    "bookRootItems": 42,
+    "bookRootFolders": 41,
+    "bookFilesListed": 134,
+    "bookPdfs": 132,
+    "bookBinaryComparison": "complete; 132 PDFs plus DOCX and MP4 reconciled by SHA-256 vs 2026-12-10",
+    "lastFullAuditAt": "2026-12-11"
+  }
+}

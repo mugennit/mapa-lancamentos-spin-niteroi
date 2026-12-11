@@ -1012,36 +1012,17 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Orla Central - Financiada Repasse Imediato - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/16UdfuWAiS5vtXPQXxH6pgO-HikaX6Hy-/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "commercialDate": "2026-10-06",
-        "sourceFileVersion": "Tabela de Vendas Orla Central Financiada Repasse Imediato - Novembro 2026.pdf",
-        "checkedAt": "2026-12-02",
-        "validityBySection": [
-          {
-            "section": "Bloco 1",
-            "validFrom": "2026-10-06",
-            "validUntil": "2026-11-02",
-            "sourceCoverPage": 1
-          },
-          {
-            "section": "Bloco 2",
-            "validFrom": "2026-10-06",
-            "validUntil": "2026-11-03",
-            "sourceCoverPage": 6
-          },
-          {
-            "section": "Lojas",
-            "validFrom": "2026-10-06",
-            "validUntil": "2026-11-02",
-            "sourceCoverPage": 12
-          }
-        ],
-        "fileVersionMonth": "Novembro 2026"
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-03",
+        "validUntil": "04/01/2027",
+        "sourceFileVersion": "Tabela de Vendas Orla Central - Financiada Repasse Imediato - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-11",
+        "fileVersionMonth": "Dezembro 2026"
       }
     ],
-    "price": 332260.75,
+    "price": 335925.59,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -1054,8 +1035,8 @@
     "checkedAt": "2026-11-04",
     "notes": [
       "Endereço em conferência nos materiais.",
-      "Tabela de outubro de 2026 com validades por seção: Bloco 1 e lojas de 06/10/2026 a 02/11/2026; Bloco 2 de 06/10/2026 a 03/11/2026. Todas as seções estão com prazo encerrado; confirme as condições com a construtora. Impressão em 23/10/2026; a impressão não é a data comercial.",
-      "A tabela de outubro registrava 227 unidades no Bloco 2; a tabela não informa a quantidade disponível do Bloco 1. Estoque total não confirmado."
+      "Tabela de dezembro de 2026: validade impressa de 03/12/2026 a 04/01/2027. Impressão em 10/12/2026; a impressão não é a data comercial.",
+      "Tabela por tipologia com quantidades agregadas: 304 unidades distribuídas em 75 linhas com quantidade positiva; sem identificação individual das unidades, as ofertas unitárias permanecem indisponíveis."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
@@ -1063,7 +1044,7 @@
     "addressSource": "https://curyconstrutoras.com.br/empreendimentos/orla-central/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.8893326,-43.1253427",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-11"
   },
   {
     "id": "rio-branco-220",
