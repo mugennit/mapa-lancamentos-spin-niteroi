@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-12",
+  "status": "partial",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "tables": {
+    "rootOpenedViaLinktree": true,
+    "rootFoldersDisplayed": 42,
+    "zipDownloaded": true,
+    "downloadedPdfFiles": 140,
+    "supplementaryXlsxFiles": 3,
+    "fullyReconciled": true,
+    "baselineDate": "2026-12-11",
+    "baselinePdfFiles": 141,
+    "added": [
+      "Fazenda Fillomena/VR2/Tabela de Vendas Especial Fazenda Fillomena - Dezembro 2026 - Evento.pdf"
+    ],
+    "removed": [
+      "Fazenda Fillomena/Tabela Especial Fazenda Fillomena - Dezembro 2026 - VR2 - VALIDA SOMENTE NO SABADO.pdf",
+      "Fazenda Fillomena/Tabela de Vendas Fazenda Fillomena VR2 - Outubro 2026.pdf"
+    ],
+    "catalogProjectsChanged": 0,
+    "driveFilesReplaced": 0
+  },
+  "newSourceMaterial": [
+    {
+      "sourceFolder": "Fazenda Fillomena/VR2",
+      "sourceName": "Tabela de Vendas Especial Fazenda Fillomena - Dezembro 2026 - Evento.pdf",
+      "pages": 1,
+      "sha256": "d4473712234dde6184b58377c69c0a40e3d3ab97c0a384c9a7ea46060d4ecc21",
+      "commercialConclusion": {
+        "date": "12/12/2026",
+        "dateEvidence": "O cabeçalho do PDF informa “Evento Filomena dia 12/12/2026”.",
+        "scope": "Tabela promocional do evento com preços, desconto de 5%, lotes e reservas."
+      },
+      "catalogMatch": null,
+      "action": "Não incorporado: Fazenda Fillomena não consta no catálogo atual de 116 lançamentos em Niterói."
+    }
+  ],
+  "books": {
+    "buttonClickedViaLinktree": true,
+    "publicShareOpened": false,
+    "fullyReconciled": false,
+    "lastCompleteInventoryDate": "2026-12-11",
+    "lastCompleteSourceFiles": 134,
+    "decisionsChanged": 0,
+    "reason": "Após o clique em “Books dos Lançamentos” no Linktree, a nova aba permaneceu em branco no navegador remoto. A navegação do mesmo compartilhamento pela sessão pública já aberta do SharePoint também expirou sem trocar a página. Nenhuma conclusão de login foi inferida."
+  },
+  "coordinates": {
+    "sheetRead": true,
+    "sheetModifiedAt": "2026-10-31T11:24:59.217Z",
+    "dataRows": 112,
+    "newExactPointsIncorporated": 0,
+    "completeProjectsPendingCoordinates": []
+  },
+  "catalog": {
+    "projects": 116,
+    "publicMapProjects": 83,
+    "projectsChanged": []
+  },
+  "publicBookReview": {
+    "approved": [],
+    "rejected": [],
+    "newlyPending": [],
+    "unchangedApprovedPreserved": [
+      "lothus-residence"
+    ],
+    "existingPendingFullPageReview": 81,
+    "note": "Nenhum book foi liberado, reprovado ou substituído sem leitura integral."
+  },
+  "publication": {
+    "siteChanged": false,
+    "reason": "A auditoria completa de Books não pôde ser concluída; o site não foi marcado falsamente como integralmente conferido em 12/12/2026.",
+    "lastFullSourceAuditAt": "2026-12-11"
+  }
+}
