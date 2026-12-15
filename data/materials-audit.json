@@ -23,7 +23,7 @@
     "differentTables": 0,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 83,
-    "bookComparison": "The complete root inventory was traversed from the Linktree route: 41 folders plus Documento.docx, reconciling 134 source files by displayed counts. The 6.7 GB combined download was not delivered by the browser, so binary/hash comparison of books remains last complete on 11/12 and this run is partial.",
+    "bookComparison": "The complete Books root inventory was traversed from the Linktree route: 41 folders plus Documento.docx, reconciling 134 source files by displayed counts. Binary download was not delivered and Books > CEU returned an unauthorized-operation error from the same shared session, then Retry redirected to sign-in. Book hashes and Baume’s CEU contents remain last fully confirmed on 11/12.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 0,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -1068,7 +1068,7 @@
       "date": "2026-12-15",
       "source": "Books dos Lançamentos",
       "scope": "binary content comparison",
-      "detail": "The Linktree session opened the public SharePoint folder without login and all 42 root items were selected after full pagination. SharePoint showed 41 folders plus Documento.docx and the folder item counts reconcile to 134 source files, but the browser did not deliver the approximately 6.7 GB combined ZIP. No book hash or approval decision was changed."
+      "detail": "The Linktree session opened the public Books SharePoint root without login and all 42 root items were selected after full pagination. SharePoint showed 41 folders plus Documento.docx and the displayed folder counts reconcile to 134 source files. The approximately 6.7 GB combined ZIP was not delivered by the browser. When Books > CEU was then opened from that same shared session, SharePoint displayed “Something went wrong… Attempted to perform an unauthorized operation”; Retry redirected to Microsoft sign-in. Therefore CEU’s 10-item contents, book hashes, and any new Baume version could not be reconfirmed on 15/12. No book hash or approval decision was changed."
     }
   ],
   "ownerCoordinateConfirmation": {
@@ -1097,6 +1097,7 @@
     "coordinateSheetRows": 112,
     "coordinateCompleteProjects": 82,
     "completeProjectsMissingExactCoordinates": 0,
-    "lastFullAuditAt": "2026-12-11"
+    "lastFullAuditAt": "2026-12-11",
+    "booksCeu": "blocked after opening from the public shared session: unauthorized-operation error; Retry redirected to Microsoft sign-in"
   }
 }
