@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-16",
+  "sourceComparison": "data/table-content-comparison-2026-12-16.json",
+  "driveReplacedInPlace": [
+    "pebe-74",
+    "singular",
+    "oka-icarai",
+    "uni-home-studios",
+    "jardim-itacoa",
+    "giardino-di-verona",
+    "dahlia-residence",
+    "dianthus",
+    "lothus-residence"
+  ],
+  "removedWithoutReplacement": [
+    "oka-sao-francisco",
+    "calle-sardegna",
+    "style",
+    "seven-avenue"
+  ],
+  "commercialDateProven": [
+    {
+      "id": "giardino-di-verona",
+      "date": "Dezembro 2026",
+      "evidence": "Referência: Dezembro de 2026 no PDF"
+    }
+  ],
+  "filenameMonthConflicts": [
+    {
+      "id": "pebe-74",
+      "fileVersionMonth": "Dezembro 2026",
+      "commercialDate": "2026-10-15"
+    },
+    {
+      "id": "singular",
+      "fileVersionMonth": "Dezembro 2026",
+      "commercialDate": "2026-10-01"
+    },
+    {
+      "id": "oka-icarai",
+      "fileVersionMonth": "Dezembro 2026",
+      "commercialDate": "2026-10-10"
+    },
+    {
+      "id": "uni-home-studios",
+      "fileVersionMonth": "Dezembro 2026",
+      "commercialDate": "2026-08-11",
+      "identicalBinaryRename": true
+    }
+  ],
+  "commercialDateUnstated": [
+    "jardim-itacoa",
+    "dahlia-residence",
+    "dianthus",
+    "lothus-residence"
+  ],
+  "offersReconciled": [
+    "pebe-74",
+    "singular",
+    "oka-icarai",
+    "jardim-itacoa",
+    "giardino-di-verona",
+    "dahlia-residence",
+    "dianthus",
+    "lothus-residence"
+  ],
+  "booksChanged": [],
+  "bookReviewsAdded": [],
+  "baume": {
+    "tablePresent": "CEU/Tabela de Venda - Bäume - Dezembro_26.pdf",
+    "officialBookAudit": "blocked on 2026-12-16",
+    "ownerSuppliedExceptionPreserved": true
+  }
+}

@@ -55,17 +55,20 @@
     },
     "tables": [
       {
-        "name": "Tabela de Venda PEBE 74 - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Pebe 74 - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1Y3zslQjof8oltCRLuMFRDckhpfbGUu3d/view?usp=drivesdk",
         "date": "Outubro 2026",
         "commercialDate": "2026-10-15",
-        "sourceFileVersion": "Tabela de Venda PEBE 74 - Outubro 2026.pdf",
-        "checkedAt": "2026-10-18"
+        "sourceFileVersion": "Tabela de Vendas Pebe 74 - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "Rodapé do PDF: 15-out-26.",
+        "dateConflict": "O nome do arquivo informa Dezembro 2026, mas o rodapé mantém 15/10/2026."
       }
     ],
-    "price": 580000,
-    "minArea": null,
-    "maxArea": null,
+    "price": 580000.0,
+    "minArea": 31.22,
+    "maxArea": 78.21,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -83,7 +86,7 @@
     "addressSource": "https://www.bacosconstrutora.com.br/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9050661,-43.1116521",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "singular",
@@ -97,18 +100,20 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Singular - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Singular - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1a4UsToYzZFQg-vDHosJO_MryfvAjbQtZ/view?usp=drivesdk",
-        "date": "Novembro 2026",
+        "date": "Outubro 2026",
         "commercialDate": "2026-10-01",
-        "sourceFileVersion": "Tabela de Vendas Singular - Novembro 2026.pdf",
-        "checkedAt": "2026-12-02",
-        "fileVersionMonth": "Novembro 2026"
+        "sourceFileVersion": "Tabela de Vendas Singular - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "Rodapé do PDF: 1-out-26.",
+        "dateConflict": "O nome do arquivo informa Dezembro 2026, mas o rodapé mantém 01/10/2026."
       }
     ],
-    "price": 484030,
-    "minArea": null,
-    "maxArea": null,
+    "price": 544170.0,
+    "minArea": 40.54,
+    "maxArea": 135.68,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -131,7 +136,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9244652,-43.0945212",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "style",
@@ -143,15 +148,7 @@
       "name": "Book Style.pdf",
       "url": "https://drive.google.com/file/d/1utggWPNrHKVzWRUc4DA1KcqmHafjCk1I/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Style - Outubro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1AC39rZkdciQWeOvK0JdJojNvd5wet85q/view?usp=drivesdk",
-        "date": "Outubro 2026",
-        "sourceFileVersion": "Tabela de Vendas Style - Outubro 2026.pdf",
-        "checkedAt": "2026-10-23"
-      }
-    ],
+    "tables": [],
     "price": 1330000,
     "minArea": null,
     "maxArea": null,
@@ -163,7 +160,9 @@
     "precision": "exact",
     "photo": "/empreendimentos/style.jpg",
     "checkedAt": "2026-09-30",
-    "notes": [],
+    "notes": [
+      "A tabela de vendas foi removida da pasta pública; o novo arquivo é somente um espelho de disponibilidade e não substitui a tabela."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
       "provider": "Nominatim / OpenStreetMap",
@@ -177,7 +176,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/3LkUQcygPYxq3TGh6",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "oka-icarai",
@@ -191,17 +190,20 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas  Oka Icarai - Outubro 2026.pdf",
+        "name": "Tabela de Vendas Oka Studios Icaraí - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1KUVOhtq8-oO6aIg_KFVT5jDCTH2wgjiu/view?usp=drivesdk",
         "date": "Outubro 2026",
         "commercialDate": "2026-10-10",
-        "sourceFileVersion": "Tabela de Vendas  Oka Icarai - Outubro 2026.pdf",
-        "checkedAt": "2026-10-18"
+        "sourceFileVersion": "Tabela de Vendas Oka Studios Icaraí - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "Rodapé do PDF: 10-out-26.",
+        "dateConflict": "O nome do arquivo informa Dezembro 2026, mas o rodapé mantém 10/10/2026."
       }
     ],
-    "price": 530000,
-    "minArea": null,
-    "maxArea": null,
+    "price": 530000.0,
+    "minArea": 32.08,
+    "maxArea": 38.88,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -226,7 +228,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9022267,-43.1134461",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "oka-sao-francisco",
@@ -238,13 +240,7 @@
       "name": "OKA STUDIOS RESIDENCIAIS BOOK SPIN.pdf",
       "url": "https://drive.google.com/file/d/1Y-KUI14vkr_C6qf9pUsGuKcWpSvmJQgq/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Oka São Francisco - Junho 2026.pdf",
-        "url": "https://drive.google.com/file/d/1T7BX5j99jYWqt_F0gllLyXG_hnGJw8kC/view?usp=drivesdk",
-        "date": "Junho 2026"
-      }
-    ],
+    "tables": [],
     "price": 442800,
     "minArea": null,
     "maxArea": null,
@@ -257,7 +253,7 @@
     "photo": "/empreendimentos/oka-sao-francisco.jpg",
     "checkedAt": "2026-09-30",
     "notes": [
-      "A tabela principal deste card é anterior a setembro de 2026. Confira a validade e as condições na tabela antes de apresentar uma proposta."
+      "A tabela oficial de junho foi removida da pasta pública e nenhuma tabela de vendas substituta foi localizada em 16/12/2026."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
@@ -272,7 +268,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9187759,-43.0938694",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "acqua",
@@ -2507,15 +2503,15 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Uni Home Studio - Novembro 2026 (2).pdf",
+        "name": "Tabela de Vendas Uni Home Studio - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1HLI8HZsSfLByI6Th3wkhRGcA5zHtc1jp/view?usp=drivesdk",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Uni Home Studio - Novembro 2026 (2).pdf",
-        "checkedAt": "2026-11-14",
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Uni Home Studio - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
         "date": "Agosto 2026",
         "commercialDate": "2026-08-11",
-        "dateEvidence": "Rodapé 11-ago-26",
-        "dateConflict": "O arquivo foi disponibilizado como Novembro 2026, mas o rodapé da tabela informa 11/08/2026. A data comercial foi mantida conforme o conteúdo."
+        "dateEvidence": "Rodapé do PDF: 11-ago-26.",
+        "dateConflict": "O arquivo foi renomeado para Dezembro 2026 sem alteração binária; a data comercial continua 11/08/2026."
       }
     ],
     "price": 550000.0,
@@ -2545,7 +2541,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9060593,-43.1323318",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "maris",
@@ -2606,13 +2602,7 @@
       "name": "Book Calle Sardegna SPIN.pdf",
       "url": "https://drive.google.com/file/d/1XoENepDcItQmn8j0Sd0uramScKPf01-9/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Calle Sardegna - Julho 2026.pdf",
-        "url": "https://drive.google.com/file/d/1vw-lo6lOiz1tG7dfELQIgwwCRs7emYfh/view?usp=drivesdk",
-        "date": "Julho 2026"
-      }
-    ],
+    "tables": [],
     "price": 750000,
     "minArea": null,
     "maxArea": null,
@@ -2625,7 +2615,7 @@
     "photo": "/empreendimentos/calle-sardegna.jpg",
     "checkedAt": "2026-09-30",
     "notes": [
-      "A tabela principal deste card é anterior a setembro de 2026. Confira a validade e as condições na tabela antes de apresentar uma proposta."
+      "A tabela oficial de julho foi removida da pasta pública e nenhuma substituta foi localizada em 16/12/2026."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
@@ -2640,7 +2630,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.8982509,-43.0974368",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "solo",
@@ -2791,14 +2781,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Jardim Itacoá - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Jardim Itacoá - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1pyQdpbCX_TWmU5EF-TD3-rOTgDs-kSKe/view?usp=drivesdk",
         "date": "Não informada",
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Jardim Itacoá - Novembro 2026.pdf",
-        "checkedAt": "2026-11-14",
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Jardim Itacoá - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
         "commercialDate": null,
-        "dateEvidence": "Nenhuma data comercial expressa no conteúdo; novembro é a versão do nome do arquivo."
+        "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo."
       }
     ],
     "price": 517125.0,
@@ -2826,7 +2816,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://maps.app.goo.gl/zfussf9ymjGv6yiH8",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "wind-itacoatiara",
@@ -3733,17 +3723,19 @@
     },
     "tables": [
       {
-        "name": "Tabela de Venda - Giardino di Verona - Nov_2026.pdf",
+        "name": "Tabela de Vendas Giardino di Verona - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/104RhrBieqQe4z4euI1mTIkEzkH9LjdPF/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Venda - Giardino di Verona - Nov_2026.pdf",
-        "checkedAt": "2026-12-02",
-        "fileVersionMonth": "Novembro 2026"
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Giardino di Verona - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
+        "fileVersionMonth": "Dezembro 2026",
+        "commercialDate": null,
+        "dateEvidence": "O PDF informa “Referência: Dezembro de 2026”."
       }
     ],
-    "price": 549117,
-    "minArea": null,
-    "maxArea": null,
+    "price": 639331.21,
+    "minArea": 55.34,
+    "maxArea": 212.01,
     "rooms": [],
     "delivery": null,
     "status": "A confirmar",
@@ -3768,7 +3760,7 @@
     "addressSource": "https://www.rjengenharia.com/",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9113394,-43.0826462",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "dahlia-residence",
@@ -3782,12 +3774,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Venda - Dahlia - Nov_2026.pdf",
+        "name": "Tabela de Vendas Dahlia - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/11m16-F_jxLyy-PH5vYT4FgbwYgwpO8r5/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Venda - Dahlia - Nov_2026.pdf",
-        "checkedAt": "2026-12-02",
-        "fileVersionMonth": "Novembro 2026"
+        "date": "Não informada",
+        "sourceFileVersion": "Tabela de Vendas Dahlia - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
+        "fileVersionMonth": "Dezembro 2026",
+        "commercialDate": null,
+        "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo."
       }
     ],
     "price": 850967.35,
@@ -3817,7 +3811,7 @@
     "addressSource": "https://www.rjengenharia.com/empreendimento/dahlia-residence",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9425299,-43.018168",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "dianthus",
@@ -3831,15 +3825,17 @@
     },
     "tables": [
       {
-        "name": "Tabela de Venda - Dianthus - Nov_2026.pdf",
+        "name": "Tabela de Vendas Dianthus - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Venda - Dianthus - Nov_2026.pdf",
-        "checkedAt": "2026-12-02",
-        "fileVersionMonth": "Novembro 2026"
+        "date": "Não informada",
+        "sourceFileVersion": "Tabela de Vendas Dianthus - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
+        "fileVersionMonth": "Dezembro 2026",
+        "commercialDate": null,
+        "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo."
       }
     ],
-    "price": 910728.0,
+    "price": 829500.0,
     "minArea": 83.4,
     "maxArea": 91.81,
     "rooms": [],
@@ -3864,7 +3860,7 @@
     "addressReviewStatus": "Conferido",
     "addressReview": null,
     "locationSource": "https://www.google.com/maps?q=-22.9533094,-43.0769158",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "helianthus",
@@ -4810,17 +4806,7 @@
     "neighborhood": "A confirmar",
     "address": "Avenida Sete de Setembro, 56 — Icaraí",
     "book": null,
-    "tables": [
-      {
-        "name": "Tabela de Vendas Seven Avenue - Novembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1mO7ydxBg_6BbFdGG17B7ywdIazMnr0_v/view?usp=drivesdk",
-        "date": "Não informada",
-        "sourceFileVersion": "Tabela de Vendas Seven Avenue - Novembro 2026.pdf",
-        "checkedAt": "2026-11-19",
-        "commercialDate": null,
-        "fileVersionMonth": "Novembro 2026"
-      }
-    ],
+    "tables": [],
     "price": 1350000,
     "minArea": null,
     "maxArea": null,
@@ -4834,9 +4820,8 @@
     "checkedAt": "2026-11-19",
     "notes": [
       "Endereço em conferência nos materiais.",
-      "Arquivo oficial de novembro de 2026; o PDF não informa data comercial.",
-      "Unidades 1502 (MOVV) e 1305 (SPIN) marcadas como reservadas na tabela; excluídas das ofertas disponíveis.",
-      "Book de Seven Avenue não localizado em toda a estrutura oficial de Books; permanece somente na lista geral."
+      "Book de Seven Avenue não localizado em toda a estrutura oficial de Books; permanece somente na lista geral.",
+      "A tabela de vendas foi removida da pasta pública; o novo arquivo é somente um espelho de disponibilidade e não substitui a tabela."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
@@ -4844,7 +4829,7 @@
     "addressSource": "https://www.bacosconstrutora.com.br/ficha-do-imovel/seven-avenue",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.9075567,-43.1038154",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-16"
   },
   {
     "id": "vila-moura",
@@ -5150,13 +5135,14 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Lothus - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Lothus - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1a_FRe2ZbhVsEQ9KxT4yzQ4L9NZ5lVzxp/view?usp=drivesdk",
         "date": "Não informada",
         "commercialDate": null,
-        "fileVersionMonth": "Novembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Lothus - Novembro 2026.pdf",
-        "checkedAt": "2026-11-20"
+        "fileVersionMonth": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Lothus - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-16",
+        "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo."
       }
     ],
     "price": 811000.47,
@@ -5173,7 +5159,7 @@
     "precision": "exact",
     "photo": null,
     "checkedAt": "2026-11-20",
-    "materialsCheckedAt": "2026-12-02",
+    "materialsCheckedAt": "2026-12-16",
     "locationStatus": "Ponto exato confirmado por Frederico no Google Maps",
     "addressReviewStatus": "Conferido",
     "addressSource": "https://drive.google.com/file/d/1iyVkjrzlPkiEhfFe01vMgpn7p6KI174w/view?usp=drivesdk",
