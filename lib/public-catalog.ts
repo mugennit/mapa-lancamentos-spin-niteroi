@@ -13,7 +13,7 @@ export type PublicProject = {
   /** Endereço conferido. */
   address: string | null;
   photo: string | null;
-  /** Link do book para clientes (o book vinculado); null só se falhar nas verificações automáticas. */
+  /** Link do book integralmente revisado e aprovado para clientes. */
   bookUrl: string | null;
   typologies: string[];
   features: string[];
@@ -100,30 +100,25 @@ function currentDecision(projectId: string, file: BookFile, releases: BookReleas
   return latestDecision(releases, projectId, file.url, sha);
 }
 
-/** Decisão vigente desfavorável (reprovado, retirado ou "precisa de versão para clientes"). */
-function isUnfavorable(decision: BookRelease | null): boolean {
-  return decision !== null && (decision.approved !== true || decision.withdrawn === true || decision.needsClientVersion === true);
+/** A decisão vigente libera exatamente esta cópia para clientes. */
+function isApproved(decision: BookRelease | null): boolean {
+  return decision?.approved === true && decision.withdrawn !== true && decision.needsClientVersion !== true;
 }
 
 /**
  * Link do book que o cliente pode ver.
  *
- * Liberação autorizada pelo responsável pelo projeto: todo empreendimento da
- * vitrine oferece o book JÁ VINCULADO (`book.url`), sem exigir revisão
- * individual do PDF; decisões de revisão não retiram o botão. Se houver uma
- * versão para clientes (`clientBook`) aprovada para o seu próprio arquivo e
- * versão, ela tem preferência. Únicas travas: verificações automáticas que
- * impedem oferecer uma TABELA como se fosse book (link de tabela, tipo
- * diferente de "Book" no inventário ou nome que sugere preço).
+ * Só libera a cópia cujo link e SHA-256 tenham uma decisão vigente favorável.
+ * Uma versão `clientBook` aprovada tem preferência sobre o book original.
  */
 export function publicBookUrl(project: ReleaseProject, materials: Material[], allTableUrls: Set<string>, releases: BookRelease[]): string | null {
   const client = project.clientBook;
   if (client?.url && passesChecks(client, allTableUrls)) {
     const decision = currentDecision(project.id, client, releases);
-    if (decision && !isUnfavorable(decision)) return client.url;
+    if (isApproved(decision)) return client.url;
   }
   const material = project.book?.url ? materials.find((item) => item.url === project.book!.url) ?? null : null;
-  if (project.book?.url && passesChecks(project.book, allTableUrls, material)) return project.book.url;
+  if (project.book?.url && passesChecks(project.book, allTableUrls, material) && isApproved(currentDecision(project.id, project.book, releases))) return project.book.url;
   return null;
 }
 
@@ -140,7 +135,7 @@ export function publicStatus(project: ReleaseProject, mapEligible: boolean, mate
   const url = publicBookUrl(project, materials, allTableUrls, releases);
   if (!url) return project.book?.url ? "bloqueado" : "sem-book";
   if (url === project.clientBook?.url && url !== project.book?.url) return "liberado-versao-clientes";
-  return isUnfavorable(currentDecision(project.id, project.book, releases)) ? "liberado-com-ressalva" : "liberado";
+  return "liberado";
 }
 
 // ---------------------------------------------------------------------------
@@ -150,11 +145,10 @@ export function publicStatus(project: ReleaseProject, mapEligible: boolean, mate
  * A vitrine mostra — na lista E no mapa — exatamente os empreendimentos com pin
  * no mapa dos corretores (`isMapEligible` em `lib/catalog-rules.ts`: book e
  * tabela confirmados, endereço conferido, coordenadas exatas validadas).
- * Todos oferecem "Ver book" com o book vinculado (`publicBookUrl`); a presença
- * do lançamento nunca depende de revisão do PDF.
+ * Todos oferecem "Ver book" com uma cópia integralmente revisada e aprovada.
  */
-export function isPubliclyListed(_project: ReleaseProject, mapEligible: boolean): boolean {
-  return mapEligible;
+export function isPubliclyListed(project: ReleaseProject, mapEligible: boolean, materials: Material[] = [], allTableUrls: Set<string> = new Set(), releases: BookRelease[] = []): boolean {
+  return mapEligible && publicBookUrl(project, materials, allTableUrls, releases) !== null;
 }
 
 export type PublicCatalogInput = {
@@ -180,8 +174,8 @@ export function collectTableUrls(catalog: ReleaseProject[], offerTables: { table
 export function buildPublicCatalog(input: PublicCatalogInput, tableUrls: Set<string>): PublicCatalog {
   const projects: PublicProject[] = [];
   for (const raw of input.catalog) {
-    if (!isPubliclyListed(raw, input.isMapEligible(raw))) continue;
     const bookUrl = publicBookUrl(raw, input.materials, tableUrls, input.releases);
+    if (!isPubliclyListed(raw, input.isMapEligible(raw), input.materials, tableUrls, input.releases) || !bookUrl) continue;
     const id = String(raw.id);
     const extra = input.attributes[id] || {};
     projects.push({

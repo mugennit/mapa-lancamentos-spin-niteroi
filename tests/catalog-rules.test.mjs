@@ -44,10 +44,10 @@ test('current catalog: everyone stays listed and the map only holds eligible pro
 
 import {buildCatalogPayload,OFFER_FIELDS,PRIVATE_PROJECT_FIELDS} from '../lib/catalog-rules.ts';
 test('a partial table update preserves the last complete audit date',()=>{
-  const raw={catalog:[],attributes:{},materials:[],offers:{},audit:{checkedAt:'2026-11-23',status:'partial',lastTablesUpdatedAt:'2026-12-01'}};
+  const raw={catalog:[],attributes:{},materials:[],offers:{},audit:{checkedAt:'2026-11-23',status:'partial',lastTablesUpdatedAt:'2026-12-01',lastBooksUpdatedAt:'2026-12-17'}};
   const partial=buildCatalogPayload(raw);
   assert.equal(partial.checkedAt,'2026-11-23');
-  assert.equal(partial.partialUpdateAt,'2026-12-01');
+  assert.equal(partial.partialUpdateAt,'2026-12-17');
   assert.equal(buildCatalogPayload({...raw,audit:{...raw.audit,status:'complete'}}).partialUpdateAt,null);
   assert.equal(buildCatalogPayload({...raw,audit:{checkedAt:'2026-11-23'}}).partialUpdateAt,null);
 });

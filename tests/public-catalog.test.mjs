@@ -19,11 +19,11 @@ const sample=mapped.slice(0,5);
 const fixtureCatalog=catalog.map(p=>sample.includes(p)?{...p,book:{...p.book,sha256:sha(catalog.indexOf(p)+1)}}:p);
 const fixtureReleases=sample.map(p=>({projectId:p.id,fileUrl:p.book.url,sha256:sha(catalog.indexOf(p)+1),approved:true,reviewedAt:'2026-11-24',reviewedBy:'teste'}));
 
-test('public list and map use EXACTLY the internal map pins, all with "Ver book" from the linked book',()=>{
-  const mapIds=catalog.filter(p=>isMapEligible(p,materialUrls)).map(p=>p.id);
+test('public list and map contain only internal pins with an approved current book',()=>{
   for(const rel of [releases,[],fixtureReleases]){
-    const data=build(rel);
-    assert.deepEqual(data.projects.map(p=>p.id),mapIds,'vitrine = pins do mapa interno, com qualquer decisão de revisão');
+    const data=build(rel,rel===fixtureReleases?fixtureCatalog:catalog);
+    const expected=(rel===fixtureReleases?fixtureCatalog:catalog).filter(p=>isMapEligible(p,materialUrls)&&publicBookUrl(p,materials,tableUrls,rel)).map(p=>p.id);
+    assert.deepEqual(data.projects.map(p=>p.id),expected);
     for(const p of data.projects){
       const source=catalog.find(x=>x.id===p.id);
       assert.ok(source.book?.url&&materialUrls.has(source.book.url),`${p.id}: tem book confirmado`);
@@ -49,33 +49,35 @@ test('public catalog never carries prices, tables, units or internal fields',()=
   for(const price of prices)assert.ok(!new RegExp(`(?<![0-9.])${price}(?![0-9])`).test(text),`preço ${price} no pacote público`);
 });
 
-test('books: linked book offered without individual review; tables never offered; approved client version preferred',()=>{
+test('books: exact reviewed version is required; tables never offered; approved client version preferred',()=>{
   const A='a'.repeat(64),C='c'.repeat(64);
   const book={url:'https://drive.google.com/book',name:'Book X.pdf',sha256:A},table={url:'https://drive.google.com/table'};
   const mats=[{url:book.url,type:'Book',name:'Book X.pdf'},{url:table.url,type:'Tabela',name:'Tabela X.pdf'}];
   const tables=new Set([table.url]);
   const p={id:'p1',book};
-  assert.equal(publicBookUrl(p,mats,tables,[]),book.url,'sem revisão: book vinculado');
-  assert.equal(publicBookUrl({id:'p1',book:{url:book.url}},mats,tables,[]),book.url,'sem SHA-256: book vinculado');
-  assert.equal(publicStatus(p,true,mats,tables,[]),'liberado');
+  assert.equal(publicBookUrl(p,mats,tables,[]),null,'sem revisão: bloqueado');
+  assert.equal(publicBookUrl({id:'p1',book:{url:book.url}},mats,tables,[]),null,'sem SHA-256: bloqueado');
+  assert.equal(publicStatus(p,true,mats,tables,[]),'bloqueado');
   assert.equal(publicStatus(p,false,mats,tables,[]),'fora-do-mapa');
   assert.equal(isPubliclyListed(p,false),false,'sem pin no mapa interno: fora da vitrine');
-  assert.equal(isPubliclyListed(p,true),true,'com pin no mapa interno: na vitrine');
-  // Decisões desfavoráveis não retiram o botão (liberação autorizada), só aparecem como ressalva interna.
+  assert.equal(isPubliclyListed(p,true,mats,tables,[]),false,'pin sem book aprovado: fora da vitrine');
+  const approved=[{projectId:'p1',fileUrl:book.url,sha256:A,approved:true}];
+  assert.equal(publicBookUrl(p,mats,tables,approved),book.url);
+  assert.equal(isPubliclyListed(p,true,mats,tables,approved),true);
   for(const extra of [{approved:false},{approved:false,withdrawn:true},{approved:false,needsClientVersion:true}]){
     const rel=[{projectId:'p1',fileUrl:book.url,sha256:A,...extra}];
-    assert.equal(publicBookUrl(p,mats,tables,rel),book.url,JSON.stringify(extra));
-    assert.equal(publicStatus(p,true,mats,tables,rel),'liberado-com-ressalva');
+    assert.equal(publicBookUrl(p,mats,tables,rel),null,JSON.stringify(extra));
+    assert.equal(publicStatus(p,true,mats,tables,rel),'bloqueado');
   }
   // Travas automáticas: tabela nunca é oferecida como book.
   assert.equal(publicBookUrl({id:'p1',book:table},mats,tables,[]),null,'link de tabela');
   assert.equal(publicBookUrl({id:'p1',book:{...book,name:'Tabela de preços.pdf'}},mats,tables,[]),null,'nome sugere preço');
   assert.equal(publicStatus({id:'p1',book:table},true,mats,tables,[]),'bloqueado');
   assert.equal(publicStatus({id:'p1'},true,mats,tables,[]),'sem-book');
-  // Versão para clientes aprovada tem preferência; sem aprovação, vale o book vinculado.
+  // Versão para clientes aprovada tem preferência; sem aprovação, nada é liberado.
   const client={url:'https://drive.google.com/client',name:'Book X - clientes.pdf',sha256:C};
   const withClient={id:'p1',book,clientBook:client};
-  assert.equal(publicBookUrl(withClient,mats,tables,[]),book.url);
+  assert.equal(publicBookUrl(withClient,mats,tables,[]),null);
   const clientOk=[{projectId:'p1',fileUrl:client.url,sha256:C,approved:true}];
   assert.equal(publicBookUrl(withClient,mats,tables,clientOk),client.url);
   assert.equal(publicStatus(withClient,true,mats,tables,clientOk),'liberado-versao-clientes');

@@ -11,23 +11,12 @@ ou sem localização validada fica fora da lista e do mapa dos clientes.
 Preços, tabelas, unidades, vagas e informações internas nunca vão para a
 vitrine. A área interna dos corretores continua mostrando todo o catálogo.
 
-## "Ver book": book vinculado, sem revisão individual
+## "Ver book": revisão individual obrigatória
 
-**Liberação autorizada por Frederico (responsável pelo projeto) em 24/11/2026.**
-Todo empreendimento da vitrine tem o botão "Ver book", que abre o book **já
-vinculado** em `catalog.json → book.url`. Não é exigida revisão individual do
-PDF, nem `book.sha256`. Essa autorização **não** é registrada em
-`data/public-book-releases.json` e não conta como revisão dos PDFs.
-
-O site só deixa de oferecer o book em um caso, como trava automática para nunca
-expor uma tabela: o arquivo vinculado como book é um link de tabela, não está
-no inventário como `type: "Book"` ou o nome sugere preço ("tabela", "preço",
-"valores", "planilha"). Nesse caso, a área interna mostra "o arquivo parece ser
-uma tabela".
-
-Decisões desfavoráveis já registradas em `public-book-releases.json`
-(reprovado, retirado ou `needsClientVersion`) **não retiram o botão**: aparecem
-apenas como ressalva no detalhe do empreendimento na área interna.
+Todo empreendimento da vitrine precisa ter uma decisão vigente `approved:true`
+para o mesmo `projectId`, `fileUrl` e `sha256` da cópia entregue pelo Drive.
+Sem essa correspondência exata, ou com decisão desfavorável, retirada ou
+`needsClientVersion`, o empreendimento fica fora da lista e do mapa públicos.
 
 ## Versão para clientes (opcional)
 

@@ -74,7 +74,7 @@ export type CatalogRaw = {
   attributes: Record<string, Json>;
   materials: { url: string }[];
   offers: Record<string, Json>;
-  audit: { checkedAt?: string; status?: string; lastTablesUpdatedAt?: string };
+  audit: { checkedAt?: string; status?: string; lastTablesUpdatedAt?: string; lastBooksUpdatedAt?: string };
 };
 
 export type CatalogPayload<P = Json, T = Json> = {
@@ -106,6 +106,7 @@ export function buildCatalogPayload(raw: CatalogRaw): CatalogPayload {
     return merged;
   });
   const asRule = (p: Json) => p as unknown as EligibilityProject;
+  const partialDates = [raw.audit.lastTablesUpdatedAt, raw.audit.lastBooksUpdatedAt].filter((date): date is string => Boolean(date));
   return {
     projects,
     offers,
@@ -113,6 +114,6 @@ export function buildCatalogPayload(raw: CatalogRaw): CatalogPayload {
     mapIds: projects.filter((p) => isMapEligible(asRule(p), materialUrls)).map((p) => String(p.id)),
     pending: projects.map((p) => ({ id: String(p.id), issues: pendingIssues(asRule(p), materialUrls) })).filter((row) => row.issues.length),
     checkedAt: raw.audit.checkedAt ?? null,
-    partialUpdateAt: raw.audit.status === "partial" ? raw.audit.lastTablesUpdatedAt ?? null : null,
+    partialUpdateAt: raw.audit.status === "partial" ? partialDates.sort().at(-1) ?? null : null,
   };
 }

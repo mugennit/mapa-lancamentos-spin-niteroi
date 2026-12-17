@@ -1058,15 +1058,16 @@
   "lastTablesInventoryCheckedAt": "2026-12-16",
   "lastFullSourceAuditAt": "2026-12-11",
   "lastTablesComparedAt": "2026-12-16",
-  "sourceAuditReport": "data/materials-audit-2026-12-16.json",
+  "sourceAuditReport": "data/materials-audit-2026-12-17.json",
   "lastCoordinatesUpdatedAt": "2026-11-23",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-12-16",
-  "lastBooksUpdatedAt": "2026-11-20",
-  "primarySourcesStatus": "partial: tables fully reconciled on 16/12; books last fully hashed on 11/12",
-  "lastPrimarySourceAuditAt": "2026-12-16",
+  "lastBooksUpdatedAt": "2026-12-17",
+  "primarySourcesStatus": "partial: tables root reconciled at 42 folders on 17/12 but binary delivery timed out; books root reconciled at 42 items and Books/CEU fully listed at 10 items; last complete all-folder binary audits remain tables 16/12 and books 11/12",
+  "lastPrimarySourceAuditAt": "2026-12-17",
   "limitations": [
-    "16/12/2026: Books dos Lançamentos opened as a blank destination twice from clean Linktree tabs; the browser control and same-session direct navigation timed out. No authentication page was observed, so the source is recorded as temporarily blocked, not login-required."
+    "17/12/2026: the Linktree paths opened normally. Tables root reconciled 42 folders, but the SharePoint bulk ZIP did not start within 120 seconds, so no new per-file binary comparison was claimed; last complete Tables hash audit remains 16/12.",
+    "17/12/2026: Books root reconciled 42 items (41 folders and Documento.docx), and Books/CEU reconciled 10 files. The remaining 40 Books folders were not individually traversed in this run; last complete all-folder Books hash audit remains 11/12."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1077,10 +1078,19 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "complete: 42 folders, 142 files, SHA-256 reconciled",
-    "books": "blocked after Linktree click: blank destination and browser-control timeout; last complete binary audit 11/12",
+    "tables": "partial: root reconciled at 42 folders; bulk ZIP delivery timed out; last complete 142-file SHA-256 audit 16/12",
+    "books": "partial: root reconciled at 42 items; CEU reconciled at 10 files and official Baume book found; other 40 folders not individually traversed; last complete binary audit 11/12",
+    "baume": {
+      "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
+      "sharePointFolder": "Books/CEU",
+      "sharePointItems": 10,
+      "driveFileId": "1rEN3IlzeObvi1z7Poq2ddwJh_9dZOIxC",
+      "sha256": "0a169b91abbabae3cf26e090dbe8dea3a10b97ace51cf2a50ee1514d72706448",
+      "pagesReviewed": 51,
+      "decision": "rejected: needsClientVersion remains true because technical/editorial data are marked for confirmation"
+    },
     "coordinateSheet": {
       "rows": 112,
       "completeBookAndTable": 82,

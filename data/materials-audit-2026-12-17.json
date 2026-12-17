@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-17",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "status": "partial",
+  "tables": {
+    "rootFoldersDisplayed": 42,
+    "rootFoldersListed": 42,
+    "countsReconciled": true,
+    "binaryComparison": "blocked: bulk ZIP did not start within 120 seconds",
+    "lastCompleteBinaryAudit": "2026-12-16",
+    "lastCompleteFileCount": 142
+  },
+  "books": {
+    "rootItemsDisplayed": 42,
+    "rootItemsListed": 42,
+    "rootFolders": 41,
+    "rootFiles": 1,
+    "countsReconciled": true,
+    "foldersFullyTraversedThisRun": [
+      "CEU"
+    ],
+    "remainingRootFoldersNotIndividuallyTraversed": 40,
+    "lastCompleteAllFolderBinaryAudit": "2026-12-11"
+  },
+  "ceu": {
+    "displayedItems": 10,
+    "listedItems": 10,
+    "countsReconciled": true,
+    "baumeOfficialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
+    "baumeModifiedDisplayed": "2026-11-04"
+  },
+  "baumeReview": {
+    "driveFileUrl": "https://drive.google.com/file/d/1rEN3IlzeObvi1z7Poq2ddwJh_9dZOIxC/view?usp=drivesdk",
+    "sha256": "0a169b91abbabae3cf26e090dbe8dea3a10b97ace51cf2a50ee1514d72706448",
+    "pages": 51,
+    "allPagesReadAndVisuallyChecked": true,
+    "approved": false,
+    "needsClientVersion": true,
+    "reason": "The current file contains technical/editorial information explicitly marked for confirmation; the unfavorable 23/11 decision remains current for this exact URL and SHA-256."
+  },
+  "coordinateSheet": {
+    "id": "11AGVEMeCyXG8N4yOFaEoacUnb3FHu1r_xJ3VxGGuAk0",
+    "rows": 112,
+    "projectsWithBookAndTable": 82,
+    "completeProjectsMissingExactCoordinates": 0,
+    "modifiedTime": "2026-10-31T11:24:59.217Z"
+  },
+  "catalog": {
+    "projects": 116,
+    "internalMapEligible": 80
+  },
+  "limitations": [
+    "The other 40 Books root folders were not individually traversed in this run.",
+    "No 17/12 table hash comparison was possible because the SharePoint ZIP delivery did not start."
+  ]
+}
