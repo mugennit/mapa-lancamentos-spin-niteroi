@@ -52,5 +52,14 @@
   "limitations": [
     "The other 40 Books root folders were not individually traversed in this run.",
     "No 17/12 table hash comparison was possible because the SharePoint ZIP delivery did not start."
-  ]
+  ],
+  "publication": {
+    "githubCommit": "f4db2e143124ee779a4af88b2539164ee01f63c5",
+    "vercelDeployment": "dpl_5p6PtPE75HRaFK5opJz7TJkYYA3y",
+    "state": "READY",
+    "publicApprovedProjects": 1,
+    "publicProjectIds": [
+      "lothus-residence"
+    ]
+  }
 }
