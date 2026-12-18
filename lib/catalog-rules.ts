@@ -89,8 +89,13 @@ export type CatalogPayload<P = Json, T = Json> = {
 
 export function buildCatalogPayload(raw: CatalogRaw): CatalogPayload {
   const materialUrls = new Set(raw.materials.map((material) => material.url));
+  const projectById = new Map(raw.catalog.map((project) => [String(project.id), project]));
   const offers: Record<string, Json> = {};
   for (const [id, table] of Object.entries(raw.offers)) {
+    const project = projectById.get(id);
+    const currentTables = (project?.tables as { url?: string }[] | undefined) || [];
+    const tableUrl = typeof table.tableUrl === "string" ? table.tableUrl : "";
+    if (!tableUrl || !materialUrls.has(tableUrl) || !currentTables.some((current) => current.url === tableUrl)) continue;
     offers[id] = { ...pick(table, OFFER_TABLE_FIELDS), offers: ((table.offers as Json[]) || []).map((offer) => pick(offer, OFFER_FIELDS)) };
   }
   const projects = raw.catalog.map((project) => {
@@ -117,3 +122,4 @@ export function buildCatalogPayload(raw: CatalogRaw): CatalogPayload {
     partialUpdateAt: raw.audit.status === "partial" ? partialDates.sort().at(-1) ?? null : null,
   };
 }
+

@@ -104,7 +104,7 @@ async function publicCheck() {
   const materialUrls = new Set(materials.map((m) => m.url));
   const tables = collectTableUrls(catalog, Object.values(offers));
   // "Ver book" em todos, com o book vinculado (só a trava automática contra tabelas o retira).
-  const expected = catalog.filter((p) => isPubliclyListed(p, isMapEligible(p, materialUrls)));
+  const expected = catalog.filter((p) => isPubliclyListed(p, isMapEligible(p, materialUrls), materials, tables, releases));
   const total = expected.length;
   const withBook = expected.filter((p) => publicBookUrl(p, materials, tables, releases)).length;
   assert.equal(await page.locator(".pcard").count(), total, "vitrine: mesmos empreendimentos do mapa interno");
@@ -160,8 +160,11 @@ async function openClientLink(browser, link, project, label) {
 
 async function brokerCheck() {
   const read = (name) => JSON.parse(readFileSync(new URL(`../../data/${name}`, import.meta.url)));
-  const catalog = read("catalog.json"), materialUrls = new Set(read("materials.json").map((m) => m.url));
-  const publicProjects = catalog.filter((p) => isMapEligible(p, materialUrls));
+  const catalog = read("catalog.json"), materials = read("materials.json"), offers = read("unit-offers.json");
+  const materialUrls = new Set(materials.map((m) => m.url));
+  const releases = read("public-book-releases.json").releases;
+  const tables = collectTableUrls(catalog, Object.values(offers));
+  const publicProjects = catalog.filter((p) => isPubliclyListed(p, isMapEligible(p, materialUrls), materials, tables, releases));
   const browser = await chromium.launch();
   const logFile = process.env.SHORT_LINK_LOG || "";
   // Links curtos criados antes (outro build): continuam abrindo o mesmo card.
@@ -258,6 +261,12 @@ async function brokerCheck() {
 
 // Os dois mapas mostram o mesmo conjunto de empreendimentos.
 async function sameSetCheck() {
+  const read = (name) => JSON.parse(readFileSync(new URL(`../../data/${name}`, import.meta.url)));
+  const catalog = read("catalog.json"), materials = read("materials.json"), offers = read("unit-offers.json");
+  const materialUrls = new Set(materials.map((m) => m.url));
+  const releases = read("public-book-releases.json").releases;
+  const tables = collectTableUrls(catalog, Object.values(offers));
+  const expected = catalog.filter((p) => isPubliclyListed(p, isMapEligible(p, materialUrls), materials, tables, releases)).map((p)=>p.name).sort();
   const browser = await chromium.launch();
   const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
   await page.goto(`${base}/login`);
@@ -266,13 +275,14 @@ async function sameSetCheck() {
   await page.waitForURL(`${base}/`);
   await page.locator("main[data-ready='1']").waitFor();
   const internal = await page.locator(".pcard").evaluateAll((cards) => cards.filter((c) => c.querySelector(".map-badge.is-on")).map((c) => c.querySelector(".pcard-name").textContent.trim()).sort());
+  assert.ok(internal.length>=expected.length,"a vitrine aprovada deve ser subconjunto dos pins internos");
   const client = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
   await client.goto(`${base}/vitrine`);
   await client.locator("main[data-ready='1']").waitFor();
   const vitrine = await client.locator(".pcard .pcard-name").evaluateAll((names) => names.map((n) => n.textContent.trim()).sort());
-  assert.deepEqual(vitrine, internal, "vitrine e mapa interno devem ter o mesmo conjunto de empreendimentos");
-  assert.equal(await client.locator(".mk-host").count() > 0, internal.length > 0, "vitrine: pins no mapa");
-  console.log(`ok mesmo conjunto nos dois mapas: ${internal.length} empreendimentos`);
+  assert.deepEqual(vitrine, expected, "vitrine deve conter exatamente o subconjunto aprovado para clientes");
+  assert.equal(await client.locator(".mk-host").count() > 0, expected.length > 0, "vitrine: pins no mapa");
+  console.log(`ok vitrine aprovada: ${expected.length} de ${internal.length} pins internos`);
   await browser.close();
 }
 
@@ -281,3 +291,4 @@ await sameSetCheck();
 await brokerCheck();
 await run("celular", { ...devices["iPhone 13"] }, true);
 await run("computador", { viewport: { width: 1440, height: 900 } }, false);
+

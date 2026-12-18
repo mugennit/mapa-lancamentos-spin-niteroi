@@ -40,8 +40,12 @@ test('attributes.json, materials.json, unit-offers.json e materials-audit.json',
   const materials=read('materials.json');
   assert.ok(Array.isArray(materials)&&materials.every(m=>isStr(m.url)),'materials.json: cada item precisa de url');
   const offers=read('unit-offers.json');
+  const catalogById=new Map(read('catalog.json').map(p=>[p.id,p]));
+  const materialUrls=new Set(materials.map(m=>m.url));
   for(const [id,t] of Object.entries(offers)){
     assert.ok(ids.has(id),`unit-offers.${id} não existe no catálogo`);
+    assert.ok(isStr(t.tableUrl)&&materialUrls.has(t.tableUrl),`unit-offers.${id}.tableUrl não consta no inventário atual`);
+    assert.ok((catalogById.get(id).tables||[]).some(table=>table.url===t.tableUrl),`unit-offers.${id}.tableUrl não é a tabela atual do catálogo`);
     assert.ok(Array.isArray(t.offers),`unit-offers.${id}.offers deve ser lista`);
     for(const o of t.offers){
       assert.ok(isStr(o.unit),`unit-offers.${id}: unidade sem identificação`);
@@ -71,3 +75,4 @@ test('public-book-releases.json: lista de liberação dos books da vitrine',()=>
   for(const p of read('catalog.json'))if(p.book&&p.book.sha256!==undefined)assert.ok(/^[a-f0-9]{64}$/i.test(p.book.sha256),`${p.id}: book.sha256 inválido`);
   for(const p of read('catalog.json'))if(p.clientBook!==undefined&&p.clientBook!==null){assert.ok(isStr(p.clientBook.url)&&p.clientBook.url.startsWith('https://'),`${p.id}: clientBook.url`);assert.ok(p.clientBook.sha256===undefined||/^[a-f0-9]{64}$/i.test(p.clientBook.sha256),`${p.id}: clientBook.sha256 inválido`)}
 });
+

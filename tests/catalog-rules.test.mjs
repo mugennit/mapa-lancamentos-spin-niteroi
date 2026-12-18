@@ -63,3 +63,17 @@ test('internal payload keeps every project, the map rule and the commercial valu
   }
   for(const p of catalog){const out=payload.projects.find(x=>x.id===p.id);for(const key of ['price','lat','lng','tables','book','address'])assert.deepEqual(out[key],p[key],`${p.id}.${key}`);const attr=raw.attributes[p.id]||{};assert.deepEqual(out.delivery,attr.delivery??p.delivery,`${p.id}.delivery`)}
 });
+
+test('withdrawn, unlisted and mismatched tables cannot feed prices, filters or shared messages',()=>{
+  const tableUrl='https://drive.google.com/current-table';
+  const project={id:'current',name:'Current',book:null,tables:[{url:tableUrl}],price:null};
+  const table={tableUrl,tableDate:'Dezembro 2026',offers:[{unit:'101',typology:'2 quartos',price:500000}]};
+  const baseRaw={catalog:[project],attributes:{current:{}},materials:[{url:tableUrl}],offers:{current:table},audit:{}};
+  const accepted=buildCatalogPayload(baseRaw);
+  assert.equal(accepted.offers.current.offers.length,1);
+  assert.deepEqual(accepted.projects[0].typologies,['2 quartos']);
+  assert.deepEqual(buildCatalogPayload({...baseRaw,materials:[]}).offers,{});
+  assert.deepEqual(buildCatalogPayload({...baseRaw,catalog:[{...project,tables:[]}]}).offers,{});
+  assert.deepEqual(buildCatalogPayload({...baseRaw,offers:{current:{...table,tableUrl:'https://drive.google.com/old-table'}}}).offers,{});
+});
+

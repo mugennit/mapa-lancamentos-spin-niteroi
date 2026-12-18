@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-17",
+  "spreadsheetId": "11AGVEMeCyXG8N4yOFaEoacUnb3FHu1r_xJ3VxGGuAk0",
+  "sheet": "Lançamentos",
+  "before": {
+    "projectRows": 112,
+    "bookAndTableFlags": 82,
+    "flagDiscrepanciesAgainstCatalog": 9
+  },
+  "after": {
+    "projectRows": 116,
+    "bookAndTableFlags": 80,
+    "flagDiscrepanciesAgainstCatalog": 0
+  },
+  "addedProjects": [
+    "baume",
+    "orla-guanabara",
+    "conviva-piratininga-ii",
+    "lothus-residence"
+  ],
+  "coordinateHandling": {
+    "existingCoordinatesAndAddressesPreserved": true,
+    "newGenericGeocodingUsed": false,
+    "conviva-piratininga-ii": "Endereço a confirmar; sem coordenadas e fora do mapa até validação exata."
+  },
+  "verifiedModifiedTime": "2026-12-17T12:28:00.563Z"
+}

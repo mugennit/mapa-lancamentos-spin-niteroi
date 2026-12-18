@@ -12126,22 +12126,6 @@
     ],
     "fileVersionMonth": "Dezembro 2026"
   },
-  "attrium-icarai": {
-    "checkedAt": "2026-10-13",
-    "tableUrl": "https://drive.google.com/file/d/1VuvjYNxUP6iAIolXEA4Ut0pVUwDqd5-p/view?usp=drivesdk",
-    "tableDate": "Outubro 2026",
-    "coverage": "partial",
-    "offers": [
-      {
-        "unit": "1204",
-        "typology": "",
-        "price": 1849000,
-        "parkingSpaces": 2,
-        "parkingNote": "A tabela indica 2 vagas ou 1 vaga estendida; conferir memorial e mapa de vagas."
-      }
-    ],
-    "parkingCheckedAt": "2026-10-13"
-  },
   "ion-icarai": {
     "checkedAt": "2026-12-02",
     "tableUrl": "https://drive.google.com/file/d/1HYjSrxFrYisBMyuYTrOG2mhJMJrqwTcp/view?usp=drivesdk",

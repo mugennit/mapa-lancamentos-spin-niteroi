@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "withdrawnAt": "2026-12-17",
+  "projectId": "attrium-icarai",
+  "reason": "A tabela de Outubro 2026 não consta mais do catálogo oficial atual.",
+  "catalogPrice": 1849000,
+  "attributes": {
+    "availableUnits": [
+      "1204"
+    ],
+    "availabilityTableDate": "Outubro 2026"
+  },
+  "offerTable": {
+    "checkedAt": "2026-10-13",
+    "tableUrl": "https://drive.google.com/file/d/1VuvjYNxUP6iAIolXEA4Ut0pVUwDqd5-p/view?usp=drivesdk",
+    "tableDate": "Outubro 2026",
+    "coverage": "partial",
+    "offers": [
+      {
+        "unit": "1204",
+        "typology": "",
+        "price": 1849000,
+        "parkingSpaces": 2,
+        "parkingNote": "A tabela indica 2 vagas ou 1 vaga estendida; conferir memorial e mapa de vagas."
+      }
+    ],
+    "parkingCheckedAt": "2026-10-13"
+  }
+}

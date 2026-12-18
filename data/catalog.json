@@ -3946,7 +3946,7 @@
       "url": "https://drive.google.com/file/d/1R6enihImp0aLEYaC8seZToXpaeW4ORDC/view?usp=drivesdk"
     },
     "tables": [],
-    "price": 1849000,
+    "price": null,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -3958,7 +3958,8 @@
     "photo": "/empreendimentos/attrium-icarai.jpg",
     "checkedAt": "2026-10-09",
     "notes": [
-      "A tabela deixou de constar da pasta oficial Tabelas de Vendas > SOTER na varredura integral de 09/12/2026; mantido na lista interna e retirado do mapa/vitrine até nova tabela oficial."
+      "A tabela deixou de constar da pasta oficial Tabelas de Vendas > SOTER na varredura integral de 09/12/2026; mantido na lista interna e retirado do mapa/vitrine até nova tabela oficial.",
+      "Oferta de Outubro 2026 retirada em 17/12/2026 porque a tabela deixou de constar do catálogo oficial atual; aguarda nova evidência comercial."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {

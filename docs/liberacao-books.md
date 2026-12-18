@@ -2,8 +2,9 @@
 
 ## Quem aparece na vitrine (lista e mapa)
 
-A vitrine mostra, **na lista e no mapa**, exatamente os mesmos empreendimentos
-que têm pin no mapa dos corretores: book e tabela de vendas confirmados em
+A vitrine mostra, **na lista e no mapa**, o subconjunto dos empreendimentos
+que têm pin no mapa dos corretores e também um book aprovado para clientes:
+book e tabela de vendas confirmados em
 `data/materials.json`, endereço conferido e coordenadas exatas validadas
 (`isMapEligible` em `lib/catalog-rules.ts`). Quem estiver sem book, sem tabela
 ou sem localização validada fica fora da lista e do mapa dos clientes.
@@ -32,10 +33,12 @@ Se for preparada uma versão do book para clientes, registre-a em
 }
 ```
 
-Com essa aprovação, "Ver book" passa a abrir a versão para clientes; sem ela,
-continua abrindo o book vinculado.
+Com essa aprovação, "Ver book" passa a abrir a versão para clientes. Sem uma
+decisão favorável para o clientBook, ele não é liberado; o original só pode
+ser usado quando a própria cópia original também tiver decisão vigente
+favorável para o mesmo link e SHA-256.
 
-## Registro de revisões (opcional, mantido pelo ChatGPT)
+## Registro de revisões (obrigatório para a vitrine)
 
 O arquivo `public-book-releases.json` continua válido como histórico (só se
 acrescentam entradas; a última prevalece) e é usado para liberar a versão para
@@ -86,6 +89,12 @@ Registrar a decisão em `data/public-book-releases.json`:
 - Reprovado: o mesmo formato, com `"approved": false` e o motivo em `notes`.
 - Nova versão do PDF: **acrescente** uma nova entrada com o novo `sha256`. Não
   edite nem apague entradas antigas: a última decisão prevalece.
+- Antes de substituir um book já aprovado no mesmo link, acrescente uma
+  retirada com `"approved": false` e `"withdrawn": true`, publique e confirme
+  a retirada na produção. Só então substitua o PDF, calcule o novo SHA-256,
+  leia todas as páginas e registre a nova decisão.
+- O histórico inclui decisões do book original e do `clientBook`; nunca
+  substitua ou remova entradas anteriores.
 - Não apague o arquivo `public-book-releases.json`: a vitrine depende dele.
 
 ### 3. Conferência
@@ -97,7 +106,7 @@ situação do book na vitrine:
 | Situação | Significado |
 | --- | --- |
 | Na vitrine, com "Ver book" | Abre o book vinculado. |
-| Na vitrine, com "Ver book" (ressalva) | Abre o book vinculado; há decisão desfavorável registrada para este PDF. |
 | Na vitrine, com a versão para clientes | Abre o `clientBook` aprovado. |
-| Fora da vitrine | Pin não habilitado no mapa dos corretores. |
+| Fora da vitrine | Falta pin elegível ou book aprovado para clientes. |
 | Sem "Ver book" | O arquivo vinculado parece ser uma tabela (trava automática). |
+
