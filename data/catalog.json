@@ -19,7 +19,7 @@
         "checkedAt": "2026-11-05"
       }
     ],
-    "price": 680000.0,
+    "price": 680000,
     "minArea": 75.4,
     "maxArea": 176.08,
     "rooms": [],
@@ -66,7 +66,7 @@
         "dateConflict": "O nome do arquivo informa Dezembro 2026, mas o rodapé mantém 15/10/2026."
       }
     ],
-    "price": 580000.0,
+    "price": 580000,
     "minArea": 31.22,
     "maxArea": 78.21,
     "rooms": [],
@@ -111,7 +111,7 @@
         "dateConflict": "O nome do arquivo informa Dezembro 2026, mas o rodapé mantém 01/10/2026."
       }
     ],
-    "price": 544170.0,
+    "price": 544170,
     "minArea": 40.54,
     "maxArea": 135.68,
     "rooms": [],
@@ -201,7 +201,7 @@
         "dateConflict": "O nome do arquivo informa Dezembro 2026, mas o rodapé mantém 10/10/2026."
       }
     ],
-    "price": 530000.0,
+    "price": 530000,
     "minArea": 32.08,
     "maxArea": 38.88,
     "rooms": [],
@@ -331,7 +331,7 @@
         "commercialDate": "2026-11-30"
       }
     ],
-    "price": 589000.0,
+    "price": 589000,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -415,7 +415,7 @@
         "commercialDate": "2026-12-01"
       }
     ],
-    "price": 1300000.0,
+    "price": 1300000,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -465,7 +465,7 @@
         "commercialDate": "2026-12-01"
       }
     ],
-    "price": 638000.0,
+    "price": 638000,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -508,7 +508,7 @@
         "commercialDate": "2026-11-30"
       }
     ],
-    "price": 1550000.0,
+    "price": 1550000,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -595,7 +595,7 @@
         "dateEvidence": "Tabela datada de 09/12/2026 no PDF; a data impressa é posterior à conferência de 08/12/2026."
       }
     ],
-    "price": 629900.0,
+    "price": 629900,
     "minArea": 41.55,
     "maxArea": 105.93,
     "rooms": [],
@@ -629,27 +629,32 @@
     },
     "tables": [
       {
-        "name": "Tabela de Vendas Conviva Charitas - Novembro 2026.pdf",
+        "name": "Tabela de Vendas Conviva Charitas - Dezembro 2026.pdf",
         "url": "https://drive.google.com/file/d/1zQP0aM600YHIIqzTu6VXOBMTNLJ2kDEb/view?usp=drivesdk",
-        "date": "Novembro 2026",
-        "fileVersionMonth": "Novembro 2026",
-        "commercialDate": "01/11/2026",
-        "sourceFileVersion": "Tabela de Vendas Conviva Charitas - Novembro 2026.pdf",
-        "checkedAt": "2026-11-12"
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "commercialDate": "2026-12-01",
+        "sourceFileVersion": "Tabela de Vendas Conviva Charitas - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-19",
+        "sha256": "de8adee2e92c3dda65848cf5bcb7c4e0835275000c194d7478f16b1263ff0189",
+        "dateEvidence": "Item 9 do PDF: tabela datada de 01/12/2026.",
+        "deliveryEvidence": "Item 6 do PDF: conclusão prevista para OUT/2028, prorrogável por mais 180 dias."
       }
     ],
-    "price": 499900.0,
+    "price": 499900,
     "minArea": 40.84,
     "maxArea": 67.47,
     "rooms": [],
-    "delivery": null,
+    "delivery": "Outubro 2028",
     "status": "A confirmar",
     "lat": -22.931802,
     "lng": -43.097067,
     "precision": "exact",
     "photo": "/empreendimentos/conviva-charitas.jpg",
     "checkedAt": "2026-11-12",
-    "notes": [],
+    "notes": [
+      "Tabela oficial de dezembro conferida integralmente em 19/12/2026: data comercial impressa 01/12/2026; conclusão prevista para outubro de 2028, prorrogável por 180 dias."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
       "provider": "Nominatim / OpenStreetMap",
@@ -663,7 +668,7 @@
     "addressSource": null,
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps?q=-22.931802,-43.097067",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-19"
   },
   {
     "id": "nice-camboinhas",
@@ -688,7 +693,7 @@
         "dateEvidence": "Tabela datada de 09/12/2026 no PDF; a data impressa é posterior à conferência de 08/12/2026."
       }
     ],
-    "price": 1229900.0,
+    "price": 1229900,
     "minArea": 75.43,
     "maxArea": 315.36,
     "rooms": [],
@@ -739,7 +744,7 @@
         "dateConflict": "O nome do arquivo indica Dezembro 2026, mas o conteúdo está datado de 01/11/2026."
       }
     ],
-    "price": 749900.0,
+    "price": 749900,
     "minArea": 37.93,
     "maxArea": 92.5,
     "rooms": [],
@@ -784,7 +789,7 @@
         "dateEvidence": "Tabela datada de 01/12/2026, conforme texto do PDF."
       }
     ],
-    "price": 839900.0,
+    "price": 839900,
     "minArea": 58.08,
     "maxArea": 82.57,
     "rooms": [],
@@ -830,7 +835,7 @@
         "dateConflict": "O nome do arquivo indica Dezembro 2026, mas o conteúdo está datado de 01/11/2026."
       }
     ],
-    "price": 489900.0,
+    "price": 489900,
     "minArea": 32.29,
     "maxArea": 67.33,
     "rooms": [],
@@ -880,7 +885,7 @@
         "dateEvidence": "Tabela datada de 01/12/2026, conforme texto do PDF."
       }
     ],
-    "price": 664900.0,
+    "price": 664900,
     "minArea": 31.6,
     "maxArea": 37.25,
     "rooms": [],
@@ -930,7 +935,7 @@
         "dateEvidence": "Tabela datada de 01/12/2026, conforme texto do PDF."
       }
     ],
-    "price": 589900.0,
+    "price": 589900,
     "minArea": 39.03,
     "maxArea": 56.76,
     "rooms": [],
@@ -1272,7 +1277,7 @@
         "checkedAt": "2026-12-09"
       }
     ],
-    "price": 717000.0,
+    "price": 717000,
     "minArea": 46.4,
     "maxArea": 160.12,
     "rooms": [],
@@ -1321,7 +1326,7 @@
         "checkedAt": "2026-12-09"
       }
     ],
-    "price": 535000.0,
+    "price": 535000,
     "minArea": 30.64,
     "maxArea": 49.15,
     "rooms": [],
@@ -1365,7 +1370,7 @@
         "checkedAt": "2026-12-09"
       }
     ],
-    "price": 818000.0,
+    "price": 818000,
     "minArea": 74.37,
     "maxArea": 171.25,
     "rooms": [],
@@ -1663,7 +1668,7 @@
         "fileVersionMonth": "Dezembro 2026"
       }
     ],
-    "price": 552315.0,
+    "price": 552315,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -1717,7 +1722,7 @@
         "checkedAt": "2026-12-09"
       }
     ],
-    "price": 1018167.0,
+    "price": 1018167,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -1771,7 +1776,7 @@
         "fileVersionMonth": "Dezembro 2026"
       }
     ],
-    "price": 433200.0,
+    "price": 433200,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -1824,7 +1829,7 @@
         "checkedAt": "2026-12-09"
       }
     ],
-    "price": 856729.0,
+    "price": 856729,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -1962,7 +1967,7 @@
         "dateEvidence": "Cabeçalho Tabela 11.2026"
       }
     ],
-    "price": 1922000.0,
+    "price": 1922000,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -2376,7 +2381,7 @@
         "checkedAt": "2026-11-07"
       }
     ],
-    "price": 500000.0,
+    "price": 500000,
     "minArea": 35.44,
     "maxArea": 122.17,
     "rooms": [],
@@ -2420,8 +2425,8 @@
         "checkedAt": "2026-11-07"
       }
     ],
-    "price": 655000.0,
-    "minArea": 54.0,
+    "price": 655000,
+    "minArea": 54,
     "maxArea": 113.01,
     "rooms": [],
     "delivery": null,
@@ -2462,7 +2467,7 @@
         "validityNote": "O conteúdo contém uma nota legada de 25/04/2015 além da validade de novembro/2026."
       }
     ],
-    "price": 760000.0,
+    "price": 760000,
     "minArea": 76.96,
     "maxArea": 209.09,
     "rooms": [],
@@ -2514,7 +2519,7 @@
         "dateConflict": "O arquivo foi renomeado para Dezembro 2026 sem alteração binária; a data comercial continua 11/08/2026."
       }
     ],
-    "price": 550000.0,
+    "price": 550000,
     "minArea": 47.99,
     "maxArea": 60.46,
     "rooms": [],
@@ -2565,7 +2570,7 @@
         "checkedAt": "2026-12-09"
       }
     ],
-    "price": 806000.0,
+    "price": 806000,
     "minArea": 43.47,
     "maxArea": 114.96,
     "rooms": [],
@@ -2791,7 +2796,7 @@
         "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo."
       }
     ],
-    "price": 517125.0,
+    "price": 517125,
     "minArea": 41.34,
     "maxArea": 65.48,
     "rooms": [],
@@ -2881,7 +2886,7 @@
         "dateEvidence": "“ATUALIZADA EM: 01/12/2026” impresso no PDF."
       }
     ],
-    "price": 859000.0,
+    "price": 859000,
     "minArea": 82.58,
     "maxArea": 201.06,
     "rooms": [],
@@ -3187,7 +3192,7 @@
         "dateEvidence": "“Dezembro/26” e data-base 01/12/2026 impressos no PDF."
       }
     ],
-    "price": 787187.0,
+    "price": 787187,
     "minArea": 72.75,
     "maxArea": 137.39,
     "rooms": [],
@@ -3232,7 +3237,7 @@
         "validUntil": "2026-12-31"
       }
     ],
-    "price": 485000.0,
+    "price": 485000,
     "minArea": 41.42,
     "maxArea": 215.53,
     "rooms": [],
@@ -3334,7 +3339,7 @@
         "validUntil": "2026-12-31"
       }
     ],
-    "price": 2959600.0,
+    "price": 2959600,
     "minArea": 181.86,
     "maxArea": 267.56,
     "rooms": [],
@@ -3377,7 +3382,7 @@
         "validUntil": "2026-12-31"
       }
     ],
-    "price": 633000.0,
+    "price": 633000,
     "minArea": 30.44,
     "maxArea": 164.33,
     "rooms": [],
@@ -3429,7 +3434,7 @@
         "validUntil": "2026-12-31"
       }
     ],
-    "price": 1212000.0,
+    "price": 1212000,
     "minArea": 93.17,
     "maxArea": 189.99,
     "rooms": [],
@@ -3479,7 +3484,7 @@
         "validUntil": "2026-12-31"
       }
     ],
-    "price": 431000.0,
+    "price": 431000,
     "minArea": 27.72,
     "maxArea": 89.63,
     "rooms": [],
@@ -3649,7 +3654,7 @@
         "sha256": "f3c2870a58ebb0f35dc50fdde39ffc4a2c23ba1291887bc5b51107d5cace6183"
       }
     ],
-    "price": 293800.0,
+    "price": 293800,
     "minArea": 44.76,
     "maxArea": 57.45,
     "rooms": [],
@@ -3691,7 +3696,7 @@
         "sha256": "130db865acabe864fac56d7f5020598da4deed86088d3509026b4b38bc0d7880"
       }
     ],
-    "price": 310878.0,
+    "price": 310878,
     "minArea": 23.92,
     "maxArea": 30.32,
     "rooms": [],
@@ -3835,7 +3840,7 @@
         "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo."
       }
     ],
-    "price": 829500.0,
+    "price": 829500,
     "minArea": 83.4,
     "maxArea": 91.81,
     "rooms": [],
@@ -4049,7 +4054,7 @@
         "dateEvidence": "01/12/2026 impresso no PDF."
       }
     ],
-    "price": 1749000.0,
+    "price": 1749000,
     "minArea": 121.34,
     "maxArea": 186.55,
     "rooms": [],
@@ -4206,7 +4211,7 @@
         "dateEvidence": "01/12/2026 impresso no PDF."
       }
     ],
-    "price": 1199000.0,
+    "price": 1199000,
     "minArea": 80.07,
     "maxArea": 114.09,
     "rooms": [],
@@ -4256,7 +4261,7 @@
         "dateEvidence": "01/12/2026 impresso no PDF."
       }
     ],
-    "price": 2849000.0,
+    "price": 2849000,
     "minArea": 166.08,
     "maxArea": 232.37,
     "rooms": [],
@@ -4306,7 +4311,7 @@
         "dateEvidence": "01/12/2026 impresso no PDF."
       }
     ],
-    "price": 659000.0,
+    "price": 659000,
     "minArea": 42.57,
     "maxArea": 163.32,
     "rooms": [],
@@ -4408,7 +4413,7 @@
         "dateEvidence": "Tabela datada de 03/12/2026, válida de 01/12/2026 a 31/12/2026."
       }
     ],
-    "price": 1349000.0,
+    "price": 1349000,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -4531,7 +4536,7 @@
         "dateConflict": "O nome do arquivo indica Dezembro 2026, mas a data impressa está incompleta (“DEZEMBRO026”)."
       }
     ],
-    "price": 4690000.0,
+    "price": 4690000,
     "minArea": 202.35,
     "maxArea": 210.52,
     "rooms": [],
@@ -4960,7 +4965,7 @@
         "dateEvidence": "PDF revisado em 30/11/2026 e válido de 01/12/2026 a 31/12/2026."
       }
     ],
-    "price": 1699000.0,
+    "price": 1699000,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -5003,7 +5008,7 @@
         "checkedAt": "2026-12-01"
       }
     ],
-    "price": 835000.0,
+    "price": 835000,
     "minArea": 79.97,
     "maxArea": 276.41,
     "rooms": [

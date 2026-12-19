@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-19",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "All 142 files from the 42 public table folders (139 PDFs and 3 XLSX simulators) were downloaded and reconciled by SHA-256. Versus 15/12: 14 paths added, 15 removed, 0 same-path hash changes and 1 identical-hash rename.",
+    "tableComparison": "19/12: todas as 42 pastas raiz e 2 subpastas foram percorridas até o fim; 142 arquivos reconciliados (139 PDFs, 3 XLSX), sem duplicidades. Conviva Charitas teve alteração posterior à auditoria de 16/12; a nova cópia foi baixada, lida, conferida visualmente, publicada no mesmo ID do Drive e verificada por SHA-256.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "17/12: Linktree abriu normalmente; raiz Books reconciliada em 42 itens. Trinta e três pastas foram listadas individualmente com contagens compatíveis; Tegra e CYCOHRP exibiram placeholders sem nomes e o lote final expirou. Auditoria binária completa permanece 11/12.",
+    "bookComparison": "19/12: todas as 41 pastas raiz e 3 subpastas de Books foram percorridas até o fim; 134 arquivos reconciliados, incluindo Documento.docx na raiz. Sem alteração de contagem; não foi refeita a comparação binária de todos os PDFs.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,25 +34,27 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-16",
-      "baseline": "2026-12-15",
+      "date": "2026-12-19",
+      "baseline": "2026-12-16",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
       "tableNonPdfCurrent": 3,
-      "tableFilesAdded": 14,
-      "tableFilesRemoved": 15,
-      "tableFilesChanged": 0,
-      "tablePureRenames": 1,
+      "tableFilesAdded": 0,
+      "tableFilesRemoved": 0,
+      "tableFilesChanged": 1,
+      "changedTableProjects": [
+        "conviva-charitas"
+      ],
       "bookSourceFilesListed": 134,
-      "bookBinaryComparison": "blocked: Linktree destination blank and control timeout",
-      "catalogTablesUpdated": 9,
-      "catalogTablesRemoved": 4,
+      "bookBinaryComparison": "not repeated; last complete all-file binary audit 2026-12-11",
+      "catalogTablesUpdated": 1,
+      "catalogTablesRemoved": 0,
       "newOfficialBooks": 0,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0
     },
-    "sourceTableVersionReplacements": 9,
-    "catalogTablesUpdated": 9,
+    "sourceTableVersionReplacements": 10,
+    "catalogTablesUpdated": 1,
     "catalogValidityMetadataCorrections": [
       "orla-central"
     ],
@@ -247,6 +249,13 @@
       "date": "2026-12-17",
       "action": "archived-stale-offer",
       "reason": "Tabela de Outubro 2026 não consta mais do catálogo oficial atual; preço, unidade disponível e data foram retirados do payload ativo e preservados no histórico."
+    },
+    {
+      "id": "conviva-charitas",
+      "date": "2026-12-19",
+      "action": "December table replaced in place on Drive; one page read and visually checked; commercial date 01/12/2026 and projected completion October 2028 documented.",
+      "url": "https://drive.google.com/file/d/1zQP0aM600YHIIqzTu6VXOBMTNLJ2kDEb/view?usp=drivesdk",
+      "sha256": "de8adee2e92c3dda65848cf5bcb7c4e0835275000c194d7478f16b1263ff0189"
     }
   ],
   "exceptions": [
@@ -348,13 +357,17 @@
     },
     {
       "id": "conviva-charitas",
-      "name": "Tabela de Vendas Conviva Charitas - Novembro 2026.pdf",
+      "name": "Tabela de Vendas Conviva Charitas - Dezembro 2026.pdf",
       "url": "https://drive.google.com/file/d/1zQP0aM600YHIIqzTu6VXOBMTNLJ2kDEb/view?usp=drivesdk",
-      "date": "Novembro 2026",
-      "commercialDate": "01/11/2026",
-      "fileVersionMonth": "Novembro 2026",
-      "checkedAt": "2026-11-12",
-      "inventoryPresent": true
+      "date": "Dezembro 2026",
+      "commercialDate": "2026-12-01",
+      "fileVersionMonth": "Dezembro 2026",
+      "checkedAt": "2026-12-19",
+      "inventoryPresent": true,
+      "sourceFileVersion": "Tabela de Vendas Conviva Charitas - Dezembro 2026.pdf",
+      "sha256": "de8adee2e92c3dda65848cf5bcb7c4e0835275000c194d7478f16b1263ff0189",
+      "dateEvidence": "Item 9 do PDF: tabela datada de 01/12/2026.",
+      "deliveryEvidence": "Item 6 do PDF: conclusão prevista para OUT/2028, prorrogável por mais 180 dias."
     },
     {
       "id": "nice-camboinhas",
@@ -1088,22 +1101,22 @@
       "inventoryPresent": true
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-16",
-  "lastTablesUpdatedAt": "2026-12-16",
+  "lastInventoryCheckedAt": "2026-12-19",
+  "lastTablesUpdatedAt": "2026-12-19",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2026-12-16",
+  "lastTablesInventoryCheckedAt": "2026-12-19",
   "lastFullSourceAuditAt": "2026-12-11",
-  "lastTablesComparedAt": "2026-12-16",
-  "sourceAuditReport": "data/materials-audit-2026-12-17.json",
+  "lastTablesComparedAt": "2026-12-19",
+  "sourceAuditReport": "data/materials-audit-2026-12-19.json",
   "lastCoordinatesUpdatedAt": "2026-11-23",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
-  "lastCatalogMetadataUpdatedAt": "2026-12-16",
+  "lastCatalogMetadataUpdatedAt": "2026-12-19",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Linktree and both SharePoint roots opened; Tables root 42 folders, Books root 42 items and 33 folders individually counted; unresolved virtualized placeholders/timeouts prevent claiming a complete new binary audit",
-  "lastPrimarySourceAuditAt": "2026-12-17",
+  "primarySourcesStatus": "partial: complete structural traversal on 19/12 (Tables 142 files; Books 134 files); Conviva Charitas binary verified and published; all-file Books binary comparison remains 11/12",
+  "lastPrimarySourceAuditAt": "2026-12-19",
   "limitations": [
-    "17/12/2026: Tables abriu pelo Linktree e a raiz foi reconciliada em 42 pastas; a entrega ZIP expirou. Não foi alegada nova comparação binária por arquivo; a última auditoria completa de hashes continua em 16/12.",
-    "17/12/2026: Books abriu pelo Linktree e a raiz foi reconciliada em 42 itens. Trinta e três pastas tiveram contagens confirmadas; Tegra e CYCOHRP mostraram placeholders sem nomes e o lote final expirou. A última auditoria binária completa de todas as pastas continua em 11/12."
+    "19/12/2026: a estrutura completa de Books foi percorrida e reconciliada em 134 arquivos, mas os hashes binários de todos os PDFs não foram recalculados; a última auditoria binária integral de Books continua em 11/12.",
+    "19/12/2026: a estrutura completa de Tables foi reconciliada em 142 arquivos. A alteração de Conviva Charitas foi verificada por hash; os outros 141 arquivos não foram baixados novamente nesta execução."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1114,10 +1127,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-17",
+    "date": "2026-12-19",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "partial: root reconciled at 42 folders; bulk ZIP delivery timed out; last complete 142-file SHA-256 audit 16/12",
-    "books": "partial: root reconciled at 42 items; 33 individual folders confirmed; Tegra and CYCOHRP returned unnamed loading placeholders; final traversal batch timed out; last complete binary audit 11/12",
+    "tables": "complete structural traversal: 42 root folders + 2 subfolders, 142 files (139 PDF, 3 XLSX); Conviva Charitas change downloaded and verified",
+    "books": "complete structural traversal: 41 root folders + 3 subfolders, 134 files including root Documento.docx; all-file binary hashes not repeated",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1125,14 +1138,14 @@
       "driveFileId": "1rEN3IlzeObvi1z7Poq2ddwJh_9dZOIxC",
       "sha256": "0a169b91abbabae3cf26e090dbe8dea3a10b97ace51cf2a50ee1514d72706448",
       "pagesReviewed": 51,
-      "decision": "reconfirmed: official book is present; current Drive copy remains rejected and needsClientVersion:true after full 51-page review",
+      "decision": "unchanged: rejected for clients; needsClientVersion:true",
       "firstOfficialBookFoundAt": "2026-11-05"
     },
     "coordinateSheet": {
       "rows": 116,
       "completeBookAndTable": 80,
       "completeMissingExactCoordinates": 0,
-      "modifiedTime": "2026-12-17T12:28:00.563Z",
+      "modifiedTime": "2026-12-19T11:27:41.854Z",
       "existingCoordinatesAndAddressesPreserved": true
     },
     "catalog": {
@@ -1140,7 +1153,7 @@
       "mapEligibleProjects": 80,
       "publicApprovedProjects": 1
     },
-    "publication": "published: GitHub main f4db2e143124ee779a4af88b2539164ee01f63c5; Vercel production READY; public catalog 1 approved project (Lothus Residence)"
+    "publication": "pending from this data commit"
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }

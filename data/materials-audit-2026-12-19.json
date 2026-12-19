@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-19",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "status": "partial",
+  "navigation": {
+    "linktreeOpened": true,
+    "tablesOpenedWithoutLogin": true,
+    "booksOpenedWithoutLogin": true,
+    "sessionContextPreserved": true
+  },
+  "tables": {
+    "rootFoldersDisplayed": 42,
+    "rootFoldersListed": 42,
+    "subfoldersListed": 2,
+    "subfolders": [
+      "Fazenda Fillomena/Anasa",
+      "Fazenda Fillomena/VR2"
+    ],
+    "filesListed": 142,
+    "pdfFiles": 139,
+    "xlsxFiles": 3,
+    "duplicatePaths": 0,
+    "countsReconciled": true,
+    "changed": [
+      {
+        "projectId": "conviva-charitas",
+        "sourceName": "Tabela de Vendas Conviva Charitas - Dezembro 2026.pdf",
+        "sharePointModifiedDisplayed": "Thursday at 5:02 AM (UTC-08:00 shown by SharePoint)",
+        "commercialDate": "2026-12-01",
+        "pagesRead": 1,
+        "allPagesVisuallyChecked": true,
+        "driveFileId": "1zQP0aM600YHIIqzTu6VXOBMTNLJ2kDEb",
+        "sha256": "de8adee2e92c3dda65848cf5bcb7c4e0835275000c194d7478f16b1263ff0189"
+      }
+    ]
+  },
+  "books": {
+    "rootItemsDisplayed": 42,
+    "rootItemsListed": 42,
+    "rootFolders": 41,
+    "rootFiles": 1,
+    "subfoldersListed": 3,
+    "foldersFullyTraversed": 44,
+    "filesInFolders": 133,
+    "totalFiles": 134,
+    "duplicatePaths": 0,
+    "countsReconciled": true,
+    "binaryComparison": "not repeated; last complete all-file binary audit 2026-12-11"
+  },
+  "baume": {
+    "ceuItems": 10,
+    "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
+    "driveSha256": "0a169b91abbabae3cf26e090dbe8dea3a10b97ace51cf2a50ee1514d72706448",
+    "approved": false,
+    "needsClientVersion": true,
+    "ownerExceptionPreserved": true
+  },
+  "coordinateSheet": {
+    "id": "11AGVEMeCyXG8N4yOFaEoacUnb3FHu1r_xJ3VxGGuAk0",
+    "rows": 116,
+    "projectsWithBookAndTable": 80,
+    "completeProjectsMissingExactCoordinates": 0,
+    "modifiedTime": "2026-12-19T11:27:41.854Z",
+    "convivaCharitasRow": 18
+  },
+  "catalog": {
+    "projects": 116,
+    "internalMapEligible": 80,
+    "publicApprovedProjects": 1,
+    "updatedProjects": [
+      "conviva-charitas"
+    ]
+  },
+  "bookReview": {
+    "approved": [
+      "lothus-residence"
+    ],
+    "rejectedNeedsClientVersion": [
+      "baume"
+    ],
+    "pendingFullReview": 104,
+    "missingBook": 10
+  },
+  "limitations": [
+    "19/12/2026: a estrutura completa de Books foi percorrida e reconciliada em 134 arquivos, mas os hashes binários de todos os PDFs não foram recalculados; a última auditoria binária integral de Books continua em 11/12.",
+    "19/12/2026: a estrutura completa de Tables foi reconciliada em 142 arquivos. A alteração de Conviva Charitas foi verificada por hash; os outros 141 arquivos não foram baixados novamente nesta execução."
+  ],
+  "publication": {
+    "sourceHeadBeforeUpdate": "d04d6bc61746cab5ccf844e7dbe312fcddd80864",
+    "status": "triggered by this commit; verify GitHub Actions and Vercel"
+  }
+}
