@@ -1153,7 +1153,7 @@
       "mapEligibleProjects": 80,
       "publicApprovedProjects": 1
     },
-    "publication": "pending from this data commit"
+    "publication": "published: GitHub main 0ddf046f76ac18b44df31f01c61c4496bd6415e1; GitHub Actions run 50481876895 success; Vercel production dpl_EP9DUfC2kYA9Aey6uGJWkZw4byDe READY; public catalog 1 approved project (Lothus Residence)"
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
