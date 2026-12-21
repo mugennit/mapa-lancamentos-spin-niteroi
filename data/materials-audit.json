@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "19/12: todas as 42 pastas raiz e 2 subpastas foram percorridas até o fim; 142 arquivos reconciliados (139 PDFs, 3 XLSX), sem duplicidades. Conviva Charitas teve alteração posterior à auditoria de 16/12; a nova cópia foi baixada, lida, conferida visualmente, publicada no mesmo ID do Drive e verificada por SHA-256.",
+    "tableComparison": "21/12: o pacote integral de Tabelas foi baixado pela sessão pública do Linktree/SharePoint; 42 pastas raiz (40 com arquivos e 2 vazias), 2 subpastas e 142 arquivos reconciliados (139 PDFs, 3 XLSX). SHA-256 calculado para todos os arquivos atuais; os 28 hashes anteriormente documentados no inventário ativo coincidem. O repositório não conserva o mapa completo de hashes de 19/12, portanto não se declara ausência de alterações binárias nos outros 114 arquivos.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "19/12: todas as 41 pastas raiz e 3 subpastas de Books foram percorridas até o fim; 134 arquivos reconciliados, incluindo Documento.docx na raiz. Sem alteração de contagem; não foi refeita a comparação binária de todos os PDFs.",
+    "bookComparison": "21/12: raiz de Books percorrida até carregar os 42 itens (41 pastas e Documento.docx); contagens raiz somam 127 itens diretos. CEU foi aberta e os 10 arquivos foram conferidos, incluindo Spin_BOOK-BAUME-DIGITAL.pdf. O download ZIP integral de Books excedeu o limite do navegador; a última travessia individual de todas as 41 pastas + 3 subpastas permanece 19/12 e a última auditoria binária integral permanece 11/12.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,8 +34,8 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-19",
-      "baseline": "2026-12-16",
+      "date": "2026-12-21",
+      "baseline": "2026-12-19",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
       "tableNonPdfCurrent": 3,
@@ -46,15 +46,19 @@
         "conviva-charitas"
       ],
       "bookSourceFilesListed": 134,
-      "bookBinaryComparison": "not repeated; last complete all-file binary audit 2026-12-11",
-      "catalogTablesUpdated": 1,
+      "bookBinaryComparison": "not repeated; bulk ZIP timed out; last complete all-file binary audit 2026-12-11",
+      "catalogTablesUpdated": 0,
       "catalogTablesRemoved": 0,
       "newOfficialBooks": 0,
       "ownerSuppliedBooksPreserved": 1,
-      "ownerProvidedExactPointsIncorporated": 0
+      "ownerProvidedExactPointsIncorporated": 0,
+      "currentTableArchiveSha256": "5643bc6d9d2e5025012f728cfad63cd17ed16b677d8d33f29361b14d4710e848",
+      "documentedTableHashesCompared": 28,
+      "documentedTableHashMismatches": 0,
+      "fullBinaryDeltaAgainstPreviousRun": "not available: repository does not retain the complete 19/12 per-path hash baseline"
     },
     "sourceTableVersionReplacements": 10,
-    "catalogTablesUpdated": 1,
+    "catalogTablesUpdated": 0,
     "catalogValidityMetadataCorrections": [
       "orla-central"
     ],
@@ -256,6 +260,14 @@
       "action": "December table replaced in place on Drive; one page read and visually checked; commercial date 01/12/2026 and projected completion October 2028 documented.",
       "url": "https://drive.google.com/file/d/1zQP0aM600YHIIqzTu6VXOBMTNLJ2kDEb/view?usp=drivesdk",
       "sha256": "de8adee2e92c3dda65848cf5bcb7c4e0835275000c194d7478f16b1263ff0189"
+    },
+    {
+      "id": "solo",
+      "date": "2026-12-21",
+      "action": "coordinate-sheet-reconciled",
+      "reason": "Linha 81 tinha link exato do Maps e coordenadas já confirmadas no catálogo, mas coordenadas estavam vazias e pinpoint Pendente. Preenchidas -22.905947, -43.0990424, status Confirmado e data documental 2026-10-14; endereço, fonte e link exato preservados.",
+      "sheetRow": 81,
+      "source": "https://maps.app.goo.gl/qs1vbce6LqfHXCjJ6"
     }
   ],
   "exceptions": [
@@ -1101,22 +1113,22 @@
       "inventoryPresent": true
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-19",
+  "lastInventoryCheckedAt": "2026-12-21",
   "lastTablesUpdatedAt": "2026-12-19",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2026-12-19",
+  "lastTablesInventoryCheckedAt": "2026-12-21",
   "lastFullSourceAuditAt": "2026-12-11",
   "lastTablesComparedAt": "2026-12-19",
-  "sourceAuditReport": "data/materials-audit-2026-12-19.json",
-  "lastCoordinatesUpdatedAt": "2026-11-23",
+  "sourceAuditReport": "data/materials-audit-2026-12-21.json",
+  "lastCoordinatesUpdatedAt": "2026-12-21",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-12-19",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: complete structural traversal on 19/12 (Tables 142 files; Books 134 files); Conviva Charitas binary verified and published; all-file Books binary comparison remains 11/12",
-  "lastPrimarySourceAuditAt": "2026-12-19",
+  "primarySourcesStatus": "partial: Tables downloaded and hashed in full (142 files); Books root reconciled at 42 items and CEU at 10 files, but the bulk Books download timed out; last complete all-folder Books traversal remains 19/12 and last complete Books binary audit remains 11/12",
+  "lastPrimarySourceAuditAt": "2026-12-21",
   "limitations": [
-    "19/12/2026: a estrutura completa de Books foi percorrida e reconciliada em 134 arquivos, mas os hashes binários de todos os PDFs não foram recalculados; a última auditoria binária integral de Books continua em 11/12.",
-    "19/12/2026: a estrutura completa de Tables foi reconciliada em 142 arquivos. A alteração de Conviva Charitas foi verificada por hash; os outros 141 arquivos não foram baixados novamente nesta execução."
+    "21/12/2026: o pacote integral de Tabelas foi baixado e todos os 142 arquivos atuais receberam SHA-256. Só 28 hashes anteriores estavam preservados no inventário ativo; todos coincidiram. Sem a linha de base completa por caminho de 19/12, não é possível afirmar que os outros 114 conteúdos binários permaneceram idênticos.",
+    "21/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu o limite do navegador, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1127,10 +1139,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "complete structural traversal: 42 root folders + 2 subfolders, 142 files (139 PDF, 3 XLSX); Conviva Charitas change downloaded and verified",
-    "books": "complete structural traversal: 41 root folders + 3 subfolders, 134 files including root Documento.docx; all-file binary hashes not repeated",
+    "tables": "current package fully downloaded: 42 root folders + 2 subfolders, 142 files (139 PDF, 3 XLSX), SHA-256 computed for all; 28 documented baseline hashes matched",
+    "books": "partial current run: root fully loaded at 42 items (41 folders + Documento.docx); CEU fully checked at 10 files; bulk ZIP timed out; last full all-folder traversal 19/12 and binary audit 11/12",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1145,15 +1157,30 @@
       "rows": 116,
       "completeBookAndTable": 80,
       "completeMissingExactCoordinates": 0,
-      "modifiedTime": "2026-12-19T11:27:41.854Z",
+      "modifiedTime": "2026-12-21T11:16:25.506Z",
+      "soloRow": 81,
+      "soloCorrection": "filled documented exact coordinates and Confirmado status; preserved exact Maps link, address and source",
       "existingCoordinatesAndAddressesPreserved": true
     },
     "catalog": {
       "projects": 116,
+      "projectsWithBook": 106,
+      "projectsWithTable": 86,
+      "projectsWithBookAndTable": 80,
       "mapEligibleProjects": 80,
       "publicApprovedProjects": 1
     },
-    "publication": "published: GitHub main 0ddf046f76ac18b44df31f01c61c4496bd6415e1; GitHub Actions run 50481876895 success; Vercel production dpl_EP9DUfC2kYA9Aey6uGJWkZw4byDe READY; public catalog 1 approved project (Lothus Residence)"
+    "bookReview": {
+      "approved": [
+        "lothus-residence"
+      ],
+      "rejectedNeedsClientVersion": [
+        "baume"
+      ],
+      "pendingFullReview": 104,
+      "missingBook": 10
+    },
+    "publication": "pending from this data commit"
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
