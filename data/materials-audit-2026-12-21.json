@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-21",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "status": "partial",
+  "navigation": {
+    "linktreeOpened": true,
+    "tablesOpenedWithoutLogin": true,
+    "booksOpenedWithoutLogin": true,
+    "sessionContextPreserved": true
+  },
+  "tables": {
+    "rootFoldersDisplayed": 42,
+    "rootFoldersListed": 42,
+    "nonEmptyRootFolders": 40,
+    "emptyRootFolders": [
+      "CHEADE",
+      "PINTO DE ALMEIDA"
+    ],
+    "subfoldersListed": 2,
+    "subfolders": [
+      "Fazenda Fillomena/Anasa",
+      "Fazenda Fillomena/VR2"
+    ],
+    "filesDownloaded": 142,
+    "pdfFiles": 139,
+    "xlsxFiles": 3,
+    "currentArchiveSha256": "5643bc6d9d2e5025012f728cfad63cd17ed16b677d8d33f29361b14d4710e848",
+    "currentFileHashesCalculated": 142,
+    "documentedPreviousHashesCompared": 28,
+    "documentedHashMismatches": 0,
+    "countsReconciled": true
+  },
+  "books": {
+    "rootItemsDisplayed": 42,
+    "rootItemsListed": 42,
+    "rootFolders": 41,
+    "rootFiles": 1,
+    "rootFile": "Documento.docx",
+    "sumDisplayedFolderItems": 127,
+    "ceuItems": 10,
+    "ceuFullyListed": true,
+    "allFoldersTraversedThisRun": false,
+    "lastCompleteAllFolderTraversal": "2026-12-19",
+    "lastCompleteBinaryAudit": "2026-12-11",
+    "bulkDownload": "timeout after exact Linktree → Books path"
+  },
+  "baume": {
+    "ceuItems": 10,
+    "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
+    "officialBookPresent": true,
+    "driveSha256": "0a169b91abbabae3cf26e090dbe8dea3a10b97ace51cf2a50ee1514d72706448",
+    "approved": false,
+    "needsClientVersion": true,
+    "ownerExceptionPreserved": true
+  },
+  "coordinateSheet": {
+    "id": "11AGVEMeCyXG8N4yOFaEoacUnb3FHu1r_xJ3VxGGuAk0",
+    "rows": 116,
+    "projectsWithBookAndTable": 80,
+    "completeProjectsMissingExactCoordinates": 0,
+    "corrections": [
+      {
+        "projectId": "solo",
+        "row": 81,
+        "address": "Rua Dom Bosco, 104 — Jardim Icaraí",
+        "coordinates": "-22.905947, -43.0990424",
+        "maps": "https://maps.app.goo.gl/qs1vbce6LqfHXCjJ6",
+        "pinpointStatus": "Confirmado",
+        "evidenceDate": "2026-10-14"
+      }
+    ]
+  },
+  "catalog": {
+    "projects": 116,
+    "withBook": 106,
+    "withTable": 86,
+    "withBookAndTable": 80,
+    "internalMapEligible": 80,
+    "publicApprovedProjects": 1,
+    "updatedProjects": []
+  },
+  "bookReview": {
+    "approved": [
+      "lothus-residence"
+    ],
+    "rejectedNeedsClientVersion": [
+      "baume"
+    ],
+    "pendingFullReview": 104,
+    "missingBook": 10
+  },
+  "dataCorrectionsPublished": [],
+  "dataCorrectionsExternal": [
+    {
+      "source": "coordinate sheet",
+      "projectId": "solo",
+      "row": 81,
+      "fields": [
+        "coordinates",
+        "pinpoint status",
+        "confirmation date"
+      ]
+    }
+  ],
+  "limitations": [
+    "21/12/2026: o pacote integral de Tabelas foi baixado e todos os 142 arquivos atuais receberam SHA-256. Só 28 hashes anteriores estavam preservados no inventário ativo; todos coincidiram. Sem a linha de base completa por caminho de 19/12, não é possível afirmar que os outros 114 conteúdos binários permaneceram idênticos.",
+    "21/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu o limite do navegador, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12."
+  ],
+  "publication": {
+    "sourceHeadBeforeUpdate": "933a8f0426284085e8c2d7b408ca200b2f21fd91",
+    "status": "pending from this data commit"
+  }
+}
