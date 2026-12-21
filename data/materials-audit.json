@@ -1180,7 +1180,7 @@
       "pendingFullReview": 104,
       "missingBook": 10
     },
-    "publication": "pending from this data commit"
+    "publication": "published: GitHub main bc50ef73d83b756f6a0abadf687acc2b2d15ec8f; GitHub Actions run 50788970182 succeeded on retry; Vercel production dpl_EyZDifx1fz5eerqkjk5P2cFhgH3C READY; public catalog 1 approved project (Lothus Residence)"
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
