@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "21/12: o pacote integral de Tabelas foi baixado pela sessão pública do Linktree/SharePoint; 42 pastas raiz (40 com arquivos e 2 vazias), 2 subpastas e 142 arquivos reconciliados (139 PDFs, 3 XLSX). SHA-256 calculado para todos os arquivos atuais; os 28 hashes anteriormente documentados no inventário ativo coincidem. O repositório não conserva o mapa completo de hashes de 19/12, portanto não se declara ausência de alterações binárias nos outros 114 arquivos.",
+    "tableComparison": "22/12: o pacote integral de Tabelas foi baixado pela sessão pública do Linktree/SharePoint; 42 pastas raiz (40 com arquivos e 2 vazias), 2 subpastas e 142 arquivos reconciliados (139 PDFs, 3 XLSX). A comparação SHA-256 por caminho contra a linha de base integral de 21/12 resultou em 142 arquivos idênticos, sem adições, remoções ou alterações de conteúdo.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "21/12: raiz de Books percorrida até carregar os 42 itens (41 pastas e Documento.docx); contagens raiz somam 127 itens diretos. CEU foi aberta e os 10 arquivos foram conferidos, incluindo Spin_BOOK-BAUME-DIGITAL.pdf. O download ZIP integral de Books excedeu o limite do navegador; a última travessia individual de todas as 41 pastas + 3 subpastas permanece 19/12 e a última auditoria binária integral permanece 11/12.",
+    "bookComparison": "22/12: raiz de Books percorrida até carregar os 42 itens (41 pastas e Documento.docx); contagens raiz somam 127 itens diretos. CEU foi aberta e os 10 arquivos foram conferidos, incluindo Spin_BOOK-BAUME-DIGITAL.pdf. O download ZIP integral de Books excedeu 120 segundos; a última travessia individual de todas as 41 pastas + 3 subpastas permanece 19/12 e a última auditoria binária integral permanece 11/12.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,28 +34,26 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-21",
-      "baseline": "2026-12-19",
+      "date": "2026-12-22",
+      "baseline": "2026-12-21",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
       "tableNonPdfCurrent": 3,
       "tableFilesAdded": 0,
       "tableFilesRemoved": 0,
-      "tableFilesChanged": 1,
-      "changedTableProjects": [
-        "conviva-charitas"
-      ],
+      "tableFilesChanged": 0,
+      "changedTableProjects": [],
       "bookSourceFilesListed": 134,
-      "bookBinaryComparison": "not repeated; bulk ZIP timed out; last complete all-file binary audit 2026-12-11",
+      "bookBinaryComparison": "not repeated; bulk ZIP timed out after 120 seconds; last complete all-file binary audit 2026-12-11",
       "catalogTablesUpdated": 0,
       "catalogTablesRemoved": 0,
       "newOfficialBooks": 0,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0,
-      "currentTableArchiveSha256": "5643bc6d9d2e5025012f728cfad63cd17ed16b677d8d33f29361b14d4710e848",
-      "documentedTableHashesCompared": 28,
-      "documentedTableHashMismatches": 0,
-      "fullBinaryDeltaAgainstPreviousRun": "not available: repository does not retain the complete 19/12 per-path hash baseline"
+      "currentTableArchiveSha256": "841e9e359c9b2299c9c6e3588ba59e6bdb8979d9535d27c2bcd64895504a266c",
+      "fullPerPathHashesCompared": 142,
+      "fullPerPathHashMismatches": 0,
+      "fullBinaryDeltaAgainstPreviousRun": "none: 142/142 file paths, sizes and SHA-256 values match 2026-12-21; the ZIP container hash changed because archive metadata changed"
     },
     "sourceTableVersionReplacements": 10,
     "catalogTablesUpdated": 0,
@@ -1113,22 +1111,21 @@
       "inventoryPresent": true
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-21",
+  "lastInventoryCheckedAt": "2026-12-22",
   "lastTablesUpdatedAt": "2026-12-19",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2026-12-21",
+  "lastTablesInventoryCheckedAt": "2026-12-22",
   "lastFullSourceAuditAt": "2026-12-11",
-  "lastTablesComparedAt": "2026-12-19",
-  "sourceAuditReport": "data/materials-audit-2026-12-21.json",
+  "lastTablesComparedAt": "2026-12-22",
+  "sourceAuditReport": "data/materials-audit-2026-12-22.json",
   "lastCoordinatesUpdatedAt": "2026-12-21",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-12-19",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tables downloaded and hashed in full (142 files); Books root reconciled at 42 items and CEU at 10 files, but the bulk Books download timed out; last complete all-folder Books traversal remains 19/12 and last complete Books binary audit remains 11/12",
-  "lastPrimarySourceAuditAt": "2026-12-21",
+  "primarySourcesStatus": "partial: Tables downloaded and compared in full against 21/12 (142/142 identical); Books root reconciled at 42 items and CEU at 10 files, but the bulk Books download timed out; last complete all-folder Books traversal remains 19/12 and last complete Books binary audit remains 11/12",
+  "lastPrimarySourceAuditAt": "2026-12-22",
   "limitations": [
-    "21/12/2026: o pacote integral de Tabelas foi baixado e todos os 142 arquivos atuais receberam SHA-256. Só 28 hashes anteriores estavam preservados no inventário ativo; todos coincidiram. Sem a linha de base completa por caminho de 19/12, não é possível afirmar que os outros 114 conteúdos binários permaneceram idênticos.",
-    "21/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu o limite do navegador, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12."
+    "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1139,10 +1136,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "current package fully downloaded: 42 root folders + 2 subfolders, 142 files (139 PDF, 3 XLSX), SHA-256 computed for all; 28 documented baseline hashes matched",
-    "books": "partial current run: root fully loaded at 42 items (41 folders + Documento.docx); CEU fully checked at 10 files; bulk ZIP timed out; last full all-folder traversal 19/12 and binary audit 11/12",
+    "tables": "current package fully downloaded: 42 root folders + 2 subfolders, 142 files (139 PDF, 3 XLSX); full per-path comparison against 21/12: 142 identical, 0 added, 0 removed, 0 changed",
+    "books": "partial current run: root fully loaded at 42 items (41 folders + Documento.docx), displayed folder counts sum 127; CEU fully checked at 10 files; bulk ZIP timed out after 120 seconds; last full all-folder traversal 19/12 and binary audit 11/12",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1157,9 +1154,8 @@
       "rows": 116,
       "completeBookAndTable": 80,
       "completeMissingExactCoordinates": 0,
-      "modifiedTime": "2026-12-21T11:16:25.506Z",
-      "soloRow": 81,
-      "soloCorrection": "filled documented exact coordinates and Confirmado status; preserved exact Maps link, address and source",
+      "modifiedTime": "2026-12-21T11:16:42.625Z",
+      "correctionsThisRun": 0,
       "existingCoordinatesAndAddressesPreserved": true
     },
     "catalog": {
@@ -1180,7 +1176,7 @@
       "pendingFullReview": 104,
       "missingBook": 10
     },
-    "publication": "published: GitHub main bc50ef73d83b756f6a0abadf687acc2b2d15ec8f; GitHub Actions run 50788970182 succeeded on retry; Vercel production dpl_EyZDifx1fz5eerqkjk5P2cFhgH3C READY; public catalog 1 approved project (Lothus Residence)"
+    "publication": "pending: this audit update will be published to GitHub main and verified in GitHub Actions and Vercel production"
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
