@@ -1176,7 +1176,7 @@
       "pendingFullReview": 104,
       "missingBook": 10
     },
-    "publication": "pending: this audit update will be published to GitHub main and verified in GitHub Actions and Vercel production"
+    "publication": "published: GitHub main 7c1e5ae3027ef7ad739eb565ce342169497a179a; GitHub Actions run 51041687874 succeeded; Vercel production dpl_ETyay2cD9XNaGhg94Y8UQfmCFx7X READY; production checkedAt 2026-12-22; public catalog 1 approved project (Lothus Residence)"
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
