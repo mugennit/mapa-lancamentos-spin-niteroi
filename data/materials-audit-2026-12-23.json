@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-23",
+  "entrypoint": "https://linktr.ee/corretorSPIN",
+  "status": "partial",
+  "navigation": {
+    "linktreeOpened": true,
+    "tablesOpenedWithoutLogin": true,
+    "booksOpenedWithoutLogin": true,
+    "sessionContextPreserved": true
+  },
+  "tables": {
+    "rootFoldersDisplayed": 42,
+    "rootFoldersListed": 42,
+    "nonEmptyRootFolders": 40,
+    "emptyRootFolders": [
+      "CHEADE",
+      "PINTO DE ALMEIDA"
+    ],
+    "subfoldersListed": 2,
+    "subfolders": [
+      "Fazenda Fillomena/Anasa",
+      "Fazenda Fillomena/VR2"
+    ],
+    "filesDownloaded": 142,
+    "pdfFiles": 139,
+    "xlsxFiles": 3,
+    "currentArchiveSha256": "f24350e07709166984cc5898b4897cadb175d38a8a7b3e6c8aa31af6f4a3721e",
+    "baselineDate": "2026-12-22",
+    "fileHashesCompared": 142,
+    "filesAdded": [],
+    "filesRemoved": [],
+    "filesChanged": [],
+    "countsReconciled": true
+  },
+  "books": {
+    "rootItemsDisplayed": 42,
+    "rootItemsListed": 42,
+    "rootFolders": 41,
+    "rootFiles": 1,
+    "rootFile": "Documento.docx",
+    "sumDisplayedFolderItems": 127,
+    "ceuItems": 10,
+    "ceuFullyListed": false,
+    "allFoldersTraversedThisRun": false,
+    "lastCompleteAllFolderTraversal": "2026-12-19",
+    "lastCompleteBinaryAudit": "2026-12-11",
+    "bulkDownload": "timeout after 120 seconds through exact Linktree → Books path",
+    "automatedTraversal": "two attempts timed out before all subfolders could be reconciled"
+  },
+  "baume": {
+    "ceuItems": 10,
+    "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
+    "officialBookPresent": "preserved from prior confirmed scan; CEU root count remains 10 today",
+    "driveSha256": "0a169b91abbabae3cf26e090dbe8dea3a10b97ace51cf2a50ee1514d72706448",
+    "approved": false,
+    "needsClientVersion": true,
+    "ownerExceptionPreserved": true
+  },
+  "coordinateSheet": {
+    "id": "11AGVEMeCyXG8N4yOFaEoacUnb3FHu1r_xJ3VxGGuAk0",
+    "rows": 116,
+    "projectsWithBookAndTable": 80,
+    "completeProjectsMissingExactCoordinates": 0,
+    "modifiedTime": "2026-12-21T11:16:42.625Z",
+    "corrections": []
+  },
+  "catalog": {
+    "projects": 116,
+    "withBook": 106,
+    "withTable": 86,
+    "withBookAndTable": 80,
+    "internalMapEligible": 80,
+    "publicApprovedProjects": 1,
+    "updatedProjects": []
+  },
+  "bookReview": {
+    "approved": [
+      "lothus-residence"
+    ],
+    "rejectedNeedsClientVersion": [
+      "baume"
+    ],
+    "pendingFullReview": 104,
+    "missingBook": 10
+  },
+  "driveDirectFolder": {
+    "id": "1xr75KqTINayBXiTiGud389ePyzmYMeWn",
+    "directFilesVisible": 7,
+    "sourceChangesRequiringReplacement": 0
+  },
+  "dataCorrectionsPublished": [],
+  "dataCorrectionsExternal": [],
+  "limitations": [
+    "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12."
+  ],
+  "publication": {
+    "sourceHeadBeforeUpdate": "0e7dd336052acd7fdd33088d0dea49f9163334a2",
+    "status": "pending GitHub Actions and Vercel verification"
+  }
+}
