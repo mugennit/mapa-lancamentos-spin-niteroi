@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "23/12: o pacote integral de Tabelas foi baixado pela sessão pública do Linktree/SharePoint; 42 pastas raiz (40 com arquivos e 2 vazias), 2 subpastas e 142 arquivos reconciliados (139 PDFs, 3 XLSX). A comparação SHA-256 por caminho contra a linha de base integral de 22/12 resultou em 142 arquivos idênticos, sem adições, remoções ou alterações de conteúdo.",
+    "tableComparison": "Tabelas: 42 pastas raiz, 2 subpastas, 142 arquivos (139 PDF e 3 XLSX); todos os caminhos, tamanhos e SHA-256 iguais aos de 23/12.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "23/12: raiz de Books percorrida até carregar os 42 itens (41 pastas e Documento.docx); contagens raiz somam 127 itens diretos. CEU permanece com 10 itens na raiz, incluindo o book oficial de Baume já confirmado. O download ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; a última travessia individual completa de todas as 41 pastas + 3 subpastas permanece 19/12 e a última auditoria binária integral permanece 11/12.",
+    "bookComparison": "Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,8 +34,8 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-23",
-      "baseline": "2026-12-22",
+      "date": "2026-12-24",
+      "baseline": "2026-12-23",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
       "tableNonPdfCurrent": 3,
@@ -44,16 +44,16 @@
       "tableFilesChanged": 0,
       "changedTableProjects": [],
       "bookSourceFilesListed": 134,
-      "bookBinaryComparison": "not repeated; bulk ZIP and automated all-folder traversal timed out; last complete all-folder traversal 2026-12-19 and last complete all-file binary audit 2026-12-11",
+      "bookBinaryComparison": "not completed; last full binary audit 2026-12-11",
       "catalogTablesUpdated": 0,
       "catalogTablesRemoved": 0,
-      "newOfficialBooks": 0,
+      "newOfficialBooks": null,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0,
-      "currentTableArchiveSha256": "f24350e07709166984cc5898b4897cadb175d38a8a7b3e6c8aa31af6f4a3721e",
+      "currentTableArchiveSha256": "c41abedc23ea4bdba96cdee9e64c49ed1cea751969f7f0f8b501c0c3df3f30f6",
       "fullPerPathHashesCompared": 142,
       "fullPerPathHashMismatches": 0,
-      "fullBinaryDeltaAgainstPreviousRun": "none: 142/142 file paths, sizes and SHA-256 values match 2026-12-22; the ZIP container hash changed because archive metadata changed"
+      "fullBinaryDeltaAgainstPreviousRun": "142/142 file paths, sizes and SHA-256 values match 2026-12-23"
     },
     "sourceTableVersionReplacements": 10,
     "catalogTablesUpdated": 0,
@@ -266,6 +266,26 @@
       "reason": "Linha 81 tinha link exato do Maps e coordenadas já confirmadas no catálogo, mas coordenadas estavam vazias e pinpoint Pendente. Preenchidas -22.905947, -43.0990424, status Confirmado e data documental 2026-10-14; endereço, fonte e link exato preservados.",
       "sheetRow": 81,
       "source": "https://maps.app.goo.gl/qs1vbce6LqfHXCjJ6"
+    },
+    {
+      "id": "dahlia-residence",
+      "date": "2026-12-24",
+      "field": "attributes.delivery",
+      "before": null,
+      "after": "Agosto 2028",
+      "evidence": "Item 5, p. 1: previsão de entrega em 30 de agosto de 2028, prorrogável por mais seis meses.",
+      "source": "https://drive.google.com/file/d/11m16-F_jxLyy-PH5vYT4FgbwYgwpO8r5/view?usp=drivesdk",
+      "sha256": "926d61e4852bd492ac9182b6520310b82f960a33cd49aebb1db218b1c77c6200"
+    },
+    {
+      "id": "dianthus",
+      "date": "2026-12-24",
+      "field": "attributes.delivery",
+      "before": "Outubro 2026",
+      "after": "Janeiro 2027",
+      "evidence": "Item 5, p. 1: previsão de entrega em janeiro de 2027.",
+      "source": "https://drive.google.com/file/d/1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg/view?usp=drivesdk",
+      "sha256": "2e3e1208cad97d6ea7fb0f64860eff7e71a78aba2266f1e74aae31c8dbf971cd"
     }
   ],
   "exceptions": [
@@ -1111,22 +1131,23 @@
       "inventoryPresent": true
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-23",
+  "lastInventoryCheckedAt": "2026-12-24",
   "lastTablesUpdatedAt": "2026-12-19",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2026-12-23",
+  "lastTablesInventoryCheckedAt": "2026-12-24",
   "lastFullSourceAuditAt": "2026-12-11",
-  "lastTablesComparedAt": "2026-12-23",
+  "lastTablesComparedAt": "2026-12-24",
   "sourceAuditReport": "data/materials-audit-2026-12-23.json",
   "lastCoordinatesUpdatedAt": "2026-12-21",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
-  "lastCatalogMetadataUpdatedAt": "2026-12-19",
+  "lastCatalogMetadataUpdatedAt": "2026-12-24",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tables downloaded and compared in full against 22/12 (142/142 identical); Books root reconciled at 42 items and displayed folder counts sum 127, but the bulk download and automated all-folder traversal timed out; last complete all-folder Books traversal remains 19/12 and last complete Books binary audit remains 11/12",
-  "lastPrimarySourceAuditAt": "2026-12-23",
+  "primarySourcesStatus": "partial: Tabelas: 42 pastas raiz, 2 subpastas, 142 arquivos (139 PDF e 3 XLSX); todos os caminhos, tamanhos e SHA-256 iguais aos de 23/12. Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
+  "lastPrimarySourceAuditAt": "2026-12-24",
   "limitations": [
     "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12.",
-    "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12."
+    "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12.",
+    "2026-12-24: Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1137,10 +1158,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "current package fully downloaded: 42 root folders + 2 subfolders, 142 files (139 PDF, 3 XLSX); full per-path comparison against 22/12: 142 identical, 0 added, 0 removed, 0 changed",
-    "books": "partial current run: root fully loaded at 42 items (41 folders + Documento.docx), displayed folder counts sum 127; bulk ZIP and automated all-folder traversal timed out; last full all-folder traversal 19/12 and binary audit 11/12",
+    "tables": "Tabelas: 42 pastas raiz, 2 subpastas, 142 arquivos (139 PDF e 3 XLSX); todos os caminhos, tamanhos e SHA-256 iguais aos de 23/12.",
+    "books": "Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1175,9 +1196,428 @@
         "baume"
       ],
       "pendingFullReview": 104,
-      "missingBook": 10
+      "missingBook": 10,
+      "pendingProjects": [
+        {
+          "id": "jardin-di-grazielle",
+          "name": "Jardin di Grazielle"
+        },
+        {
+          "id": "pebe-74",
+          "name": "Pebê 74"
+        },
+        {
+          "id": "singular",
+          "name": "Singular"
+        },
+        {
+          "id": "style",
+          "name": "Style"
+        },
+        {
+          "id": "oka-icarai",
+          "name": "Oka Icaraí"
+        },
+        {
+          "id": "oka-sao-francisco",
+          "name": "Oka São Francisco"
+        },
+        {
+          "id": "acqua",
+          "name": "Acqua"
+        },
+        {
+          "id": "141-living",
+          "name": "141 Living"
+        },
+        {
+          "id": "it-camboinhas",
+          "name": "IT Camboinhas"
+        },
+        {
+          "id": "nomad",
+          "name": "Nomad"
+        },
+        {
+          "id": "maria-maria",
+          "name": "Maria Maria"
+        },
+        {
+          "id": "tao",
+          "name": "Tao"
+        },
+        {
+          "id": "in-icarai",
+          "name": "In Icaraí"
+        },
+        {
+          "id": "conviva-camboinhas",
+          "name": "Conviva Camboinhas"
+        },
+        {
+          "id": "conviva-charitas",
+          "name": "Conviva Charitas"
+        },
+        {
+          "id": "nice-camboinhas",
+          "name": "Nice Camboinhas"
+        },
+        {
+          "id": "brise-by-conviva",
+          "name": "Brise by Conviva"
+        },
+        {
+          "id": "conviva-life-camboinhas",
+          "name": "Conviva Life Camboinhas"
+        },
+        {
+          "id": "conviva-life-inga",
+          "name": "Conviva Life Ingá"
+        },
+        {
+          "id": "conviva-icarai",
+          "name": "Conviva Icaraí"
+        },
+        {
+          "id": "conviva-itacoa",
+          "name": "Conviva Itacoá"
+        },
+        {
+          "id": "caminhos-da-guanabara",
+          "name": "Caminhos da Guanabara"
+        },
+        {
+          "id": "orla-central",
+          "name": "Orla Central"
+        },
+        {
+          "id": "rio-branco-220",
+          "name": "Rio Branco 220"
+        },
+        {
+          "id": "the-pier",
+          "name": "The Pier"
+        },
+        {
+          "id": "flow-santa-rosa",
+          "name": "Flow Santa Rosa"
+        },
+        {
+          "id": "alto-do-inga",
+          "name": "Alto do Ingá"
+        },
+        {
+          "id": "conquista-oceanica",
+          "name": "Conquista Oceânica"
+        },
+        {
+          "id": "reserva-sao-francisco",
+          "name": "Reserva São Francisco"
+        },
+        {
+          "id": "neo-design-icarai",
+          "name": "Neo Design Icaraí"
+        },
+        {
+          "id": "upside-charitas",
+          "name": "Upside Charitas"
+        },
+        {
+          "id": "vila-gaudi",
+          "name": "Vila Gaudí"
+        },
+        {
+          "id": "mok-132",
+          "name": "Mok 132"
+        },
+        {
+          "id": "mb-loft",
+          "name": "MB Loft"
+        },
+        {
+          "id": "namas-smart-living",
+          "name": "Namas Smart Living"
+        },
+        {
+          "id": "cascais",
+          "name": "Cascais"
+        },
+        {
+          "id": "trend-by-falves",
+          "name": "Trend by Falves"
+        },
+        {
+          "id": "arend",
+          "name": "Arend"
+        },
+        {
+          "id": "duetto",
+          "name": "Duetto"
+        },
+        {
+          "id": "ile",
+          "name": "Íle"
+        },
+        {
+          "id": "sd40",
+          "name": "SD40"
+        },
+        {
+          "id": "green-open",
+          "name": "Green Open"
+        },
+        {
+          "id": "niteroi-open-santa-rosa",
+          "name": "Niterói Open Santa Rosa"
+        },
+        {
+          "id": "lazuli",
+          "name": "Lazuli"
+        },
+        {
+          "id": "sou-icarai",
+          "name": "Sou + Icaraí"
+        },
+        {
+          "id": "sou-itacoa",
+          "name": "Sou + Itacoá"
+        },
+        {
+          "id": "sou-charitas",
+          "name": "Sou + Charitas"
+        },
+        {
+          "id": "sou-wellness-charitas",
+          "name": "Sou + Wellness Charitas"
+        },
+        {
+          "id": "marina",
+          "name": "Marina"
+        },
+        {
+          "id": "ravello-residenziale",
+          "name": "Ravello Residenziale"
+        },
+        {
+          "id": "triunfo",
+          "name": "Triunfo"
+        },
+        {
+          "id": "serena",
+          "name": "Serena"
+        },
+        {
+          "id": "althea",
+          "name": "Althea"
+        },
+        {
+          "id": "np38",
+          "name": "NP38"
+        },
+        {
+          "id": "terramarine",
+          "name": "Terramarine"
+        },
+        {
+          "id": "uni-home-studios",
+          "name": "Uni Home Studios"
+        },
+        {
+          "id": "maris",
+          "name": "Maris"
+        },
+        {
+          "id": "calle-sardegna",
+          "name": "Calle Sardegna"
+        },
+        {
+          "id": "solo",
+          "name": "Solo"
+        },
+        {
+          "id": "scenarium-piratininga",
+          "name": "Scenarium Piratininga"
+        },
+        {
+          "id": "tre-amici",
+          "name": "Tre Amici"
+        },
+        {
+          "id": "jardim-itacoa",
+          "name": "Jardim Itacoá"
+        },
+        {
+          "id": "wind-itacoatiara",
+          "name": "Wind Itacoatiara"
+        },
+        {
+          "id": "wind-oceanica",
+          "name": "Wind Oceânica"
+        },
+        {
+          "id": "wind-piratininga",
+          "name": "Wind Piratininga"
+        },
+        {
+          "id": "bettina",
+          "name": "Bettina"
+        },
+        {
+          "id": "115-tapuias",
+          "name": "115 Tapuias"
+        },
+        {
+          "id": "m-48",
+          "name": "M.48"
+        },
+        {
+          "id": "green-life",
+          "name": "Green Life"
+        },
+        {
+          "id": "monier",
+          "name": "Monier"
+        },
+        {
+          "id": "gael",
+          "name": "Gael"
+        },
+        {
+          "id": "jardim-dos-manacas",
+          "name": "Jardim dos Manacás"
+        },
+        {
+          "id": "up-icarai",
+          "name": "Up Icaraí"
+        },
+        {
+          "id": "nirvana",
+          "name": "Nirvana"
+        },
+        {
+          "id": "stage",
+          "name": "Stage"
+        },
+        {
+          "id": "sunset",
+          "name": "Sunset"
+        },
+        {
+          "id": "soma",
+          "name": "Soma"
+        },
+        {
+          "id": "maren",
+          "name": "Maren"
+        },
+        {
+          "id": "vina-del-mar",
+          "name": "Viña del Mar"
+        },
+        {
+          "id": "vila-santo-antonio",
+          "name": "Vila Santo Antônio"
+        },
+        {
+          "id": "soul-fonseca",
+          "name": "Soul Fonseca"
+        },
+        {
+          "id": "sun-in",
+          "name": "Sun In"
+        },
+        {
+          "id": "giardino-di-verona",
+          "name": "Giardino di Verona"
+        },
+        {
+          "id": "dahlia-residence",
+          "name": "Dahlia Residence"
+        },
+        {
+          "id": "dianthus",
+          "name": "Dianthus"
+        },
+        {
+          "id": "helianthus",
+          "name": "Helianthus"
+        },
+        {
+          "id": "tarsila",
+          "name": "Tarsila"
+        },
+        {
+          "id": "attrium-icarai",
+          "name": "Attrium Icaraí"
+        },
+        {
+          "id": "ion-icarai",
+          "name": "Íon Icaraí"
+        },
+        {
+          "id": "maestro",
+          "name": "Maestro"
+        },
+        {
+          "id": "mediterraneo",
+          "name": "Mediterrâneo"
+        },
+        {
+          "id": "mud-333",
+          "name": "MUD 333"
+        },
+        {
+          "id": "the-edge",
+          "name": "The Edge"
+        },
+        {
+          "id": "clarice",
+          "name": "Clarice"
+        },
+        {
+          "id": "pulse",
+          "name": "Pulse"
+        },
+        {
+          "id": "origem",
+          "name": "Origem"
+        },
+        {
+          "id": "the-grove",
+          "name": "The Grove"
+        },
+        {
+          "id": "tropico-camboinhas",
+          "name": "Trópico Camboinhas"
+        },
+        {
+          "id": "flua",
+          "name": "Flua"
+        },
+        {
+          "id": "home-boutique",
+          "name": "Home Boutique"
+        },
+        {
+          "id": "tresor-dior",
+          "name": "Trésor Dior"
+        },
+        {
+          "id": "mare-blu",
+          "name": "Mare Blu"
+        },
+        {
+          "id": "conviva-piratininga",
+          "name": "Conviva Piratininga"
+        },
+        {
+          "id": "orla-guanabara",
+          "name": "Orla Guanabara"
+        }
+      ],
+      "newDecisions": 0
     },
-    "publication": "published: GitHub main 09c8ffd805e62d92a78f7ce256b18e32e85c2b7b; GitHub Actions run 51319493291 succeeded; Vercel production dpl_FPcEeraKTFonWp93VJxmcLrouveF READY; production checkedAt 2026-12-23; public catalog 1 approved project (Lothus Residence) with Ver book"
+    "publication": "Previsões de entrega de Dahlia e Dianthus corrigidas com base nas tabelas oficiais; confirmação do deploy reportada no resultado da execução."
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
