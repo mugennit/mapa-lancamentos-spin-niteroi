@@ -1627,7 +1627,10 @@
       "102"
     ],
     "availabilityTableDate": "Novembro 2026",
-    "availabilityCheckedAt": "2026-12-02"
+    "availabilityCheckedAt": "2026-12-02",
+    "delivery": "Agosto 2028",
+    "deliveryEvidence": "Item 5, p. 1: previsão de entrega em 30 de agosto de 2028, prorrogável por mais seis meses.",
+    "deliverySource": "https://drive.google.com/file/d/11m16-F_jxLyy-PH5vYT4FgbwYgwpO8r5/view?usp=drivesdk"
   },
   "wind-oceanica": {
     "typologies": [
@@ -3268,8 +3271,8 @@
       "305"
     ],
     "availabilityTableDate": "Novembro 2026",
-    "delivery": "Outubro 2026",
-    "deliveryEvidence": "5 - A previsão de entrega do empreendimento está prevista para outubro 2026",
+    "delivery": "Janeiro 2027",
+    "deliveryEvidence": "Item 5, p. 1: previsão de entrega em janeiro de 2027.",
     "deliverySource": "https://drive.google.com/file/d/1_MhHPxQ2odEov9llMZ_JfLdA4ZqkDcGg/view?usp=drivesdk",
     "availabilityCheckedAt": "2026-12-02"
   },
