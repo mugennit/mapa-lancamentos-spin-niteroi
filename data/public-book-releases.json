@@ -20,6 +20,15 @@
       "reviewedAt": "2026-11-23",
       "reviewedBy": "ChatGPT",
       "notes": "51 páginas conferidas visualmente e lidas com apoio de OCR. Não encontrei preços ou espelho de vendas. Reprovado para clientes pela instrução editorial interna na página 44: números do R3 a conferir no memorial descritivo e no registro de incorporação antes da publicação. A página 24 também informa medidas a conferir na planta executiva. Confirmar esses dados em fonte técnica e preparar versão pública revisada; não basta apagar as ressalvas. Preservar o book e o pin internos."
+    },
+    {
+      "projectId": "nomad",
+      "fileUrl": "https://drive.google.com/file/d/1d5DoWZvlIGqLGBFs01S1_9CFFvb3EsOA/view?usp=drivesdk",
+      "sha256": "ff9b35b6343eea49d61ae2d7da5d6ce6051557ba346478aecdf7ec864ff9ca61",
+      "approved": true,
+      "reviewedAt": "2026-12-25",
+      "reviewedBy": "ChatGPT",
+      "notes": "24 páginas da cópia efetivamente baixada do Drive revisadas integralmente (texto, imagens, plantas, notas e quadro de áreas). Quadro técnico identifica unidades e metragem, sem disponibilidade. Sem preços, fluxo de pagamento, condições comerciais, comissões ou observações internas."
     }
   ]
 }
