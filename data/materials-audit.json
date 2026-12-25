@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "Tabelas: 42 pastas raiz, 2 subpastas, 142 arquivos (139 PDF e 3 XLSX); todos os caminhos, tamanhos e SHA-256 iguais aos de 23/12.",
+    "tableComparison": "Tabelas: 42 pastas raiz e duas subpastas; 142 arquivos (139 PDFs e 3 XLSX), sem mudanças de caminho, tamanho ou SHA-256 contra a referência binária de 23/12, já confirmada em 24/12.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
+    "bookComparison": "Books: 41 pastas raiz e 1 DOCX. As 127 entradas diretas das 41 pastas foram reconciliadas, incluindo três subdiretórios, com 9 arquivos internos. Total de 134 arquivos. Relação integral de 25/12; download em lote não concluído, sem comparação binária integral nova.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,7 +34,7 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "baseline": "2026-12-23",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
@@ -44,16 +44,16 @@
       "tableFilesChanged": 0,
       "changedTableProjects": [],
       "bookSourceFilesListed": 134,
-      "bookBinaryComparison": "not completed; last full binary audit 2026-12-11",
+      "bookBinaryComparison": "inventory complete on 2026-12-25; bulk ZIP timed out; last full binary audit 2026-12-11",
       "catalogTablesUpdated": 0,
       "catalogTablesRemoved": 0,
       "newOfficialBooks": null,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0,
-      "currentTableArchiveSha256": "c41abedc23ea4bdba96cdee9e64c49ed1cea751969f7f0f8b501c0c3df3f30f6",
+      "currentTableArchiveSha256": "4780148d4b2bbcaa8e32a6470be3f305f9911cd34b9bca3e8dea0436f6fc61c0",
       "fullPerPathHashesCompared": 142,
       "fullPerPathHashMismatches": 0,
-      "fullBinaryDeltaAgainstPreviousRun": "142/142 file paths, sizes and SHA-256 values match 2026-12-23"
+      "fullBinaryDeltaAgainstPreviousRun": "142/142 file paths, sizes and SHA-256 values match 2026-12-23, which also matched the 2026-12-24 archive"
     },
     "sourceTableVersionReplacements": 10,
     "catalogTablesUpdated": 0,
@@ -1131,23 +1131,24 @@
       "inventoryPresent": true
     }
   ],
-  "lastInventoryCheckedAt": "2026-12-24",
+  "lastInventoryCheckedAt": "2026-12-25",
   "lastTablesUpdatedAt": "2026-12-19",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2026-12-24",
+  "lastTablesInventoryCheckedAt": "2026-12-25",
   "lastFullSourceAuditAt": "2026-12-11",
-  "lastTablesComparedAt": "2026-12-24",
+  "lastTablesComparedAt": "2026-12-25",
   "sourceAuditReport": "data/materials-audit-2026-12-23.json",
   "lastCoordinatesUpdatedAt": "2026-12-21",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-12-24",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tabelas: 42 pastas raiz, 2 subpastas, 142 arquivos (139 PDF e 3 XLSX); todos os caminhos, tamanhos e SHA-256 iguais aos de 23/12. Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
-  "lastPrimarySourceAuditAt": "2026-12-24",
+  "primarySourcesStatus": "partial: Tabelas: 42 pastas raiz e duas subpastas; 142 arquivos (139 PDFs e 3 XLSX), sem mudanças de caminho, tamanho ou SHA-256 contra a referência binária de 23/12, já confirmada em 24/12. Books: 41 pastas raiz e 1 DOCX. As 127 entradas diretas das 41 pastas foram reconciliadas, incluindo três subdiretórios, com 9 arquivos internos. Total de 134 arquivos. Relação integral de 25/12; download em lote não concluído, sem comparação binária integral nova.",
+  "lastPrimarySourceAuditAt": "2026-12-25",
   "limitations": [
     "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12.",
     "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12.",
-    "2026-12-24: Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12."
+    "2026-12-24: Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
+    "2026-12-25: Books: 41 pastas raiz e 1 DOCX. As 127 entradas diretas das 41 pastas foram reconciliadas, incluindo três subdiretórios, com 9 arquivos internos. Total de 134 arquivos. Relação integral de 25/12; download em lote não concluído, sem comparação binária integral nova."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1158,10 +1159,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "Tabelas: 42 pastas raiz, 2 subpastas, 142 arquivos (139 PDF e 3 XLSX); todos os caminhos, tamanhos e SHA-256 iguais aos de 23/12.",
-    "books": "Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
+    "tables": "Tabelas: 42 pastas raiz e duas subpastas; 142 arquivos (139 PDFs e 3 XLSX), sem mudanças de caminho, tamanho ou SHA-256 contra a referência binária de 23/12, já confirmada em 24/12.",
+    "books": "Books: 41 pastas raiz e 1 DOCX. As 127 entradas diretas das 41 pastas foram reconciliadas, incluindo três subdiretórios, com 9 arquivos internos. Total de 134 arquivos. Relação integral de 25/12; download em lote não concluído, sem comparação binária integral nova.",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1186,16 +1187,17 @@
       "projectsWithTable": 86,
       "projectsWithBookAndTable": 80,
       "mapEligibleProjects": 80,
-      "publicApprovedProjects": 1
+      "publicApprovedProjects": 2
     },
     "bookReview": {
       "approved": [
-        "lothus-residence"
+        "lothus-residence",
+        "nomad"
       ],
       "rejectedNeedsClientVersion": [
         "baume"
       ],
-      "pendingFullReview": 104,
+      "pendingFullReview": 103,
       "missingBook": 10,
       "pendingProjects": [
         {
@@ -1233,10 +1235,6 @@
         {
           "id": "it-camboinhas",
           "name": "IT Camboinhas"
-        },
-        {
-          "id": "nomad",
-          "name": "Nomad"
         },
         {
           "id": "maria-maria",
@@ -1615,9 +1613,9 @@
           "name": "Orla Guanabara"
         }
       ],
-      "newDecisions": 0
+      "newDecisions": 1
     },
-    "publication": "Previsões de entrega de Dahlia e Dianthus corrigidas com base nas tabelas oficiais; confirmação do deploy reportada no resultado da execução."
+    "publication": "Aprovação documental do Nomad registrada; confirmação de produção reportada no resultado da execução."
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
