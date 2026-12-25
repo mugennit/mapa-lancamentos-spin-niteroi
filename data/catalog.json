@@ -402,7 +402,8 @@
     "address": "Rua Antônio Augusto da Paz, 36",
     "book": {
       "name": "Book Nomad.pdf",
-      "url": "https://drive.google.com/file/d/1d5DoWZvlIGqLGBFs01S1_9CFFvb3EsOA/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1d5DoWZvlIGqLGBFs01S1_9CFFvb3EsOA/view?usp=drivesdk",
+      "sha256": "ff9b35b6343eea49d61ae2d7da5d6ce6051557ba346478aecdf7ec864ff9ca61"
     },
     "tables": [
       {
