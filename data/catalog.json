@@ -5033,7 +5033,12 @@
     "addressSource": "https://drive.google.com/file/d/1rEN3IlzeObvi1z7Poq2ddwJh_9dZOIxC/view?usp=drivesdk",
     "addressReviewStatus": "Conferido",
     "locationSource": "https://www.google.com/maps/place/R.+Dr.+Herotides+de+Oliveira,+18+-+Icara%C3%AD,+Niter%C3%B3i+-+RJ,+24230-230,+Brasil/@-22.9029875,-43.1065078,17z/data=!3m1!4b1!4m6!3m5!1s0x9983fac95da6c9:0x4a545f92f33877a5!8m2!3d-22.9029875!4d-43.1065078!16s%2Fg%2F11np3g9trv?entry=ttu&g_ep=EgoyMDI2MTAwNi4wIKXMDSoASAFQAw%3D%3D",
-    "materialsCheckedAt": "2026-12-02"
+    "materialsCheckedAt": "2026-12-02",
+    "clientBook": {
+      "name": "Book Baume - CEU.pdf",
+      "url": "https://drive.google.com/file/d/1NKkjcF56w2T-xuKerwEsRCewDryyhm7R/view?usp=drivesdk",
+      "sha256": "12283e23ae787e2032e350d469af1fddba865d84eaaed26e14dd823927b68126"
+    }
   },
   {
     "id": "orla-guanabara",
