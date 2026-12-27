@@ -1707,7 +1707,8 @@
     "address": "Rua Santa Rosa, 82 — Santa Rosa",
     "book": {
       "name": "Book Duetto.pdf",
-      "url": "https://drive.google.com/file/d/1Nud1X8hqIvW0cbj1BsUfsaX9-EQBgWQK/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1Nud1X8hqIvW0cbj1BsUfsaX9-EQBgWQK/view?usp=drivesdk",
+      "sha256": "2e05020fa56b8aaa89d3fc3332b5361d6c952cf8e12cbd4b93aa3d4c193bd674"
     },
     "tables": [
       {
@@ -1914,7 +1915,8 @@
     "address": "Rua Doutor Martins Tôrres, 154",
     "book": {
       "name": "BOOK OPEN SANTA ROSA.pdf",
-      "url": "https://drive.google.com/file/d/1qZZ8h2dSI7JOzGDovB6fJbuaEcz-g5Hn/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1qZZ8h2dSI7JOzGDovB6fJbuaEcz-g5Hn/view?usp=drivesdk",
+      "sha256": "426a503e60bb6551546f3d204193d781088ffe1e248b392436c2b8be0c6fada4"
     },
     "tables": [
       {
