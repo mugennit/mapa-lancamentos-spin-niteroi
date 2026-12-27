@@ -38,6 +38,15 @@
       "reviewedAt": "2026-12-26",
       "reviewedBy": "ChatGPT",
       "notes": "Versão para clientes fornecida pelo proprietário. 22 páginas da cópia do Drive revisadas visualmente, incluindo plantas, quadro de áreas e notas técnicas ampliadas. Sem preços, fluxo de pagamento, disponibilidade, comissões ou observações internas. O book oficial interno continua reprovado."
+    },
+    {
+      "projectId": "duetto",
+      "fileUrl": "https://drive.google.com/file/d/1Nud1X8hqIvW0cbj1BsUfsaX9-EQBgWQK/view?usp=drivesdk",
+      "sha256": "2e05020fa56b8aaa89d3fc3332b5361d6c952cf8e12cbd4b93aa3d4c193bd674",
+      "approved": true,
+      "reviewedAt": "2026-12-27",
+      "reviewedBy": "ChatGPT",
+      "notes": "33 páginas da cópia do Drive revisadas visualmente; plantas, imagens, acabamentos e quadros técnicos conferidos. Anotações gráficas sem texto nas páginas 7–21 também verificadas com e sem renderização; cobrem bordas e marcas gráficas. Sem preços, condições de pagamento, estoque, comissões ou notas internas."
     }
   ]
 }
