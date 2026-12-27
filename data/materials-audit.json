@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "Tabelas: 42 pastas na raiz, 2 subpastas, 142 arquivos (139 PDFs e 3 XLSX). Caminhos, tamanhos e hashes coincidem com a referência de 23/12, também confirmada em 25/12.",
+    "tableComparison": "Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem não carregou: Something went wrong and we couldn't get the page to display. Retry não resolveu. Última comparação integral em 26/12: 142 arquivos.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "Books: raiz integral, 41 pastas e um DOCX; pastas exibem 127 entradas diretas. 13 pastas reconciliadas, incluindo CEU com 10 itens. Download em lote excedeu tempo e a navegação foi interrompida por erro de autorização do SharePoint em Proart/retorno à raiz. Última listagem integral em 25/12 (134 arquivos); último exame binário integral em 11/12.",
+    "bookComparison": "Books: raiz carregada até o fim, com 41 pastas e 1 DOCX. Todas as 127 entradas diretas reconciliadas, incluindo três subdiretórios com 9 arquivos. Total 134 arquivos. CEU: 10 itens, incluindo o book oficial do Baume. Download em lote excedeu o prazo; sem comparação binária integral nova.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,7 +34,7 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "baseline": "2026-12-23",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
@@ -44,7 +44,7 @@
       "tableFilesChanged": 0,
       "changedTableProjects": [],
       "bookSourceFilesListed": 134,
-      "bookBinaryComparison": "partial folder listing on 2026-12-26; last complete inventory 2026-12-25 and binary audit 2026-12-11",
+      "bookBinaryComparison": "inventory fully reconciled 2026-12-27; bulk ZIP timed out; last complete binary comparison 2026-12-11",
       "catalogTablesUpdated": 0,
       "catalogTablesRemoved": 0,
       "newOfficialBooks": null,
@@ -53,7 +53,8 @@
       "currentTableArchiveSha256": "a5ac7b7e5459ff1cd4154fd8265a55625d57f66dce6a743c0a1b520253c83483",
       "fullPerPathHashesCompared": 142,
       "fullPerPathHashMismatches": 0,
-      "fullBinaryDeltaAgainstPreviousRun": "142/142 file paths, sizes and SHA-256 values match 2026-12-23, which also matched the 2026-12-24 archive"
+      "fullBinaryDeltaAgainstPreviousRun": "142/142 file paths, sizes and SHA-256 values match 2026-12-23, which also matched the 2026-12-24 archive",
+      "tableVerification": "blocked; last complete comparison 2026-12-26"
     },
     "sourceTableVersionReplacements": 10,
     "catalogTablesUpdated": 0,
@@ -1142,14 +1143,15 @@
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-12-24",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tabelas: 42 pastas na raiz, 2 subpastas, 142 arquivos (139 PDFs e 3 XLSX). Caminhos, tamanhos e hashes coincidem com a referência de 23/12, também confirmada em 25/12. Books: raiz integral, 41 pastas e um DOCX; pastas exibem 127 entradas diretas. 13 pastas reconciliadas, incluindo CEU com 10 itens. Download em lote excedeu tempo e a navegação foi interrompida por erro de autorização do SharePoint em Proart/retorno à raiz. Última listagem integral em 25/12 (134 arquivos); último exame binário integral em 11/12.",
-  "lastPrimarySourceAuditAt": "2026-12-26",
+  "primarySourcesStatus": "partial: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem não carregou: Something went wrong and we couldn't get the page to display. Retry não resolveu. Última comparação integral em 26/12: 142 arquivos. Books: raiz carregada até o fim, com 41 pastas e 1 DOCX. Todas as 127 entradas diretas reconciliadas, incluindo três subdiretórios com 9 arquivos. Total 134 arquivos. CEU: 10 itens, incluindo o book oficial do Baume. Download em lote excedeu o prazo; sem comparação binária integral nova.",
+  "lastPrimarySourceAuditAt": "2026-12-27",
   "limitations": [
     "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12.",
     "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12.",
     "2026-12-24: Raiz de Books: 42 itens (41 pastas e Documento.docx), contagens das pastas somam 127 itens diretos. CEU: 10/10, incluindo o book oficial de Baume. Download em lote e travessia das demais pastas não concluídos no tempo disponível. Última travessia completa: 19/12; último exame binário integral: 11/12.",
     "2026-12-25: Books: 41 pastas raiz e 1 DOCX. As 127 entradas diretas das 41 pastas foram reconciliadas, incluindo três subdiretórios, com 9 arquivos internos. Total de 134 arquivos. Relação integral de 25/12; download em lote não concluído, sem comparação binária integral nova.",
-    "2026-12-26: Books: raiz integral, 41 pastas e um DOCX; pastas exibem 127 entradas diretas. 13 pastas reconciliadas, incluindo CEU com 10 itens. Download em lote excedeu tempo e a navegação foi interrompida por erro de autorização do SharePoint em Proart/retorno à raiz. Última listagem integral em 25/12 (134 arquivos); último exame binário integral em 11/12."
+    "2026-12-26: Books: raiz integral, 41 pastas e um DOCX; pastas exibem 127 entradas diretas. 13 pastas reconciliadas, incluindo CEU com 10 itens. Download em lote excedeu tempo e a navegação foi interrompida por erro de autorização do SharePoint em Proart/retorno à raiz. Última listagem integral em 25/12 (134 arquivos); último exame binário integral em 11/12.",
+    "2026-12-27: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem não carregou: Something went wrong and we couldn't get the page to display. Retry não resolveu. Última comparação integral em 26/12: 142 arquivos. Books: raiz carregada até o fim, com 41 pastas e 1 DOCX. Todas as 127 entradas diretas reconciliadas, incluindo três subdiretórios com 9 arquivos. Total 134 arquivos. CEU: 10 itens, incluindo o book oficial do Baume. Download em lote excedeu o prazo; sem comparação binária integral nova."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1160,10 +1162,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "Tabelas: 42 pastas na raiz, 2 subpastas, 142 arquivos (139 PDFs e 3 XLSX). Caminhos, tamanhos e hashes coincidem com a referência de 23/12, também confirmada em 25/12.",
-    "books": "Books: raiz integral, 41 pastas e um DOCX; pastas exibem 127 entradas diretas. 13 pastas reconciliadas, incluindo CEU com 10 itens. Download em lote excedeu tempo e a navegação foi interrompida por erro de autorização do SharePoint em Proart/retorno à raiz. Última listagem integral em 25/12 (134 arquivos); último exame binário integral em 11/12.",
+    "tables": "Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem não carregou: Something went wrong and we couldn't get the page to display. Retry não resolveu. Última comparação integral em 26/12: 142 arquivos.",
+    "books": "Books: raiz carregada até o fim, com 41 pastas e 1 DOCX. Todas as 127 entradas diretas reconciliadas, incluindo três subdiretórios com 9 arquivos. Total 134 arquivos. CEU: 10 itens, incluindo o book oficial do Baume. Download em lote excedeu o prazo; sem comparação binária integral nova.",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1193,18 +1195,19 @@
       "projectsWithTable": 86,
       "projectsWithBookAndTable": 80,
       "mapEligibleProjects": 80,
-      "publicApprovedProjects": 3
+      "publicApprovedProjects": 4
     },
     "bookReview": {
       "approved": [
         "lothus-residence",
         "nomad",
-        "baume (clientBook)"
+        "baume (clientBook)",
+        "duetto"
       ],
       "rejectedNeedsClientVersion": [
         "baume (original)"
       ],
-      "pendingFullReview": 103,
+      "pendingFullReview": 101,
       "missingBook": 10,
       "pendingProjects": [
         {
@@ -1356,10 +1359,6 @@
           "name": "Arend"
         },
         {
-          "id": "duetto",
-          "name": "Duetto"
-        },
-        {
           "id": "ile",
           "name": "Íle"
         },
@@ -1370,10 +1369,6 @@
         {
           "id": "green-open",
           "name": "Green Open"
-        },
-        {
-          "id": "niteroi-open-santa-rosa",
-          "name": "Niterói Open Santa Rosa"
         },
         {
           "id": "lazuli",
@@ -1620,9 +1615,16 @@
           "name": "Orla Guanabara"
         }
       ],
-      "newDecisions": 1
+      "newDecisions": 1,
+      "pendingTableConfirmation": [
+        {
+          "id": "niteroi-open-santa-rosa",
+          "name": "Niterói Open Santa Rosa",
+          "reason": "Book de nove páginas lido; a tabela copiada do link do Drive tem vigência expressa de 01/11/2025 a 30/11/2025. O SharePoint não carregou para procurar substituta; sem aprovação na vitrine."
+        }
+      ]
     },
-    "publication": "Versão para clientes de Baume registrada; confirmação de produção no resultado da execução."
+    "publication": "Aprovação documental do Duetto registrada; confirmação do deploy no resultado da execução."
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
