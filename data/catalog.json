@@ -3275,7 +3275,8 @@
     "address": "Rua Presidente Backer, 128",
     "book": {
       "name": "Book digital Up Icaraí.pdf",
-      "url": "https://drive.google.com/file/d/1MYOM7NacDTmpOClgPK_uOSklReurZpk0/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1MYOM7NacDTmpOClgPK_uOSklReurZpk0/view?usp=drivesdk",
+      "sha256": "fd67da34a4091686ca53e9c1680e43c0f133e1e657795de75373a4bc33227b99"
     },
     "tables": [
       {
@@ -3302,7 +3303,7 @@
     "photo": "/empreendimentos/up-icarai.jpg",
     "checkedAt": "2026-11-07",
     "notes": [
-      "A tabela informa validade até 31/11/2026, data inexistente. A validade precisa ser confirmada com a construtora; não foi presumido outro dia."
+      "A versão anterior trazia a data inexistente 31/11/2026. A tabela atual de dezembro, conferida no PDF do Linktree e correspondente à cópia do Drive, informa validade até 31/12/2026. Data de emissão não informada."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {

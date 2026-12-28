@@ -47,6 +47,15 @@
       "reviewedAt": "2026-12-27",
       "reviewedBy": "ChatGPT",
       "notes": "33 páginas da cópia do Drive revisadas visualmente; plantas, imagens, acabamentos e quadros técnicos conferidos. Anotações gráficas sem texto nas páginas 7–21 também verificadas com e sem renderização; cobrem bordas e marcas gráficas. Sem preços, condições de pagamento, estoque, comissões ou notas internas."
+    },
+    {
+      "projectId": "up-icarai",
+      "fileUrl": "https://drive.google.com/file/d/1MYOM7NacDTmpOClgPK_uOSklReurZpk0/view?usp=drivesdk",
+      "sha256": "fd67da34a4091686ca53e9c1680e43c0f133e1e657795de75373a4bc33227b99",
+      "approved": true,
+      "reviewedAt": "2026-12-28",
+      "reviewedBy": "ChatGPT",
+      "notes": "28 páginas da cópia do Drive revisadas visualmente, incluindo plantas, imagens, ficha técnica e notas. A ficha técnica descreve itens fora do memorial de acabamento sem informar valores. Sem preços, fluxo de pagamento, disponibilidade, comissões ou contatos internos."
     }
   ]
 }
