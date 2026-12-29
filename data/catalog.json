@@ -3830,7 +3830,8 @@
     "address": "Avenida Doutor Acúrcio Torres, 892",
     "book": {
       "name": "Book digital DIANTHUS.pdf",
-      "url": "https://drive.google.com/file/d/1veeyBvhFql_OZMEKSZS-Am7hdnTQ7fbk/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1veeyBvhFql_OZMEKSZS-Am7hdnTQ7fbk/view?usp=drivesdk",
+      "sha256": "7f04e0a8d11e2273bf25bd0baa38d18dc5842b0f20aa877919c07985d72a66b9"
     },
     "tables": [
       {
@@ -3841,7 +3842,8 @@
         "checkedAt": "2026-12-16",
         "fileVersionMonth": "Dezembro 2026",
         "commercialDate": null,
-        "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo."
+        "dateEvidence": "Nenhuma data comercial expressa no conteúdo; dezembro é apenas a versão do nome do arquivo.",
+        "sha256": "2e3e1208cad97d6ea7fb0f64860eff7e71a78aba2266f1e74aae31c8dbf971cd"
       }
     ],
     "price": 829500,

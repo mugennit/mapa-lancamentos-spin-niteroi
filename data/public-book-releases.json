@@ -56,6 +56,15 @@
       "reviewedAt": "2026-12-28",
       "reviewedBy": "ChatGPT",
       "notes": "28 páginas da cópia do Drive revisadas visualmente, incluindo plantas, imagens, ficha técnica e notas. A ficha técnica descreve itens fora do memorial de acabamento sem informar valores. Sem preços, fluxo de pagamento, disponibilidade, comissões ou contatos internos."
+    },
+    {
+      "projectId": "dianthus",
+      "fileUrl": "https://drive.google.com/file/d/1veeyBvhFql_OZMEKSZS-Am7hdnTQ7fbk/view?usp=drivesdk",
+      "sha256": "7f04e0a8d11e2273bf25bd0baa38d18dc5842b0f20aa877919c07985d72a66b9",
+      "approved": true,
+      "reviewedAt": "2026-12-29",
+      "reviewedBy": "ChatGPT",
+      "notes": "28 páginas da cópia efetivamente baixada do Drive revisadas visualmente, incluindo plantas, legendas, fotos e contracapa ampliada. Números de unidades identificam tipologias e plantas, sem estoque ou reserva. A contracapa apresenta somente canais institucionais da incorporadora. Sem preços, fluxo de pagamento, disponibilidade, comissões ou contatos internos."
     }
   ]
 }
