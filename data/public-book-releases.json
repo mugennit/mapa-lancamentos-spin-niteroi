@@ -65,6 +65,15 @@
       "reviewedAt": "2026-12-29",
       "reviewedBy": "ChatGPT",
       "notes": "28 páginas da cópia efetivamente baixada do Drive revisadas visualmente, incluindo plantas, legendas, fotos e contracapa ampliada. Números de unidades identificam tipologias e plantas, sem estoque ou reserva. A contracapa apresenta somente canais institucionais da incorporadora. Sem preços, fluxo de pagamento, disponibilidade, comissões ou contatos internos."
+    },
+    {
+      "projectId": "soul-fonseca",
+      "fileUrl": "https://drive.google.com/file/d/1nuY0fVGRS-my6mXCIpDRikZmDHZsvtNS/view?usp=drivesdk",
+      "sha256": "6c435213d796ed601f4b113b310156469dfa1f8c71394433ef9514a2b62338d4",
+      "approved": true,
+      "reviewedAt": "2026-12-30",
+      "reviewedBy": "ChatGPT",
+      "notes": "32 páginas da cópia baixada do Drive revisadas visualmente, incluindo implantação, ficha técnica, plantas, legendas e contracapa. A menção institucional à Caixa e o aviso genérico para consultar condições não trazem valores nem condições de pagamento. Sem preços, espelho de vendas, comissões ou contatos internos."
     }
   ]
 }

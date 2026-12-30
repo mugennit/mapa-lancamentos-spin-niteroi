@@ -3644,7 +3644,8 @@
     "address": "Avenida Professor João Brasil, 610",
     "book": {
       "name": "Book Soul Fonseca.pdf",
-      "url": "https://drive.google.com/file/d/1nuY0fVGRS-my6mXCIpDRikZmDHZsvtNS/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1nuY0fVGRS-my6mXCIpDRikZmDHZsvtNS/view?usp=drivesdk",
+      "sha256": "6c435213d796ed601f4b113b310156469dfa1f8c71394433ef9514a2b62338d4"
     },
     "tables": [
       {

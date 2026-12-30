@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-30",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz, 2 subpastas, 142 arquivos (139 PDFs e 3 XLSX). Caminhos, tamanhos e SHA-256 coincidem com 23/12 e com o resultado de 28/12.",
+    "tableComparison": "Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz; o ZIP completo contém 142 arquivos (139 PDFs e 3 XLSX), com os mesmos caminhos, tamanhos e SHA-256 da referência de 23/12, também confirmada em 29/12.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos.",
+    "bookComparison": "Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,7 +34,7 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "baseline": "2026-12-23",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
@@ -44,20 +44,20 @@
       "tableFilesChanged": 0,
       "changedTableProjects": [],
       "bookSourceFilesListed": null,
-      "bookBinaryComparison": "parcial; última travessia integral em 28/12; última comparação integral de binários em 11/12",
+      "bookBinaryComparison": "parcial; ZIP e travessia excederam o prazo; última travessia integral em 28/12 e comparação binária integral em 11/12",
       "catalogTablesUpdated": 0,
       "catalogTablesRemoved": 0,
       "newOfficialBooks": null,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0,
-      "currentTableArchiveSha256": "91ce60377c370ba2ce6e46c398e4da58db65daa1e73a20a98f2c9e383d24d567",
+      "currentTableArchiveSha256": "69dcbafa7e3f386451a93c54e40a832c40dcc20863d7be3bc93a12de0acd79f8",
       "fullPerPathHashesCompared": 142,
       "fullPerPathHashMismatches": 0,
-      "fullBinaryDeltaAgainstPreviousRun": "142/142 caminhos, tamanhos e SHA-256 iguais a 23/12 e ao resultado de 28/12",
+      "fullBinaryDeltaAgainstPreviousRun": "142/142 caminhos, tamanhos e SHA-256 iguais a 23/12 e à comparação de 29/12",
       "tableVerification": "verified",
       "bookRootFoldersListed": 41,
       "bookDirectEntriesDisplayed": 127,
-      "bookFoldersReconciled": 9
+      "bookFoldersReconciled": 2
     },
     "sourceTableVersionReplacements": 10,
     "catalogTablesUpdated": 0,
@@ -1147,16 +1147,16 @@
   "lastInventoryCheckedAt": "2026-12-28",
   "lastTablesUpdatedAt": "2026-12-19",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2026-12-29",
+  "lastTablesInventoryCheckedAt": "2026-12-30",
   "lastFullSourceAuditAt": "2026-12-11",
-  "lastTablesComparedAt": "2026-12-29",
+  "lastTablesComparedAt": "2026-12-30",
   "sourceAuditReport": "data/materials-audit-2026-12-23.json",
   "lastCoordinatesUpdatedAt": "2026-12-21",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-12-28",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz, 2 subpastas, 142 arquivos (139 PDFs e 3 XLSX). Caminhos, tamanhos e SHA-256 coincidem com 23/12 e com o resultado de 28/12. Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos.",
-  "lastPrimarySourceAuditAt": "2026-12-29",
+  "primarySourcesStatus": "partial: Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz; o ZIP completo contém 142 arquivos (139 PDFs e 3 XLSX), com os mesmos caminhos, tamanhos e SHA-256 da referência de 23/12, também confirmada em 29/12. Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
+  "lastPrimarySourceAuditAt": "2026-12-30",
   "limitations": [
     "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12.",
     "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12.",
@@ -1165,7 +1165,8 @@
     "2026-12-26: Books: raiz integral, 41 pastas e um DOCX; pastas exibem 127 entradas diretas. 13 pastas reconciliadas, incluindo CEU com 10 itens. Download em lote excedeu tempo e a navegação foi interrompida por erro de autorização do SharePoint em Proart/retorno à raiz. Última listagem integral em 25/12 (134 arquivos); último exame binário integral em 11/12.",
     "2026-12-27: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem não carregou: Something went wrong and we couldn't get the page to display. Retry não resolveu. Última comparação integral em 26/12: 142 arquivos. Books: raiz carregada até o fim, com 41 pastas e 1 DOCX. Todas as 127 entradas diretas reconciliadas, incluindo três subdiretórios com 9 arquivos. Total 134 arquivos. CEU: 10 itens, incluindo o book oficial do Baume. Download em lote excedeu o prazo; sem comparação binária integral nova.",
     "2026-12-28: Books: acesso pelo Linktree sem login. 41 pastas e 1 DOCX na raiz. As 127 entradas diretas foram reconciliadas, com 3 subpastas que somam 9 arquivos. Total de 134 arquivos; Books/CEU 10/10, incluindo o book oficial de Bäume. ZIP excedeu o tempo; comparação integral de datas, versões e conteúdo pendente.",
-    "2026-12-29: Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos."
+    "2026-12-29: Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos.",
+    "2026-12-30: Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1176,10 +1177,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz, 2 subpastas, 142 arquivos (139 PDFs e 3 XLSX). Caminhos, tamanhos e SHA-256 coincidem com 23/12 e com o resultado de 28/12.",
-    "books": "Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos.",
+    "tables": "Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz; o ZIP completo contém 142 arquivos (139 PDFs e 3 XLSX), com os mesmos caminhos, tamanhos e SHA-256 da referência de 23/12, também confirmada em 29/12.",
+    "books": "Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1209,7 +1210,7 @@
       "projectsWithTable": 86,
       "projectsWithBookAndTable": 80,
       "mapEligibleProjects": 80,
-      "publicApprovedProjects": 6
+      "publicApprovedProjects": 7
     },
     "bookReview": {
       "approved": [
@@ -1218,12 +1219,13 @@
         "baume (clientBook)",
         "duetto",
         "up-icarai",
-        "dianthus"
+        "dianthus",
+        "soul-fonseca"
       ],
       "rejectedNeedsClientVersion": [
         "baume (original)"
       ],
-      "pendingFullReview": 99,
+      "pendingFullReview": 98,
       "missingBook": 10,
       "pendingProjects": [
         {
@@ -1531,10 +1533,6 @@
           "name": "Vila Santo Antônio"
         },
         {
-          "id": "soul-fonseca",
-          "name": "Soul Fonseca"
-        },
-        {
           "id": "sun-in",
           "name": "Sun In"
         },
@@ -1628,11 +1626,11 @@
         {
           "id": "niteroi-open-santa-rosa",
           "name": "Niterói Open Santa Rosa",
-          "reason": "Book de nove páginas revisado anteriormente. A listagem GPCON reconciliada e o ZIP de 29/12 confirmam que o único PDF de Niterói Open é idêntico ao de vigência expressa de 01/11/2025 a 30/11/2025. Nenhuma substituta localizada."
+          "reason": "Livro lido anteriormente. O ZIP de 30/12 e a listagem completa de GPCON confirmam que o único PDF de Niterói Open permanece o da vigência de 01/11/2025 a 30/11/2025. Sem substituta localizada."
         }
       ]
     },
-    "publication": "Aprovado o book de Dianthus; hash da tabela igual entre Drive e SharePoint. Aprovação depende do deploy de produção."
+    "publication": "Revisão de Soul Fonseca aprovada; SHA-256 da tabela cruzado entre Drive e SharePoint. Conferência da publicação registrada no resultado da execução."
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }
