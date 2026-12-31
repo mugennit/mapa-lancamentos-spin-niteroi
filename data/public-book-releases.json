@@ -74,6 +74,15 @@
       "reviewedAt": "2026-12-30",
       "reviewedBy": "ChatGPT",
       "notes": "32 páginas da cópia baixada do Drive revisadas visualmente, incluindo implantação, ficha técnica, plantas, legendas e contracapa. A menção institucional à Caixa e o aviso genérico para consultar condições não trazem valores nem condições de pagamento. Sem preços, espelho de vendas, comissões ou contatos internos."
+    },
+    {
+      "projectId": "conviva-piratininga",
+      "fileUrl": "https://drive.google.com/file/d/17Pq1gbbX7fm0AGCRYXBHMUvmq60rbRAr/view?usp=drivesdk",
+      "sha256": "e87a4a00f8685bc833d010fb5b530b0210d08e2be99d148b3af7c30866482829",
+      "approved": false,
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "ChatGPT",
+      "notes": "28 páginas da cópia baixada do Drive revisadas visualmente. Não liberar esta versão: texto de preenchimento Lorem ipsum nas páginas 24 e 26 do PDF e seção de ficha técnica sem conteúdo na página 26. Solicitar o book final da incorporadora. Original preservado na área interna."
     }
   ]
 }

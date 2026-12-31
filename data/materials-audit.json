@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 3067
   },
   "validation": {
-    "tableComparison": "Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz; o ZIP completo contém 142 arquivos (139 PDFs e 3 XLSX), com os mesmos caminhos, tamanhos e SHA-256 da referência de 23/12, também confirmada em 29/12.",
+    "tableComparison": "Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
+    "bookComparison": "Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,7 +34,7 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "baseline": "2026-12-23",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
@@ -43,8 +43,8 @@
       "tableFilesRemoved": 0,
       "tableFilesChanged": 0,
       "changedTableProjects": [],
-      "bookSourceFilesListed": null,
-      "bookBinaryComparison": "parcial; ZIP e travessia excederam o prazo; última travessia integral em 28/12 e comparação binária integral em 11/12",
+      "bookSourceFilesListed": 134,
+      "bookBinaryComparison": "inventário integral reconciliado em 31/12; ZIP não ficou pronto no prazo; última comparação binária integral em 11/12",
       "catalogTablesUpdated": 0,
       "catalogTablesRemoved": 0,
       "newOfficialBooks": null,
@@ -54,10 +54,10 @@
       "fullPerPathHashesCompared": 142,
       "fullPerPathHashMismatches": 0,
       "fullBinaryDeltaAgainstPreviousRun": "142/142 caminhos, tamanhos e SHA-256 iguais a 23/12 e à comparação de 29/12",
-      "tableVerification": "verified",
+      "tableVerification": "blocked; last complete comparison 2026-12-30",
       "bookRootFoldersListed": 41,
       "bookDirectEntriesDisplayed": 127,
-      "bookFoldersReconciled": 2
+      "bookFoldersReconciled": 41
     },
     "sourceTableVersionReplacements": 10,
     "catalogTablesUpdated": 0,
@@ -1155,8 +1155,8 @@
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2026-12-28",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz; o ZIP completo contém 142 arquivos (139 PDFs e 3 XLSX), com os mesmos caminhos, tamanhos e SHA-256 da referência de 23/12, também confirmada em 29/12. Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
-  "lastPrimarySourceAuditAt": "2026-12-30",
+  "primarySourcesStatus": "partial: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12. Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
+  "lastPrimarySourceAuditAt": "2026-12-31",
   "limitations": [
     "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12.",
     "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12.",
@@ -1166,7 +1166,8 @@
     "2026-12-27: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem não carregou: Something went wrong and we couldn't get the page to display. Retry não resolveu. Última comparação integral em 26/12: 142 arquivos. Books: raiz carregada até o fim, com 41 pastas e 1 DOCX. Todas as 127 entradas diretas reconciliadas, incluindo três subdiretórios com 9 arquivos. Total 134 arquivos. CEU: 10 itens, incluindo o book oficial do Baume. Download em lote excedeu o prazo; sem comparação binária integral nova.",
     "2026-12-28: Books: acesso pelo Linktree sem login. 41 pastas e 1 DOCX na raiz. As 127 entradas diretas foram reconciliadas, com 3 subpastas que somam 9 arquivos. Total de 134 arquivos; Books/CEU 10/10, incluindo o book oficial de Bäume. ZIP excedeu o tempo; comparação integral de datas, versões e conteúdo pendente.",
     "2026-12-29: Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos.",
-    "2026-12-30: Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários."
+    "2026-12-30: Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
+    "2026-12-31: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12. Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1177,10 +1178,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "Tabelas: acesso pelo Linktree sem login. 42 pastas na raiz; o ZIP completo contém 142 arquivos (139 PDFs e 3 XLSX), com os mesmos caminhos, tamanhos e SHA-256 da referência de 23/12, também confirmada em 29/12.",
-    "books": "Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
+    "tables": "Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12.",
+    "books": "Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1225,7 +1226,7 @@
       "rejectedNeedsClientVersion": [
         "baume (original)"
       ],
-      "pendingFullReview": 98,
+      "pendingFullReview": 97,
       "missingBook": 10,
       "pendingProjects": [
         {
@@ -1613,10 +1614,6 @@
           "name": "Mare Blu"
         },
         {
-          "id": "conviva-piratininga",
-          "name": "Conviva Piratininga"
-        },
-        {
           "id": "orla-guanabara",
           "name": "Orla Guanabara"
         }
@@ -1628,9 +1625,73 @@
           "name": "Niterói Open Santa Rosa",
           "reason": "Livro lido anteriormente. O ZIP de 30/12 e a listagem completa de GPCON confirmam que o único PDF de Niterói Open permanece o da vigência de 01/11/2025 a 30/11/2025. Sem substituta localizada."
         }
+      ],
+      "rejectedAwaitingFinalEdition": [
+        {
+          "id": "conviva-piratininga",
+          "name": "Conviva Piratininga",
+          "reason": "Texto de preenchimento e seção de ficha técnica vazia; obter edição final."
+        }
       ]
     },
-    "publication": "Revisão de Soul Fonseca aprovada; SHA-256 da tabela cruzado entre Drive e SharePoint. Conferência da publicação registrada no resultado da execução."
+    "publication": "Revisão de Conviva Piratininga registrada; versão atual não aprovada para a vitrine. Sem alteração na composição da vitrine.",
+    "tablesExpiringOnAuditDate": [
+      {
+        "id": "marina",
+        "name": "Marina",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "triunfo",
+        "name": "Triunfo",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "serena",
+        "name": "Serena",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "jardim-dos-manacas",
+        "name": "Jardim dos Manacás",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "up-icarai",
+        "name": "Up Icaraí",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "nirvana",
+        "name": "Nirvana",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "stage",
+        "name": "Stage",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "sunset",
+        "name": "Sunset",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "soma",
+        "name": "Soma",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "tropico-camboinhas",
+        "name": "Trópico Camboinhas",
+        "validUntil": "2026-12-31"
+      },
+      {
+        "id": "davinci",
+        "name": "DaVinci",
+        "validUntil": "2026-12-31"
+      }
+    ]
   },
   "tableRecordsMeaning": "Inventário ativo derivado do catalog.json atual; hashes só aparecem quando já documentados no próprio registro vigente. A auditoria anterior foi preservada em data/history/materials-audit-before-reconciliation-2026-12-17.json."
 }

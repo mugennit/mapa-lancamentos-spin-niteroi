@@ -4622,7 +4622,8 @@
     "address": "Rua Lisandro Mota, 8A",
     "book": {
       "name": "Conviva — Book Conviva Piratininga.pdf",
-      "url": "https://drive.google.com/file/d/17Pq1gbbX7fm0AGCRYXBHMUvmq60rbRAr/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/17Pq1gbbX7fm0AGCRYXBHMUvmq60rbRAr/view?usp=drivesdk",
+      "sha256": "e87a4a00f8685bc833d010fb5b530b0210d08e2be99d148b3af7c30866482829"
     },
     "tables": [
       {
