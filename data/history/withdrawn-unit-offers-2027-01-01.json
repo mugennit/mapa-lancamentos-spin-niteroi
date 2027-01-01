@@ -1,0 +1,2289 @@
+{
+  "schemaVersion": 1,
+  "withdrawnAt": "2027-01-01",
+  "projects": [
+    {
+      "projectId": "niteroi-open-santa-rosa",
+      "name": "Niterói Open Santa Rosa",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2025-11-30",
+      "sha256": "d698f27856663e4ed02b11b7b52cf006ddac3bd0a1d493aab8113127286800c3",
+      "sourcePath": "Tabelas de Vendas/GPCON/Tabela de Vendas Niterói Open - Fevereiro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Niterói Open - Fevereiro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1eIWN1AwuU4-VdSdY5Wt5Xr67W-ZTSy4z/view?usp=drivesdk",
+        "date": "Novembro 2025"
+      },
+      "catalogPrice": 287400,
+      "material": [
+        {
+          "name": "Tabela de Vendas Niterói Open - Fevereiro 2026.pdf",
+          "group": "GPCON",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1eIWN1AwuU4-VdSdY5Wt5Xr67W-ZTSy4z/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "701",
+          "801",
+          "803",
+          "810"
+        ],
+        "availabilityTableDate": "Novembro 2025"
+      },
+      "offerTable": {
+        "checkedAt": "2026-10-13",
+        "tableUrl": "https://drive.google.com/file/d/1eIWN1AwuU4-VdSdY5Wt5Xr67W-ZTSy4z/view?usp=drivesdk",
+        "tableDate": "Novembro 2025",
+        "coverage": "partial",
+        "offers": [
+          {
+            "unit": "701",
+            "typology": "2 quartos",
+            "price": 409500,
+            "parkingSpaces": 1,
+            "parkingCountIsMinimum": true
+          },
+          {
+            "unit": "801",
+            "typology": "2 quartos",
+            "price": 413500,
+            "parkingSpaces": 1,
+            "parkingCountIsMinimum": true
+          },
+          {
+            "unit": "803",
+            "typology": "1 quarto",
+            "price": 287400,
+            "parkingSpaces": 0
+          },
+          {
+            "unit": "810",
+            "typology": "2 quartos",
+            "price": 423600,
+            "parkingSpaces": 1,
+            "parkingCountIsMinimum": true
+          }
+        ],
+        "parkingCheckedAt": "2026-10-13"
+      }
+    },
+    {
+      "projectId": "marina",
+      "name": "Marina",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "ccbab16e5df28ff27dae5821afa4d4a4d046c2b2444c7f5fb7bccb26fd9dc58e",
+      "sourcePath": "Tabelas de Vendas/ITAUBA/Tabela de Vendas Marina - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Marina - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-02",
+        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
+        "validityMonth": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "sourceFileVersion": "Tabela de Vendas Marina - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1DvBUtPq3WRDOOeENxZiQYN4duoqIEpDh/view?usp=drivesdk",
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
+      },
+      "catalogPrice": 2680000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Marina - Novembro 2026 (2).pdf",
+          "group": "Itauba",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1DvBUtPq3WRDOOeENxZiQYN4duoqIEpDh/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "101",
+          "503"
+        ],
+        "availabilityTableDate": "Outubro 2026",
+        "availabilityCheckedAt": "2026-11-06"
+      },
+      "offerTable": {
+        "tableUrl": "https://drive.google.com/file/d/1DvBUtPq3WRDOOeENxZiQYN4duoqIEpDh/view?usp=drivesdk",
+        "tableDate": "Outubro 2026",
+        "checkedAt": "2026-11-06",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "101",
+            "typology": "3 quartos",
+            "price": 2680000,
+            "area": 159.18,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "503",
+            "typology": "3 quartos",
+            "price": 3690000,
+            "area": 253.43,
+            "parkingSpaces": 3
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "triunfo",
+      "name": "Triunfo",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "61de6b248eab34bef1abd1411b622e1333b17a45f8e84502aa98ee918ffe78e1",
+      "sourcePath": "Tabelas de Vendas/ITAUBA/Tabela de Vendas Triunfo - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Triunfo - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-02",
+        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
+        "validityMonth": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "sourceFileVersion": "Tabela de Vendas Triunfo - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1OQlPPL6l9fF6PA2_Lg5dw6HL0FyS0p21/view?usp=drivesdk",
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
+      },
+      "catalogPrice": 2550000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Triunfo - Novembro 2026.pdf",
+          "group": "Itauba",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1OQlPPL6l9fF6PA2_Lg5dw6HL0FyS0p21/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "B2-102",
+          "B2-204",
+          "B4-201"
+        ],
+        "availabilityTableDate": "Outubro 2026",
+        "availabilityCheckedAt": "2026-11-06"
+      },
+      "offerTable": {
+        "tableUrl": "https://drive.google.com/file/d/1OQlPPL6l9fF6PA2_Lg5dw6HL0FyS0p21/view?usp=drivesdk",
+        "tableDate": "Outubro 2026",
+        "checkedAt": "2026-11-06",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "B2-102",
+            "typology": "4 quartos",
+            "price": 2600000,
+            "parkingSpaces": 3,
+            "parkingNote": "Vagas identificadas na tabela: 24 - 32 - 73",
+            "area": 145.97
+          },
+          {
+            "unit": "B2-204",
+            "typology": "4 quartos",
+            "price": 2550000,
+            "parkingSpaces": 3,
+            "parkingNote": "Vagas identificadas na tabela: 59 - 59A - 64",
+            "area": 148.79
+          },
+          {
+            "unit": "B4-201",
+            "typology": "4 quartos",
+            "price": 2950000,
+            "parkingSpaces": 3,
+            "parkingNote": "Vagas identificadas na tabela: 4 - 5 - 106",
+            "area": 148.79
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "serena",
+      "name": "Serena",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "9e6d81038e66492e71f06f9335cf97699bdba0b2a9f82deac258b5a28d9b8ac1",
+      "sourcePath": "Tabelas de Vendas/ITAUBA/Tabela de Vendas Serena - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Serena - Dezembro 2026.pdf",
+        "date": "Dezembro 2026",
+        "commercialDate": "2026-12-02",
+        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
+        "validityMonth": "Dezembro 2026",
+        "validUntil": "2026-12-31",
+        "sourceFileVersion": "Tabela de Vendas Serena - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1-yR6UgPvOq6aR_xojjuWHMp5wUTWiI8O/view?usp=drivesdk",
+        "fileVersionMonth": "Dezembro 2026",
+        "checkedAt": "2026-12-09"
+      },
+      "catalogPrice": 1230000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Serena - Novembro 2026 (3).pdf",
+          "group": "Itauba",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1-yR6UgPvOq6aR_xojjuWHMp5wUTWiI8O/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "204",
+          "303",
+          "304",
+          "306",
+          "406",
+          "503",
+          "504",
+          "506"
+        ],
+        "availabilityTableDate": "Outubro 2026",
+        "availabilityCheckedAt": "2026-11-06"
+      },
+      "offerTable": {
+        "tableUrl": "https://drive.google.com/file/d/1-yR6UgPvOq6aR_xojjuWHMp5wUTWiI8O/view?usp=drivesdk",
+        "tableDate": "Outubro 2026",
+        "checkedAt": "2026-11-06",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "204",
+            "typology": "2 quartos",
+            "price": 1590000,
+            "area": 172.65,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "303",
+            "typology": "3 quartos",
+            "price": 1540000,
+            "area": 122.66,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "304",
+            "typology": "2 quartos",
+            "price": 1230000,
+            "area": 102.09,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "306",
+            "typology": "3 quartos",
+            "price": 1820000,
+            "area": 122.66,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "406",
+            "typology": "3 quartos",
+            "price": 1920000,
+            "area": 122.66,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "503",
+            "typology": "3 quartos",
+            "price": 1840000,
+            "area": 133.44,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "504",
+            "typology": "2 quartos",
+            "price": 1350000,
+            "area": 102.2,
+            "parkingSpaces": 2
+          },
+          {
+            "unit": "506",
+            "typology": "3 quartos",
+            "price": 2190000,
+            "area": 134.72,
+            "parkingSpaces": 2
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "jardim-dos-manacas",
+      "name": "Jardim dos Manacás",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "2b40dacc8620c966f66b7d3d661cb9663440c4acf798d88214a0c2e20d0199b4",
+      "sourcePath": "Tabelas de Vendas/PROART/Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1y56Th9ZzUPkh59FNWbpyM3jUD7hfQAeD/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "“TABELA - DEZEMBRO/26” e validade até 31/12/2026 impressas no PDF.",
+        "sourceFileVersion": "Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "sha256": "2b40dacc8620c966f66b7d3d661cb9663440c4acf798d88214a0c2e20d0199b4",
+        "validUntil": "2026-12-31"
+      },
+      "catalogPrice": 485000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Jardim dos Manacás - Novembro 2026.pdf",
+          "group": "Proart",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1y56Th9ZzUPkh59FNWbpyM3jUD7hfQAeD/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "302",
+          "603",
+          "1103",
+          "1203",
+          "1104",
+          "1204",
+          "805",
+          "1105",
+          "307",
+          "407",
+          "507",
+          "807",
+          "1207",
+          "308",
+          "508",
+          "708",
+          "1108",
+          "1208",
+          "309",
+          "509",
+          "609",
+          "809",
+          "909",
+          "710",
+          "810",
+          "1210",
+          "811",
+          "911",
+          "1011",
+          "1211",
+          "312",
+          "412",
+          "512",
+          "812",
+          "1112",
+          "1301",
+          "1303",
+          "1304",
+          "1305"
+        ],
+        "availabilityTableDate": "Novembro 2026",
+        "availabilityCheckedAt": "2026-11-07"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-07",
+        "tableUrl": "https://drive.google.com/file/d/1y56Th9ZzUPkh59FNWbpyM3jUD7hfQAeD/view?usp=drivesdk",
+        "tableDate": "Novembro 2026",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "302",
+            "area": 64.6,
+            "typology": "2 quartos",
+            "price": 652000,
+            "parkingSpaces": 0,
+            "sourceTypology": "2Q - MULTI - LAV"
+          },
+          {
+            "unit": "603",
+            "area": 49.29,
+            "typology": "1 quarto",
+            "price": 553000,
+            "parkingSpaces": 0,
+            "sourceTypology": "1Q - MULTI - LAV"
+          },
+          {
+            "unit": "1103",
+            "area": 49.29,
+            "typology": "1 quarto",
+            "price": 627000,
+            "parkingSpaces": 1,
+            "sourceTypology": "1Q - MULTI - LAV"
+          },
+          {
+            "unit": "1203",
+            "area": 49.29,
+            "typology": "1 quarto",
+            "price": 635000,
+            "parkingSpaces": 1,
+            "sourceTypology": "1Q - MULTI - LAV"
+          },
+          {
+            "unit": "1104",
+            "area": 49.29,
+            "typology": "1 quarto",
+            "price": 627000,
+            "parkingSpaces": 1,
+            "sourceTypology": "1Q - MULTI - LAV"
+          },
+          {
+            "unit": "1204",
+            "area": 49.29,
+            "typology": "1 quarto",
+            "price": 635000,
+            "parkingSpaces": 1,
+            "sourceTypology": "1Q - MULTI - LAV"
+          },
+          {
+            "unit": "805",
+            "area": 63.57,
+            "typology": "2 quartos",
+            "price": 758000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q - MULTI - LAV"
+          },
+          {
+            "unit": "1105",
+            "area": 66.49,
+            "typology": "2 quartos",
+            "price": 814000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q - MULTI - LAV"
+          },
+          {
+            "unit": "307",
+            "area": 63.91,
+            "typology": "2 quartos",
+            "price": 670000,
+            "parkingSpaces": 0,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "407",
+            "area": 63.91,
+            "typology": "2 quartos",
+            "price": 747000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "507",
+            "area": 63.91,
+            "typology": "2 quartos",
+            "price": 756000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "807",
+            "area": 63.91,
+            "typology": "2 quartos",
+            "price": 785000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "1207",
+            "area": 67.41,
+            "typology": "2 quartos",
+            "price": 841000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "308",
+            "area": 61.55,
+            "typology": "2 quartos",
+            "price": 652000,
+            "parkingSpaces": 0,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "508",
+            "area": 61.55,
+            "typology": "2 quartos",
+            "price": 737000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "708",
+            "area": 61.55,
+            "typology": "2 quartos",
+            "price": 757000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "1108",
+            "area": 61.55,
+            "typology": "2 quartos",
+            "price": 795000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "1208",
+            "area": 61.55,
+            "typology": "2 quartos",
+            "price": 804000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "309",
+            "area": 62.01,
+            "typology": "2 quartos",
+            "price": 646000,
+            "parkingSpaces": 0,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "509",
+            "area": 62.01,
+            "typology": "2 quartos",
+            "price": 723000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "609",
+            "area": 62.01,
+            "typology": "2 quartos",
+            "price": 732000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "809",
+            "area": 62.01,
+            "typology": "2 quartos",
+            "price": 751000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "909",
+            "area": 62.01,
+            "typology": "2 quartos",
+            "price": 760000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2 SUÍTES - LAV"
+          },
+          {
+            "unit": "710",
+            "area": 41.42,
+            "typology": "1 quarto",
+            "price": 485000,
+            "parkingSpaces": 0,
+            "sourceTypology": "1 SUÍTES - LAV"
+          },
+          {
+            "unit": "810",
+            "area": 41.42,
+            "typology": "1 quarto",
+            "price": 535000,
+            "parkingSpaces": 1,
+            "sourceTypology": "1 SUÍTES - LAV"
+          },
+          {
+            "unit": "1210",
+            "area": 43.48,
+            "typology": "1 quarto",
+            "price": 578000,
+            "parkingSpaces": 1,
+            "sourceTypology": "1 SUÍTES - LAV"
+          },
+          {
+            "unit": "811",
+            "area": 58.58,
+            "typology": "2 quartos",
+            "price": 695000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "911",
+            "area": 58.58,
+            "typology": "2 quartos",
+            "price": 706000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1011",
+            "area": 70.28,
+            "typology": "2 quartos",
+            "price": 791000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1211",
+            "area": 70.28,
+            "typology": "2 quartos",
+            "price": 809000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "312",
+            "area": 76.08,
+            "typology": "2 quartos",
+            "price": 811000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q - MULTI"
+          },
+          {
+            "unit": "412",
+            "area": 76.08,
+            "typology": "2 quartos",
+            "price": 843000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q - MULTI"
+          },
+          {
+            "unit": "512",
+            "area": 76.08,
+            "typology": "2 quartos",
+            "price": 854000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q - MULTI"
+          },
+          {
+            "unit": "812",
+            "area": 76.08,
+            "typology": "2 quartos",
+            "price": 882000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q - MULTI"
+          },
+          {
+            "unit": "1112",
+            "area": 76.08,
+            "typology": "2 quartos",
+            "price": 908000,
+            "parkingSpaces": 1,
+            "sourceTypology": "2Q - MULTI"
+          },
+          {
+            "unit": "1301",
+            "area": 215.53,
+            "typology": "2 quartos",
+            "price": 2297000,
+            "parkingSpaces": 2,
+            "sourceTypology": "COB- 2Q",
+            "unitKind": "Cobertura"
+          },
+          {
+            "unit": "1303",
+            "area": 130.59,
+            "typology": "2 quartos",
+            "price": 1549000,
+            "parkingSpaces": 1,
+            "sourceTypology": "COB- 2Q",
+            "unitKind": "Cobertura"
+          },
+          {
+            "unit": "1304",
+            "area": 137.93,
+            "typology": "2 quartos",
+            "price": 1662000,
+            "parkingSpaces": 2,
+            "sourceTypology": "COB- 2Q",
+            "unitKind": "Cobertura"
+          },
+          {
+            "unit": "1305",
+            "area": 163.45,
+            "typology": "2 quartos",
+            "price": 1788000,
+            "parkingSpaces": 2,
+            "sourceTypology": "COB- 2Q",
+            "unitKind": "Cobertura"
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "up-icarai",
+      "name": "Up Icaraí",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd",
+      "sourcePath": "Tabelas de Vendas/PROART/Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1KX6S-UB-lufFuR1mGtTN038SoAWjgD6R/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
+        "sourceFileVersion": "Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd",
+        "validUntil": "2026-12-31"
+      },
+      "catalogPrice": 621300,
+      "material": [
+        {
+          "name": "Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
+          "group": "Proart",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1KX6S-UB-lufFuR1mGtTN038SoAWjgD6R/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "203",
+          "704",
+          "804",
+          "904",
+          "1004",
+          "1104",
+          "1304",
+          "205",
+          "905",
+          "1205"
+        ],
+        "availabilityTableDate": "Não informada",
+        "availabilityCheckedAt": "2026-11-07"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-07",
+        "tableUrl": "https://drive.google.com/file/d/1KX6S-UB-lufFuR1mGtTN038SoAWjgD6R/view?usp=drivesdk",
+        "tableDate": "Não informada",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "203",
+            "typology": "",
+            "area": 45.33,
+            "price": 719150,
+            "listPrice": 757000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "704",
+            "typology": "",
+            "area": 32.5,
+            "price": 633650,
+            "listPrice": 667000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "804",
+            "typology": "",
+            "area": 32.5,
+            "price": 621300,
+            "listPrice": 654000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "904",
+            "typology": "",
+            "area": 32.5,
+            "price": 627950,
+            "listPrice": 661000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "1004",
+            "typology": "",
+            "area": 32.5,
+            "price": 633650,
+            "listPrice": 667000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "1104",
+            "typology": "",
+            "area": 32.5,
+            "price": 639350,
+            "listPrice": 673000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "1304",
+            "typology": "",
+            "area": 32.5,
+            "price": 669750,
+            "listPrice": 705000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "205",
+            "typology": "",
+            "area": 68.02,
+            "price": 838850,
+            "listPrice": 883000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "905",
+            "typology": "",
+            "area": 32.25,
+            "price": 628900,
+            "listPrice": 662000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          },
+          {
+            "unit": "1205",
+            "typology": "",
+            "area": 32.25,
+            "price": 628900,
+            "listPrice": 662000,
+            "priceNote": "Preço promocional impresso na tabela; quartos e vagas não informados neste PDF."
+          }
+        ],
+        "validityRequiresConfirmation": true
+      }
+    },
+    {
+      "projectId": "nirvana",
+      "name": "Nirvana",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "e8a9c095e00f80c82a62e07976d587399215f0b3fbd28767f041d85a0ac886bb",
+      "sourcePath": "Tabelas de Vendas/PROART/Tabela de Vendas Nirvana - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Nirvana - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1ocOO14aLVLpGR6cKJIgxz6BH5QtefzKp/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
+        "sourceFileVersion": "Tabela de Vendas Nirvana - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "sha256": "e8a9c095e00f80c82a62e07976d587399215f0b3fbd28767f041d85a0ac886bb",
+        "validUntil": "2026-12-31"
+      },
+      "catalogPrice": 2959600,
+      "material": [
+        {
+          "name": "Tabela de Vendas Nirvana - Novembro 2026.pdf",
+          "group": "Proart",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1ocOO14aLVLpGR6cKJIgxz6BH5QtefzKp/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "303",
+          "503"
+        ],
+        "availabilityTableDate": "Novembro 2026",
+        "availabilityCheckedAt": "2026-11-07"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-07",
+        "tableUrl": "https://drive.google.com/file/d/1ocOO14aLVLpGR6cKJIgxz6BH5QtefzKp/view?usp=drivesdk",
+        "tableDate": "Novembro 2026",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "303",
+            "typology": "3 quartos",
+            "area": 181.86,
+            "parkingSpaces": 2,
+            "listPrice": 3020000,
+            "price": 2959600,
+            "priceNote": "Preço promocional impresso na tabela."
+          },
+          {
+            "unit": "503",
+            "typology": "4 quartos",
+            "area": 267.56,
+            "parkingSpaces": 3,
+            "listPrice": 3844000,
+            "price": 3459600,
+            "priceNote": "Preço promocional impresso na tabela.",
+            "unitKind": "Cobertura"
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "stage",
+      "name": "Stage",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "e77314a62458d3417358a08145b86e7e0b5e6b79f19c0ff3b92e63b652920f07",
+      "sourcePath": "Tabelas de Vendas/PROART/Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1eCTCNsVxt5dkaPS22s521bYJ9jK6U1Kf/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
+        "sourceFileVersion": "Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "sha256": "e77314a62458d3417358a08145b86e7e0b5e6b79f19c0ff3b92e63b652920f07",
+        "validUntil": "2026-12-31"
+      },
+      "catalogPrice": 633000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Stage - Financiamento - Novembro 2026.pdf",
+          "group": "Proart",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1eCTCNsVxt5dkaPS22s521bYJ9jK6U1Kf/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "301 / Bloco 1",
+          "401 / Bloco 1",
+          "601 / Bloco 1",
+          "1101 / Bloco 1",
+          "1401 / Bloco 1",
+          "302 / Bloco 1",
+          "303 / Bloco 1",
+          "403 / Bloco 1",
+          "503 / Bloco 1",
+          "1403 / Bloco 1",
+          "404 / Bloco 1",
+          "604 / Bloco 1",
+          "804 / Bloco 1",
+          "1104 / Bloco 1",
+          "1404 / Bloco 1",
+          "305 / Bloco 1",
+          "505 / Bloco 1",
+          "605 / Bloco 1",
+          "1005 / Bloco 1",
+          "1205 / Bloco 1",
+          "1405 / Bloco 1",
+          "601 / Bloco 2",
+          "801 / Bloco 2",
+          "901 / Bloco 2",
+          "1001 / Bloco 2",
+          "1401 / Bloco 2",
+          "302 / Bloco 2",
+          "402 / Bloco 2",
+          "1102 / Bloco 2",
+          "1402 / Bloco 2",
+          "303 / Bloco 2",
+          "603 / Bloco 2",
+          "1403 / Bloco 2",
+          "504 / Bloco 2",
+          "804 / Bloco 2",
+          "1004 / Bloco 2",
+          "1104 / Bloco 2",
+          "1404 / Bloco 2",
+          "305 / Bloco 2",
+          "405 / Bloco 2",
+          "1105 / Bloco 2",
+          "1305 / Bloco 2",
+          "506 / Bloco 2",
+          "606 / Bloco 2",
+          "806 / Bloco 2",
+          "COB 1 / Bloco 1"
+        ],
+        "availabilityTableDate": "Novembro 2026",
+        "availabilityCheckedAt": "2026-11-07"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-07",
+        "tableUrl": "https://drive.google.com/file/d/1eCTCNsVxt5dkaPS22s521bYJ9jK6U1Kf/view?usp=drivesdk",
+        "tableDate": "Novembro 2026",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "301 / Bloco 1",
+            "area": 123.29,
+            "typology": "2 quartos",
+            "price": 2112000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1 L SB",
+            "sourceTypology": "2Q",
+            "parkingNote": "Vaga livre no subsolo, conforme tabela."
+          },
+          {
+            "unit": "401 / Bloco 1",
+            "area": 83.87,
+            "typology": "2 quartos",
+            "price": 1584000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "601 / Bloco 1",
+            "area": 83.87,
+            "typology": "2 quartos",
+            "price": 1668000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1101 / Bloco 1",
+            "area": 83.87,
+            "typology": "2 quartos",
+            "price": 1837000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1 L SB",
+            "sourceTypology": "2Q",
+            "parkingNote": "Vaga livre no subsolo, conforme tabela."
+          },
+          {
+            "unit": "1401 / Bloco 1",
+            "area": 83.87,
+            "typology": "2 quartos",
+            "price": 1901000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1 L SB",
+            "sourceTypology": "2Q",
+            "parkingNote": "Vaga livre no subsolo, conforme tabela."
+          },
+          {
+            "unit": "302 / Bloco 1",
+            "area": 61.85,
+            "typology": "1 quarto",
+            "price": 1108000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "303 / Bloco 1",
+            "area": 61.85,
+            "typology": "1 quarto",
+            "price": 1108000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "403 / Bloco 1",
+            "area": 44.23,
+            "typology": "1 quarto",
+            "price": 908000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "503 / Bloco 1",
+            "area": 44.23,
+            "typology": "1 quarto",
+            "price": 929000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "1403 / Bloco 1",
+            "area": 44.23,
+            "typology": "1 quarto",
+            "price": 992000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "404 / Bloco 1",
+            "area": 59.22,
+            "typology": "2 quartos",
+            "price": 1161000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "604 / Bloco 1",
+            "area": 59.22,
+            "typology": "2 quartos",
+            "price": 1224000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "804 / Bloco 1",
+            "area": 59.22,
+            "typology": "2 quartos",
+            "price": 1267000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1104 / Bloco 1",
+            "area": 59.22,
+            "typology": "2 quartos",
+            "price": 1341000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1404 / Bloco 1",
+            "area": 59.22,
+            "typology": "2 quartos",
+            "price": 1415000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "305 / Bloco 1",
+            "area": 104.01,
+            "typology": "2 quartos",
+            "price": 1901000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1 L SB",
+            "sourceTypology": "2Q",
+            "parkingNote": "Vaga livre no subsolo, conforme tabela."
+          },
+          {
+            "unit": "505 / Bloco 1",
+            "area": 56.31,
+            "typology": "2 quartos",
+            "price": 1087000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "605 / Bloco 1",
+            "area": 56.31,
+            "typology": "2 quartos",
+            "price": 1119000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1005 / Bloco 1",
+            "area": 56.31,
+            "typology": "2 quartos",
+            "price": 1224000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1205 / Bloco 1",
+            "area": 56.31,
+            "typology": "2 quartos",
+            "price": 1309000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1405 / Bloco 1",
+            "area": 56.31,
+            "typology": "2 quartos",
+            "price": 1351000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "601 / Bloco 2",
+            "area": 61.82,
+            "typology": "2 quartos",
+            "price": 1214000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2 SUÍTES"
+          },
+          {
+            "unit": "801 / Bloco 2",
+            "area": 61.82,
+            "typology": "2 quartos",
+            "price": 1256000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2 SUÍTES"
+          },
+          {
+            "unit": "901 / Bloco 2",
+            "area": 61.82,
+            "typology": "2 quartos",
+            "price": 1277000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2 SUÍTES"
+          },
+          {
+            "unit": "1001 / Bloco 2",
+            "area": 61.82,
+            "typology": "2 quartos",
+            "price": 1320000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2 SUÍTES"
+          },
+          {
+            "unit": "1401 / Bloco 2",
+            "area": 61.82,
+            "typology": "2 quartos",
+            "price": 1446000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2 SUÍTES"
+          },
+          {
+            "unit": "302 / Bloco 2",
+            "area": 41.31,
+            "typology": "Studio",
+            "price": 908000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "402 / Bloco 2",
+            "area": 30.44,
+            "typology": "Studio",
+            "price": 633000,
+            "parkingSpaces": 0,
+            "parkingEvidence": "0",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1102 / Bloco 2",
+            "area": 30.44,
+            "typology": "Studio",
+            "price": 823000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1402 / Bloco 2",
+            "area": 30.44,
+            "typology": "Studio",
+            "price": 855000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "303 / Bloco 2",
+            "area": 61.85,
+            "typology": "1 quarto",
+            "price": 1087000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "603 / Bloco 2",
+            "area": 44.23,
+            "typology": "1 quarto",
+            "price": 886000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "1403 / Bloco 2",
+            "area": 44.23,
+            "typology": "1 quarto",
+            "price": 981000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "1Q"
+          },
+          {
+            "unit": "504 / Bloco 2",
+            "area": 30.6,
+            "typology": "Studio",
+            "price": 654000,
+            "parkingSpaces": 0,
+            "parkingEvidence": "0",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "804 / Bloco 2",
+            "area": 30.6,
+            "typology": "Studio",
+            "price": 791000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1004 / Bloco 2",
+            "area": 30.6,
+            "typology": "Studio",
+            "price": 812000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1104 / Bloco 2",
+            "area": 30.6,
+            "typology": "Studio",
+            "price": 823000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1404 / Bloco 2",
+            "area": 30.6,
+            "typology": "Studio",
+            "price": 855000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "305 / Bloco 2",
+            "area": 164.28,
+            "typology": "2 quartos",
+            "price": 2742000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1 L SB",
+            "sourceTypology": "2Q",
+            "parkingNote": "Vaga livre no subsolo, conforme tabela."
+          },
+          {
+            "unit": "405 / Bloco 2",
+            "area": 58.56,
+            "typology": "2 quartos",
+            "price": 1055000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1105 / Bloco 2",
+            "area": 58.56,
+            "typology": "2 quartos",
+            "price": 1214000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "1305 / Bloco 2",
+            "area": 58.56,
+            "typology": "2 quartos",
+            "price": 1267000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "506 / Bloco 2",
+            "area": 82.42,
+            "typology": "2 quartos",
+            "price": 1605000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "606 / Bloco 2",
+            "area": 82.42,
+            "typology": "2 quartos",
+            "price": 1689000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "806 / Bloco 2",
+            "area": 82.42,
+            "typology": "2 quartos",
+            "price": 1784000,
+            "parkingSpaces": 1,
+            "parkingEvidence": "1",
+            "sourceTypology": "2Q"
+          },
+          {
+            "unit": "COB 1 / Bloco 1",
+            "area": 164.33,
+            "typology": "3 quartos",
+            "price": 3908000,
+            "parkingSpaces": 2,
+            "parkingEvidence": "2",
+            "sourceTypology": "3Q",
+            "unitKind": "Cobertura"
+          }
+        ],
+        "paymentCondition": "Financiamento"
+      }
+    },
+    {
+      "projectId": "sunset",
+      "name": "Sunset",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "b71520fcdaaa91f4699608e870871cb7f5f8363107c9b379914a53e28b2a3ac9",
+      "sourcePath": "Tabelas de Vendas/PROART/Tabela de Vendas Sunset - Dezembro 20266.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Sunset - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1QNpQwQEHVnmrsD9FxiWw4aYUS1fiE1Qi/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
+        "sourceFileVersion": "Tabela de Vendas Sunset - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "sha256": "b71520fcdaaa91f4699608e870871cb7f5f8363107c9b379914a53e28b2a3ac9",
+        "validUntil": "2026-12-31"
+      },
+      "catalogPrice": 1212000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Sunset - Novembro 2026.pdf",
+          "group": "Proart",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1QNpQwQEHVnmrsD9FxiWw4aYUS1fiE1Qi/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "1205 / Bl - 01",
+          "1306 / Bl - 01",
+          "Cob 3 / Bl - 01"
+        ],
+        "availabilityTableDate": "Novembro 2026",
+        "availabilityCheckedAt": "2026-11-07"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-07",
+        "tableUrl": "https://drive.google.com/file/d/1QNpQwQEHVnmrsD9FxiWw4aYUS1fiE1Qi/view?usp=drivesdk",
+        "tableDate": "Novembro 2026",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "1205 / Bl - 01",
+            "typology": "3 quartos",
+            "area": 93.17,
+            "parkingSpaces": 2,
+            "listPrice": 1351000,
+            "price": 1283000,
+            "priceNote": "Preço promocional impresso na tabela."
+          },
+          {
+            "unit": "1306 / Bl - 01",
+            "typology": "3 quartos",
+            "area": 93.27,
+            "parkingSpaces": 2,
+            "listPrice": 1332000,
+            "price": 1212000,
+            "priceNote": "Preço promocional impresso na tabela."
+          },
+          {
+            "unit": "Cob 3 / Bl - 01",
+            "typology": "3 quartos",
+            "area": 189.99,
+            "parkingSpaces": 2,
+            "listPrice": 3004000,
+            "price": 2854000,
+            "priceNote": "Preço promocional impresso na tabela.",
+            "unitKind": "Cobertura"
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "soma",
+      "name": "Soma",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "d4c0091dee24b80a8e749a22fba2202980871abe2df01e51187b0ac55964bd94",
+      "sourcePath": "Tabelas de Vendas/PROART/Tabela de Vendas Soma - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Soma - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/19TQG3m2y1S2OCqn_dsiNS0esrUeLV1MW/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "fileVersionMonth": "Dezembro 2026",
+        "dateEvidence": "“TABELA DE VENDAS - DEZEMBRO/26” e validade até 31/12/2026 impressas no PDF.",
+        "sourceFileVersion": "Tabela de Vendas Soma - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "sha256": "d4c0091dee24b80a8e749a22fba2202980871abe2df01e51187b0ac55964bd94",
+        "validUntil": "2026-12-31"
+      },
+      "catalogPrice": 431000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Soma - Novembro 2026.pdf",
+          "group": "Proart",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/19TQG3m2y1S2OCqn_dsiNS0esrUeLV1MW/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "501",
+          "701",
+          "801",
+          "901",
+          "1101",
+          "1301",
+          "1401",
+          "1501",
+          "402",
+          "502",
+          "602",
+          "702",
+          "1002",
+          "1102",
+          "1202",
+          "1402",
+          "403",
+          "503",
+          "803",
+          "903",
+          "1003",
+          "1103",
+          "1403",
+          "1603",
+          "1703",
+          "504",
+          "1104",
+          "405",
+          "505",
+          "705",
+          "805",
+          "905",
+          "1005",
+          "1105",
+          "1405",
+          "1505",
+          "806",
+          "1206",
+          "1307",
+          "1407",
+          "1507",
+          "1607",
+          "808",
+          "908",
+          "1108",
+          "1308",
+          "1408",
+          "1509",
+          "1809",
+          "1410",
+          "1510",
+          "1710",
+          "1111",
+          "1211",
+          "1511",
+          "1711",
+          "1811",
+          "1312",
+          "1412",
+          "1612",
+          "1812",
+          "1904",
+          "1905"
+        ],
+        "availabilityTableDate": "Novembro 2026",
+        "availabilityCheckedAt": "2026-11-07"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-07",
+        "tableUrl": "https://drive.google.com/file/d/19TQG3m2y1S2OCqn_dsiNS0esrUeLV1MW/view?usp=drivesdk",
+        "tableDate": "Novembro 2026",
+        "coverage": "complete",
+        "offers": [
+          {
+            "unit": "501",
+            "area": 67.25,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 819000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "701",
+            "area": 67.25,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 819000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "801",
+            "area": 67.25,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 852000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "901",
+            "area": 67.25,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 852000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "1101",
+            "area": 67.25,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 884000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "1301",
+            "area": 67.25,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 884000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "1401",
+            "area": 78.36,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 938000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "1501",
+            "area": 78.36,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 938000,
+            "sourceTypology": "1SUITE + ESC"
+          },
+          {
+            "unit": "402",
+            "area": 66.44,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 906000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "502",
+            "area": 66.44,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 938000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "602",
+            "area": 66.44,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 938000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "702",
+            "area": 66.44,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 938000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1002",
+            "area": 66.44,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 970000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1102",
+            "area": 66.44,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 1003000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1202",
+            "area": 66.44,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 1003000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1402",
+            "area": 86.41,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 1186000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "403",
+            "area": 57.87,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 787000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "503",
+            "area": 57.87,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 819000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "803",
+            "area": 57.87,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 852000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "903",
+            "area": 57.87,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 852000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1003",
+            "area": 57.87,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 852000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1103",
+            "area": 57.87,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 884000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1403",
+            "area": 57.86,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 916000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1603",
+            "area": 57.86,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 916000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1703",
+            "area": 57.86,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 938000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "504",
+            "area": 38.85,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 603000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1104",
+            "area": 38.85,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 668000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "405",
+            "area": 67.15,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 852000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "505",
+            "area": 67.15,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 884000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "705",
+            "area": 67.15,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 884000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "805",
+            "area": 67.15,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 916000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "905",
+            "area": 67.15,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 916000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1005",
+            "area": 67.15,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 916000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1105",
+            "area": 67.15,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 949000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1405",
+            "area": 86.61,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 1132000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "1505",
+            "area": 86.61,
+            "typology": "2 quartos",
+            "parkingSpaces": 1,
+            "price": 1132000,
+            "sourceTypology": "2 QUARTOS"
+          },
+          {
+            "unit": "806",
+            "area": 41.59,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 603000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1206",
+            "area": 41.59,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 625000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1307",
+            "area": 33.84,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 495000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1407",
+            "area": 33.84,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 528000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1507",
+            "area": 33.84,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 528000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1607",
+            "area": 33.84,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 528000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "808",
+            "area": 40.87,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 603000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "908",
+            "area": 40.87,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 603000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1108",
+            "area": 40.87,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 625000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1308",
+            "area": 40.87,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 625000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1408",
+            "area": 56.04,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 690000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1509",
+            "area": 60.83,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 668000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1809",
+            "area": 60.83,
+            "typology": "1 quarto",
+            "parkingSpaces": 1,
+            "price": 690000,
+            "sourceTypology": "1 QUARTO"
+          },
+          {
+            "unit": "1410",
+            "area": 27.72,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 431000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1510",
+            "area": 27.72,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 431000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1710",
+            "area": 27.72,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 442000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1111",
+            "area": 32.08,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 442000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1211",
+            "area": 32.08,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 442000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1511",
+            "area": 32.08,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 452000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1711",
+            "area": 32.08,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 463000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1811",
+            "area": 32.08,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 463000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1312",
+            "area": 31.7,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 442000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1412",
+            "area": 31.7,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 452000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1612",
+            "area": 31.7,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 452000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1812",
+            "area": 31.7,
+            "typology": "Studio",
+            "parkingSpaces": 0,
+            "price": 463000,
+            "sourceTypology": "STUDIO"
+          },
+          {
+            "unit": "1904",
+            "area": 89.63,
+            "typology": "",
+            "parkingSpaces": 1,
+            "price": 1348000,
+            "sourceTypology": "COBERTURA",
+            "unitKind": "Cobertura"
+          },
+          {
+            "unit": "1905",
+            "area": 88.31,
+            "typology": "",
+            "parkingSpaces": 1,
+            "price": 1294000,
+            "sourceTypology": "COBERTURA",
+            "unitKind": "Cobertura"
+          }
+        ]
+      }
+    },
+    {
+      "projectId": "tropico-camboinhas",
+      "name": "Trópico Camboinhas",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "4c93e7574ff4ea260fdadef342a2edd3803911640c96e44c7bf7a39bffec135d",
+      "sourcePath": "Tabelas de Vendas/TECCONSTRU/Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1_kOO_JMmfSa779-qQNO85wzvf1qz7PdM/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "fileVersionMonth": "Dezembro 2026",
+        "sha256": "4c93e7574ff4ea260fdadef342a2edd3803911640c96e44c7bf7a39bffec135d",
+        "commercialDate": "2026-12-03",
+        "validFrom": "2026-12-01",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "Tabela datada de 03/12/2026, válida de 01/12/2026 a 31/12/2026."
+      },
+      "catalogPrice": 1349000,
+      "material": [
+        {
+          "name": "Tabela de Vendas Trópico Camboinhas - Novembro 2026.pdf",
+          "group": "Tecconstru",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1_kOO_JMmfSa779-qQNO85wzvf1qz7PdM/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "101 — Bloco 1",
+          "201 — Bloco 1",
+          "202 — Bloco 1",
+          "401 — Bloco 1",
+          "402 — Bloco 1",
+          "502 — Bloco 1",
+          "602 — Bloco 1",
+          "404 — Bloco 2",
+          "504 — Bloco 2",
+          "604 — Bloco 2",
+          "C01 — Bloco 2"
+        ],
+        "availabilityTableDate": "Novembro 2026",
+        "availabilityCheckedAt": "2026-11-04"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-04",
+        "tableUrl": "https://drive.google.com/file/d/1_kOO_JMmfSa779-qQNO85wzvf1qz7PdM/view?usp=drivesdk",
+        "tableDate": "Novembro 2026",
+        "coverage": "partial",
+        "offers": [
+          {
+            "unit": "101 — Bloco 1",
+            "typology": "4 quartos",
+            "price": 1490000,
+            "parkingSpaces": 2,
+            "area": 149.3
+          },
+          {
+            "unit": "201 — Bloco 1",
+            "typology": "4 quartos",
+            "price": 1690000,
+            "parkingSpaces": 2,
+            "area": 149
+          },
+          {
+            "unit": "202 — Bloco 1",
+            "typology": "4 quartos",
+            "price": 1690000,
+            "parkingSpaces": 2,
+            "area": 148.74
+          },
+          {
+            "unit": "401 — Bloco 1",
+            "typology": "4 quartos",
+            "price": 1790000,
+            "parkingSpaces": 2,
+            "area": 149
+          },
+          {
+            "unit": "402 — Bloco 1",
+            "typology": "4 quartos",
+            "price": 1790000,
+            "parkingSpaces": 2,
+            "area": 148.74
+          },
+          {
+            "unit": "502 — Bloco 1",
+            "typology": "4 quartos",
+            "price": 1840000,
+            "parkingSpaces": 2,
+            "area": 148.74
+          },
+          {
+            "unit": "602 — Bloco 1",
+            "typology": "4 quartos",
+            "price": 1990000,
+            "parkingSpaces": 2,
+            "area": 156.69
+          },
+          {
+            "unit": "404 — Bloco 2",
+            "typology": "3 quartos",
+            "price": 1349000,
+            "parkingSpaces": 2,
+            "area": 110.44
+          },
+          {
+            "unit": "504 — Bloco 2",
+            "typology": "3 quartos",
+            "price": 1399000,
+            "parkingSpaces": 2,
+            "area": 110.44
+          },
+          {
+            "unit": "604 — Bloco 2",
+            "typology": "3 quartos",
+            "price": 1549000,
+            "parkingSpaces": 2,
+            "area": 131.54
+          },
+          {
+            "unit": "C01 — Bloco 2",
+            "typology": "4 quartos",
+            "price": 3149000,
+            "parkingSpaces": 3,
+            "area": 285.72
+          }
+        ],
+        "parkingCheckedAt": "2026-11-04"
+      }
+    },
+    {
+      "projectId": "davinci",
+      "name": "DaVinci",
+      "reason": "Vigência comercial encerrada; sem substituta no Linktree.",
+      "validUntil": "2026-12-31",
+      "sha256": "87cc14bd45644f8cc4c9bba36622bb62fc63c3caf49e3900e1f70bedf8f1c105",
+      "sourcePath": "Tabelas de Vendas/TECCONSTRU/Tabela de Vendas DaVinci - Dezembro 2026.pdf",
+      "catalogTable": {
+        "name": "Tabela de Vendas DaVinci - Dezembro 2026.pdf",
+        "url": "https://drive.google.com/file/d/1bPydbMAmX32fcmnDQ3Ed6KoYYtTrOAlY/view?usp=drivesdk",
+        "date": "Dezembro 2026",
+        "sourceFileVersion": "Tabela de Vendas DaVinci - Dezembro 2026.pdf",
+        "checkedAt": "2026-12-08",
+        "fileVersionMonth": "Dezembro 2026",
+        "sha256": "87cc14bd45644f8cc4c9bba36622bb62fc63c3caf49e3900e1f70bedf8f1c105",
+        "commercialDate": "2026-11-30",
+        "validFrom": "2026-12-01",
+        "validUntil": "2026-12-31",
+        "dateEvidence": "PDF revisado em 30/11/2026 e válido de 01/12/2026 a 31/12/2026."
+      },
+      "catalogPrice": 1699000,
+      "material": [
+        {
+          "name": "Tabela de Vendas DaVinci - Novembro 2026.pdf",
+          "group": "Tecconstru",
+          "type": "Tabela",
+          "url": "https://drive.google.com/file/d/1bPydbMAmX32fcmnDQ3Ed6KoYYtTrOAlY/view?usp=drivesdk"
+        }
+      ],
+      "attributes": {
+        "availableUnits": [
+          "301",
+          "501"
+        ],
+        "availabilityTableDate": "Novembro 2026",
+        "availabilityCheckedAt": "2026-11-04"
+      },
+      "offerTable": {
+        "checkedAt": "2026-11-04",
+        "tableUrl": "https://drive.google.com/file/d/1bPydbMAmX32fcmnDQ3Ed6KoYYtTrOAlY/view?usp=drivesdk",
+        "tableDate": "Novembro 2026",
+        "coverage": "partial",
+        "offers": [
+          {
+            "unit": "301",
+            "typology": "",
+            "price": 2907450.12,
+            "parkingSpaces": 2,
+            "area": 238.34
+          },
+          {
+            "unit": "501",
+            "typology": "",
+            "price": 1699000,
+            "parkingSpaces": 2,
+            "area": 159.59
+          }
+        ],
+        "parkingCheckedAt": "2026-11-04"
+      }
+    }
+  ]
+}

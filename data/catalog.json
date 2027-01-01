@@ -1918,14 +1918,8 @@
       "url": "https://drive.google.com/file/d/1qZZ8h2dSI7JOzGDovB6fJbuaEcz-g5Hn/view?usp=drivesdk",
       "sha256": "426a503e60bb6551546f3d204193d781088ffe1e248b392436c2b8be0c6fada4"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Niterói Open - Fevereiro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1eIWN1AwuU4-VdSdY5Wt5Xr67W-ZTSy4z/view?usp=drivesdk",
-        "date": "Novembro 2025"
-      }
-    ],
-    "price": 287400,
+    "tables": [],
+    "price": null,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -1938,7 +1932,8 @@
     "checkedAt": "2026-09-30",
     "notes": [
       "A tabela principal deste card é anterior a setembro de 2026. Confira a validade e as condições na tabela antes de apresentar uma proposta.",
-      "O PDF atualmente vinculado traz validade de 01 a 30/11/2025; confirmar se existe uma tabela mais recente."
+      "O PDF atualmente vinculado traz validade de 01 a 30/11/2025; confirmar se existe uma tabela mais recente.",
+      "Tabela com vigência encerrada em 30/11/2025. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
@@ -2196,21 +2191,8 @@
       "name": "Book Marina.pdf",
       "url": "https://drive.google.com/file/d/1p9hu2hmixnRknUs2HSRPNmDk6xAH696p/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Marina - Dezembro 2026.pdf",
-        "date": "Dezembro 2026",
-        "commercialDate": "2026-12-02",
-        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
-        "validityMonth": "Dezembro 2026",
-        "validUntil": "2026-12-31",
-        "sourceFileVersion": "Tabela de Vendas Marina - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1DvBUtPq3WRDOOeENxZiQYN4duoqIEpDh/view?usp=drivesdk",
-        "fileVersionMonth": "Dezembro 2026",
-        "checkedAt": "2026-12-09"
-      }
-    ],
-    "price": 2680000,
+    "tables": [],
+    "price": null,
     "minArea": 159.18,
     "maxArea": 253.43,
     "rooms": [],
@@ -2223,7 +2205,8 @@
     "checkedAt": "2026-11-06",
     "notes": [
       "Endereço em conferência nos materiais.",
-      "A tabela de novembro lista somente 101 e 503. A unidade 104 não consta mais; menor preço listado: R$ 2.680.000."
+      "A tabela de novembro lista somente 101 e 503. A unidade 104 não consta mais; menor preço listado: R$ 2.680.000.",
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
@@ -2282,21 +2265,8 @@
       "name": "Book Triunfo SPIN.pdf",
       "url": "https://drive.google.com/file/d/1evYHMNuFGwGkwe9P32cv7nithH6W1qYU/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Triunfo - Dezembro 2026.pdf",
-        "date": "Dezembro 2026",
-        "commercialDate": "2026-12-02",
-        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
-        "validityMonth": "Dezembro 2026",
-        "validUntil": "2026-12-31",
-        "sourceFileVersion": "Tabela de Vendas Triunfo - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1OQlPPL6l9fF6PA2_Lg5dw6HL0FyS0p21/view?usp=drivesdk",
-        "fileVersionMonth": "Dezembro 2026",
-        "checkedAt": "2026-12-09"
-      }
-    ],
-    "price": 2550000,
+    "tables": [],
+    "price": null,
     "minArea": 145.97,
     "maxArea": 148.79,
     "rooms": [],
@@ -2308,7 +2278,8 @@
     "photo": "/empreendimentos/triunfo.jpg",
     "checkedAt": "2026-11-06",
     "notes": [
-      "Endereço em conferência nos materiais."
+      "Endereço em conferência nos materiais.",
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
@@ -2328,21 +2299,8 @@
       "name": "Spin Book SERENA - Itaúba.pdf",
       "url": "https://drive.google.com/file/d/1ddi8NF1nz9B7czr9K3b6i0yAB3kBpJN1/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Serena - Dezembro 2026.pdf",
-        "date": "Dezembro 2026",
-        "commercialDate": "2026-12-02",
-        "dateEvidence": "Emitida em 02/12/2026; validade até 31/12/2026.",
-        "validityMonth": "Dezembro 2026",
-        "validUntil": "2026-12-31",
-        "sourceFileVersion": "Tabela de Vendas Serena - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1-yR6UgPvOq6aR_xojjuWHMp5wUTWiI8O/view?usp=drivesdk",
-        "fileVersionMonth": "Dezembro 2026",
-        "checkedAt": "2026-12-09"
-      }
-    ],
-    "price": 1230000,
+    "tables": [],
+    "price": null,
     "minArea": 102.09,
     "maxArea": 172.65,
     "rooms": [],
@@ -2353,7 +2311,9 @@
     "precision": "exact",
     "photo": "/empreendimentos/serena.jpg",
     "checkedAt": "2026-11-06",
-    "notes": [],
+    "notes": [
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
     "locationCheckedAt": "2026-10-03",
@@ -3227,20 +3187,8 @@
       "name": "Book digital Jardim dos Manacás.pdf",
       "url": "https://drive.google.com/file/d/1Nr8OQbjpHcrnEVs-plTN9HcITXQkgoXZ/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1y56Th9ZzUPkh59FNWbpyM3jUD7hfQAeD/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "fileVersionMonth": "Dezembro 2026",
-        "dateEvidence": "“TABELA - DEZEMBRO/26” e validade até 31/12/2026 impressas no PDF.",
-        "sourceFileVersion": "Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "sha256": "2b40dacc8620c966f66b7d3d661cb9663440c4acf798d88214a0c2e20d0199b4",
-        "validUntil": "2026-12-31"
-      }
-    ],
-    "price": 485000,
+    "tables": [],
+    "price": null,
     "minArea": 41.42,
     "maxArea": 215.53,
     "rooms": [],
@@ -3251,7 +3199,9 @@
     "precision": "exact",
     "photo": "/empreendimentos/jardim-dos-manacas.jpg",
     "checkedAt": "2026-11-07",
-    "notes": [],
+    "notes": [
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
       "provider": "Nominatim / OpenStreetMap",
@@ -3278,20 +3228,8 @@
       "url": "https://drive.google.com/file/d/1MYOM7NacDTmpOClgPK_uOSklReurZpk0/view?usp=drivesdk",
       "sha256": "fd67da34a4091686ca53e9c1680e43c0f133e1e657795de75373a4bc33227b99"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1KX6S-UB-lufFuR1mGtTN038SoAWjgD6R/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "fileVersionMonth": "Dezembro 2026",
-        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
-        "sourceFileVersion": "Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd",
-        "validUntil": "2026-12-31"
-      }
-    ],
-    "price": 621300,
+    "tables": [],
+    "price": null,
     "minArea": 32.25,
     "maxArea": 68.02,
     "rooms": [],
@@ -3303,7 +3241,8 @@
     "photo": "/empreendimentos/up-icarai.jpg",
     "checkedAt": "2026-11-07",
     "notes": [
-      "A versão anterior trazia a data inexistente 31/11/2026. A tabela atual de dezembro, conferida no PDF do Linktree e correspondente à cópia do Drive, informa validade até 31/12/2026. Data de emissão não informada."
+      "A versão anterior trazia a data inexistente 31/11/2026. A tabela atual de dezembro, conferida no PDF do Linktree e correspondente à cópia do Drive, informa validade até 31/12/2026. Data de emissão não informada.",
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
@@ -3330,20 +3269,8 @@
       "name": "Book Nirvana.pdf",
       "url": "https://drive.google.com/file/d/1l-m9APN2ZQ1Ku162ao30KgC8UrrBf5aS/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Nirvana - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1ocOO14aLVLpGR6cKJIgxz6BH5QtefzKp/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "fileVersionMonth": "Dezembro 2026",
-        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
-        "sourceFileVersion": "Tabela de Vendas Nirvana - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "sha256": "e8a9c095e00f80c82a62e07976d587399215f0b3fbd28767f041d85a0ac886bb",
-        "validUntil": "2026-12-31"
-      }
-    ],
-    "price": 2959600,
+    "tables": [],
+    "price": null,
     "minArea": 181.86,
     "maxArea": 267.56,
     "rooms": [],
@@ -3354,7 +3281,9 @@
     "precision": null,
     "photo": "/empreendimentos/nirvana.jpg",
     "checkedAt": "2026-11-07",
-    "notes": [],
+    "notes": [
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
     "locationCheckedAt": "2026-09-30",
@@ -3373,20 +3302,8 @@
       "name": "Book STAGE.pdf",
       "url": "https://drive.google.com/file/d/1v4FCKLfYMVhnTKeqULX83Be0YvPq5qBV/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1eCTCNsVxt5dkaPS22s521bYJ9jK6U1Kf/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "fileVersionMonth": "Dezembro 2026",
-        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
-        "sourceFileVersion": "Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "sha256": "e77314a62458d3417358a08145b86e7e0b5e6b79f19c0ff3b92e63b652920f07",
-        "validUntil": "2026-12-31"
-      }
-    ],
-    "price": 633000,
+    "tables": [],
+    "price": null,
     "minArea": 30.44,
     "maxArea": 164.33,
     "rooms": [],
@@ -3398,7 +3315,8 @@
     "photo": "/empreendimentos/stage.jpg",
     "checkedAt": "2026-11-07",
     "notes": [
-      "Preços e unidades do catálogo seguem a tabela de Financiamento de novembro/2026. A fonte também oferece a condição 100% na obra, com valores e fluxo próprios; não misture as duas modalidades."
+      "Preços e unidades do catálogo seguem a tabela de Financiamento de novembro/2026. A fonte também oferece a condição 100% na obra, com valores e fluxo próprios; não misture as duas modalidades.",
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
@@ -3425,20 +3343,8 @@
       "name": "BOOK SUNSET.pdf",
       "url": "https://drive.google.com/file/d/1n3Fcx2hEid3dwzCZ7g8gYHCOfFtBmv3Y/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Sunset - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1QNpQwQEHVnmrsD9FxiWw4aYUS1fiE1Qi/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "fileVersionMonth": "Dezembro 2026",
-        "dateEvidence": "Validade até 31/12/2026 impressa no PDF; dia de emissão não informado.",
-        "sourceFileVersion": "Tabela de Vendas Sunset - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "sha256": "b71520fcdaaa91f4699608e870871cb7f5f8363107c9b379914a53e28b2a3ac9",
-        "validUntil": "2026-12-31"
-      }
-    ],
-    "price": 1212000,
+    "tables": [],
+    "price": null,
     "minArea": 93.17,
     "maxArea": 189.99,
     "rooms": [],
@@ -3449,7 +3355,9 @@
     "precision": "exact",
     "photo": "/empreendimentos/sunset.jpg",
     "checkedAt": "2026-11-07",
-    "notes": [],
+    "notes": [
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
       "provider": "Nominatim / OpenStreetMap",
@@ -3475,20 +3383,8 @@
       "name": "Soma-SpinBookDigital.pdf",
       "url": "https://drive.google.com/file/d/1MrrY5aias3SftF7RRvAM_EQW11zN5UHX/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Soma - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/19TQG3m2y1S2OCqn_dsiNS0esrUeLV1MW/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "fileVersionMonth": "Dezembro 2026",
-        "dateEvidence": "“TABELA DE VENDAS - DEZEMBRO/26” e validade até 31/12/2026 impressas no PDF.",
-        "sourceFileVersion": "Tabela de Vendas Soma - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "sha256": "d4c0091dee24b80a8e749a22fba2202980871abe2df01e51187b0ac55964bd94",
-        "validUntil": "2026-12-31"
-      }
-    ],
-    "price": 431000,
+    "tables": [],
+    "price": null,
     "minArea": 27.72,
     "maxArea": 89.63,
     "rooms": [],
@@ -3499,7 +3395,9 @@
     "precision": "exact",
     "photo": "/empreendimentos/soma.jpg",
     "checkedAt": "2026-11-07",
-    "notes": [],
+    "notes": [
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "geocoding": {
       "provider": "Nominatim / OpenStreetMap",
@@ -4405,22 +4303,8 @@
       "name": "Book Trópico Camboinhas.pdf",
       "url": "https://drive.google.com/file/d/1tbm8Mdb4tO0HMUOiaR4kl9r7XmAPsypT/view?usp=drivesdk"
     },
-    "tables": [
-      {
-        "name": "Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1_kOO_JMmfSa779-qQNO85wzvf1qz7PdM/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "sourceFileVersion": "Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "fileVersionMonth": "Dezembro 2026",
-        "sha256": "4c93e7574ff4ea260fdadef342a2edd3803911640c96e44c7bf7a39bffec135d",
-        "commercialDate": "2026-12-03",
-        "validFrom": "2026-12-01",
-        "validUntil": "2026-12-31",
-        "dateEvidence": "Tabela datada de 03/12/2026, válida de 01/12/2026 a 31/12/2026."
-      }
-    ],
-    "price": 1349000,
+    "tables": [],
+    "price": null,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -4431,7 +4315,9 @@
     "precision": "exact",
     "photo": "/empreendimentos/tropico-camboinhas.jpg",
     "checkedAt": "2026-11-04",
-    "notes": [],
+    "notes": [
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
+    ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,
     "locationCheckedAt": "2026-10-03",
@@ -4958,22 +4844,8 @@
     "neighborhood": "A confirmar",
     "address": "Travessa Gastão Ruch, 12 — Icaraí",
     "book": null,
-    "tables": [
-      {
-        "name": "Tabela de Vendas DaVinci - Dezembro 2026.pdf",
-        "url": "https://drive.google.com/file/d/1bPydbMAmX32fcmnDQ3Ed6KoYYtTrOAlY/view?usp=drivesdk",
-        "date": "Dezembro 2026",
-        "sourceFileVersion": "Tabela de Vendas DaVinci - Dezembro 2026.pdf",
-        "checkedAt": "2026-12-08",
-        "fileVersionMonth": "Dezembro 2026",
-        "sha256": "87cc14bd45644f8cc4c9bba36622bb62fc63c3caf49e3900e1f70bedf8f1c105",
-        "commercialDate": "2026-11-30",
-        "validFrom": "2026-12-01",
-        "validUntil": "2026-12-31",
-        "dateEvidence": "PDF revisado em 30/11/2026 e válido de 01/12/2026 a 31/12/2026."
-      }
-    ],
-    "price": 1699000,
+    "tables": [],
+    "price": null,
     "minArea": null,
     "maxArea": null,
     "rooms": [],
@@ -4985,7 +4857,8 @@
     "photo": null,
     "checkedAt": "2026-11-04",
     "notes": [
-      "Endereço em conferência nos materiais."
+      "Endereço em conferência nos materiais.",
+      "Tabela com vigência encerrada em 31/12/2026. Aguardando nova tabela da construtora; PDF anterior preservado no Drive."
     ],
     "locationStatus": "Ponto exato confirmado no Google Maps",
     "addressReview": null,

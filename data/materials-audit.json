@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -9,23 +9,23 @@
     "bookSubfolders": 3,
     "bookSourceFiles": 134,
     "catalogProjects": 116,
-    "projectsWithBookAndTable": 80,
-    "projectsWithTable": 86,
+    "projectsWithBookAndTable": 69,
+    "projectsWithTable": 74,
     "driveProjectFolders": 84,
     "driveFilesInProjectFolders": 165,
-    "mapEligibleProjects": 80,
+    "mapEligibleProjects": 69,
     "tablePdfs": 139,
     "tableNonPdfFiles": 3,
-    "activeOfferProjects": 86,
-    "activeOfferRows": 3067
+    "activeOfferProjects": 74,
+    "activeOfferRows": 2874
   },
   "validation": {
-    "tableComparison": "Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12.",
+    "tableComparison": "Tabelas abriu sem login pelo Linktree: 42 pastas; 142 arquivos no ZIP (139 PDFs e 3 XLSX), caminhos, tamanhos e SHA-256 iguais ao inventário anterior. Doze versões no Drive coincidem com a fonte, mas têm vigência comercial encerrada e não têm substituta no inventário.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
+    "bookComparison": "O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,7 +34,7 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "baseline": "2026-12-23",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
@@ -43,21 +43,21 @@
       "tableFilesRemoved": 0,
       "tableFilesChanged": 0,
       "changedTableProjects": [],
-      "bookSourceFilesListed": 134,
-      "bookBinaryComparison": "inventário integral reconciliado em 31/12; ZIP não ficou pronto no prazo; última comparação binária integral em 11/12",
+      "bookSourceFilesListed": null,
+      "bookBinaryComparison": "bloqueado; último inventário 31/12; última comparação binária integral 11/12",
       "catalogTablesUpdated": 0,
-      "catalogTablesRemoved": 0,
+      "catalogTablesRemoved": 12,
       "newOfficialBooks": null,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0,
-      "currentTableArchiveSha256": "69dcbafa7e3f386451a93c54e40a832c40dcc20863d7be3bc93a12de0acd79f8",
+      "currentTableArchiveSha256": "f4edefa60bcf6189489b82d342c8961b1b5158e70a5bc9ef21df4f214b9b0ea9",
       "fullPerPathHashesCompared": 142,
       "fullPerPathHashMismatches": 0,
-      "fullBinaryDeltaAgainstPreviousRun": "142/142 caminhos, tamanhos e SHA-256 iguais a 23/12 e à comparação de 29/12",
-      "tableVerification": "blocked; last complete comparison 2026-12-30",
+      "fullBinaryDeltaAgainstPreviousRun": "142/142 caminhos, tamanhos e SHA-256 iguais a 23/12 e ao resultado de 30/12",
+      "tableVerification": "verified",
       "bookRootFoldersListed": 41,
       "bookDirectEntriesDisplayed": 127,
-      "bookFoldersReconciled": 41
+      "bookFoldersReconciled": 0
     },
     "sourceTableVersionReplacements": 10,
     "catalogTablesUpdated": 0,
@@ -299,6 +299,26 @@
       "after": "Referência à tabela de dezembro, com vigência documentada até 31/12/2026; emissão não informada.",
       "evidence": "Item 5 do PDF; SHA-256 da fonte confirmado igual ao do Google Drive.",
       "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd"
+    },
+    {
+      "date": "2027-01-01",
+      "action": "archived-expired-tables-and-offers",
+      "projectIds": [
+        "niteroi-open-santa-rosa",
+        "marina",
+        "triunfo",
+        "serena",
+        "jardim-dos-manacas",
+        "up-icarai",
+        "nirvana",
+        "stage",
+        "sunset",
+        "soma",
+        "tropico-camboinhas",
+        "davinci"
+      ],
+      "history": "data/history/withdrawn-unit-offers-2027-01-01.json",
+      "reason": "Vigência encerrou; nenhum PDF substituto presente no inventário de 01/01. Arquivos do Drive preservados."
     }
   ],
   "exceptions": [
@@ -626,13 +646,6 @@
       "inventoryPresent": true
     },
     {
-      "id": "niteroi-open-santa-rosa",
-      "name": "Tabela de Vendas Niterói Open - Fevereiro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1eIWN1AwuU4-VdSdY5Wt5Xr67W-ZTSy4z/view?usp=drivesdk",
-      "date": "Novembro 2025",
-      "inventoryPresent": true
-    },
-    {
       "id": "lazuli",
       "name": "Tabela de Vendas Lazuli - Novembro 2026 (2).pdf",
       "url": "https://drive.google.com/file/d/1m2rHn8l9763aR_V-H5hWW3xTNcvVZK1l/view?usp=drivesdk",
@@ -676,36 +689,6 @@
       "date": "Novembro 2026",
       "fileVersionMonth": "Novembro 2026",
       "checkedAt": "2026-12-02",
-      "inventoryPresent": true
-    },
-    {
-      "id": "marina",
-      "name": "Tabela de Vendas Marina - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1DvBUtPq3WRDOOeENxZiQYN4duoqIEpDh/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "commercialDate": "2026-12-02",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-09",
-      "inventoryPresent": true
-    },
-    {
-      "id": "triunfo",
-      "name": "Tabela de Vendas Triunfo - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1OQlPPL6l9fF6PA2_Lg5dw6HL0FyS0p21/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "commercialDate": "2026-12-02",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-09",
-      "inventoryPresent": true
-    },
-    {
-      "id": "serena",
-      "name": "Tabela de Vendas Serena - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1-yR6UgPvOq6aR_xojjuWHMp5wUTWiI8O/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "commercialDate": "2026-12-02",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-09",
       "inventoryPresent": true
     },
     {
@@ -835,66 +818,6 @@
       "sha256": "c0ef17201f99cbf2d0862ecf737d05e8e3250c74964b5c83828a9ae51af2a382"
     },
     {
-      "id": "jardim-dos-manacas",
-      "name": "Tabela de Vendas Jardim dos Manacás - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1y56Th9ZzUPkh59FNWbpyM3jUD7hfQAeD/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "2b40dacc8620c966f66b7d3d661cb9663440c4acf798d88214a0c2e20d0199b4"
-    },
-    {
-      "id": "up-icarai",
-      "name": "Tabela de Vendas Up Icaraí - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1KX6S-UB-lufFuR1mGtTN038SoAWjgD6R/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "a3cb22b666855963af83c8f1584573f64a6abe7bbe07cade57eb7ce3d4e44efd"
-    },
-    {
-      "id": "nirvana",
-      "name": "Tabela de Vendas Nirvana - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1ocOO14aLVLpGR6cKJIgxz6BH5QtefzKp/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "e8a9c095e00f80c82a62e07976d587399215f0b3fbd28767f041d85a0ac886bb"
-    },
-    {
-      "id": "stage",
-      "name": "Tabela de Vendas Stage - Financiamento - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1eCTCNsVxt5dkaPS22s521bYJ9jK6U1Kf/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "e77314a62458d3417358a08145b86e7e0b5e6b79f19c0ff3b92e63b652920f07"
-    },
-    {
-      "id": "sunset",
-      "name": "Tabela de Vendas Sunset - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1QNpQwQEHVnmrsD9FxiWw4aYUS1fiE1Qi/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "b71520fcdaaa91f4699608e870871cb7f5f8363107c9b379914a53e28b2a3ac9"
-    },
-    {
-      "id": "soma",
-      "name": "Tabela de Vendas Soma - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/19TQG3m2y1S2OCqn_dsiNS0esrUeLV1MW/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "d4c0091dee24b80a8e749a22fba2202980871abe2df01e51187b0ac55964bd94"
-    },
-    {
       "id": "maren",
       "name": "Tabela de Vendas Maren By RAMABE - Dezembro 2026.pdf",
       "url": "https://drive.google.com/file/d/1SwzmO762LF1NW-dURK55elt-S2VH8RTX/view?usp=drivesdk",
@@ -1018,17 +941,6 @@
       "sha256": "a5d5c20aba2bdef71d52d1d376979c4a89cb0075073b4cef8cecb0b661ef24be"
     },
     {
-      "id": "tropico-camboinhas",
-      "name": "Tabela de Vendas Trópico Camboinhas - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1_kOO_JMmfSa779-qQNO85wzvf1qz7PdM/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "commercialDate": "2026-12-03",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "4c93e7574ff4ea260fdadef342a2edd3803911640c96e44c7bf7a39bffec135d"
-    },
-    {
       "id": "flua",
       "name": "Tabela de Vendas Selling - Flua - Set_2026.pdf",
       "url": "https://drive.google.com/file/d/14BRJtaDWhO0IlTkVRYwbJZnaSr_0E9D-/view?usp=drivesdk",
@@ -1095,17 +1007,6 @@
       "inventoryPresent": true
     },
     {
-      "id": "davinci",
-      "name": "Tabela de Vendas DaVinci - Dezembro 2026.pdf",
-      "url": "https://drive.google.com/file/d/1bPydbMAmX32fcmnDQ3Ed6KoYYtTrOAlY/view?usp=drivesdk",
-      "date": "Dezembro 2026",
-      "commercialDate": "2026-11-30",
-      "fileVersionMonth": "Dezembro 2026",
-      "checkedAt": "2026-12-08",
-      "inventoryPresent": true,
-      "sha256": "87cc14bd45644f8cc4c9bba36622bb62fc63c3caf49e3900e1f70bedf8f1c105"
-    },
-    {
       "id": "baume",
       "name": "Tabela de Venda - Bäume - Dezembro_26.pdf",
       "url": "https://drive.google.com/file/d/1aL3kDI-OL_mTL7p0QgJQ2cwJLsGNYiCC/view?usp=drivesdk",
@@ -1145,18 +1046,18 @@
     }
   ],
   "lastInventoryCheckedAt": "2026-12-28",
-  "lastTablesUpdatedAt": "2026-12-19",
+  "lastTablesUpdatedAt": "2027-01-01",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2026-12-30",
+  "lastTablesInventoryCheckedAt": "2027-01-01",
   "lastFullSourceAuditAt": "2026-12-11",
-  "lastTablesComparedAt": "2026-12-30",
+  "lastTablesComparedAt": "2027-01-01",
   "sourceAuditReport": "data/materials-audit-2026-12-23.json",
   "lastCoordinatesUpdatedAt": "2026-12-21",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
-  "lastCatalogMetadataUpdatedAt": "2026-12-28",
+  "lastCatalogMetadataUpdatedAt": "2027-01-01",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12. Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
-  "lastPrimarySourceAuditAt": "2026-12-31",
+  "primarySourcesStatus": "partial: Tabelas abriu sem login pelo Linktree: 42 pastas; 142 arquivos no ZIP (139 PDFs e 3 XLSX), caminhos, tamanhos e SHA-256 iguais ao inventário anterior. Doze versões no Drive coincidem com a fonte, mas têm vigência comercial encerrada e não têm substituta no inventário. O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo.",
+  "lastPrimarySourceAuditAt": "2027-01-01",
   "limitations": [
     "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12.",
     "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12.",
@@ -1167,7 +1068,8 @@
     "2026-12-28: Books: acesso pelo Linktree sem login. 41 pastas e 1 DOCX na raiz. As 127 entradas diretas foram reconciliadas, com 3 subpastas que somam 9 arquivos. Total de 134 arquivos; Books/CEU 10/10, incluindo o book oficial de Bäume. ZIP excedeu o tempo; comparação integral de datas, versões e conteúdo pendente.",
     "2026-12-29: Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos.",
     "2026-12-30: Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
-    "2026-12-31: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12. Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita."
+    "2026-12-31: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12. Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
+    "2027-01-01: O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1178,10 +1080,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12.",
-    "books": "Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
+    "tables": "Tabelas abriu sem login pelo Linktree: 42 pastas; 142 arquivos no ZIP (139 PDFs e 3 XLSX), caminhos, tamanhos e SHA-256 iguais ao inventário anterior. Doze versões no Drive coincidem com a fonte, mas têm vigência comercial encerrada e não têm substituta no inventário.",
+    "books": "O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo.",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1199,19 +1101,20 @@
     },
     "coordinateSheet": {
       "rows": 116,
-      "completeBookAndTable": 80,
+      "completeBookAndTable": 69,
       "completeMissingExactCoordinates": 0,
       "modifiedTime": "2026-12-21T11:16:42.625Z",
       "correctionsThisRun": 0,
-      "existingCoordinatesAndAddressesPreserved": true
+      "existingCoordinatesAndAddressesPreserved": true,
+      "previouslyCompleteCrossChecked": 80
     },
     "catalog": {
       "projects": 116,
       "projectsWithBook": 106,
-      "projectsWithTable": 86,
-      "projectsWithBookAndTable": 80,
-      "mapEligibleProjects": 80,
-      "publicApprovedProjects": 7
+      "projectsWithTable": 74,
+      "projectsWithBookAndTable": 69,
+      "mapEligibleProjects": 69,
+      "publicApprovedProjects": 6
     },
     "bookReview": {
       "approved": [
@@ -1618,7 +1521,7 @@
           "name": "Orla Guanabara"
         }
       ],
-      "newDecisions": 1,
+      "newDecisions": 0,
       "pendingTableConfirmation": [
         {
           "id": "niteroi-open-santa-rosa",
@@ -1634,60 +1537,65 @@
         }
       ]
     },
-    "publication": "Revisão de Conviva Piratininga registrada; versão atual não aprovada para a vitrine. Sem alteração na composição da vitrine.",
-    "tablesExpiringOnAuditDate": [
+    "publication": "Tabelas vencidas e ofertas retiradas do inventário ativo. PDFs mantidos no Drive; histórico preservado. Up Icaraí fora da vitrine até substituição da tabela, com aprovação do book preservada.",
+    "expiredTablesWithdrawn": [
       {
-        "id": "marina",
+        "projectId": "niteroi-open-santa-rosa",
+        "name": "Niterói Open Santa Rosa",
+        "validUntil": "2025-11-30"
+      },
+      {
+        "projectId": "marina",
         "name": "Marina",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "triunfo",
+        "projectId": "triunfo",
         "name": "Triunfo",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "serena",
+        "projectId": "serena",
         "name": "Serena",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "jardim-dos-manacas",
+        "projectId": "jardim-dos-manacas",
         "name": "Jardim dos Manacás",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "up-icarai",
+        "projectId": "up-icarai",
         "name": "Up Icaraí",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "nirvana",
+        "projectId": "nirvana",
         "name": "Nirvana",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "stage",
+        "projectId": "stage",
         "name": "Stage",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "sunset",
+        "projectId": "sunset",
         "name": "Sunset",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "soma",
+        "projectId": "soma",
         "name": "Soma",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "tropico-camboinhas",
+        "projectId": "tropico-camboinhas",
         "name": "Trópico Camboinhas",
         "validUntil": "2026-12-31"
       },
       {
-        "id": "davinci",
+        "projectId": "davinci",
         "name": "DaVinci",
         "validUntil": "2026-12-31"
       }
