@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "entrypoint": "https://linktr.ee/corretorSPIN",
   "status": "partial",
   "scope": {
@@ -20,12 +20,12 @@
     "activeOfferRows": 2874
   },
   "validation": {
-    "tableComparison": "Tabelas abriu sem login pelo Linktree: 42 pastas; 142 arquivos no ZIP (139 PDFs e 3 XLSX), caminhos, tamanhos e SHA-256 iguais ao inventário anterior. Doze versões no Drive coincidem com a fonte, mas têm vigência comercial encerrada e não têm substituta no inventário.",
+    "tableComparison": "Tabelas abriu sem login pelo Linktree: 42 pastas e 142 arquivos no ZIP (139 PDFs e 3 planilhas), com caminhos, tamanhos e SHA-256 iguais à referência anterior. Nenhuma substituta para as tabelas vencidas. CEU: seis entradas indicadas, a pasta exibiu erro de autorização na navegação, mas o ZIP contém os seis itens e a tabela de dezembro de Bäume.",
     "identicalTables": 128,
     "differentTables": 14,
     "missingCatalogDriveFiles": 0,
     "driveFoldersWithExactlyTwoFiles": 80,
-    "bookComparison": "O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo.",
+    "bookComparison": "Books abriu sem login e a raiz foi percorrida até o fim: 41 pastas e 1 DOCX, 127 entradas diretas indicadas. O download integral excedeu o prazo e a subpasta CEU exibiu 'Attempted to perform an unauthorized operation.' Não houve reconciliação integral de subpastas, datas, versões ou conteúdo. Último inventário integral em 31/12.",
     "newUncataloguedNiteroiProjects": [],
     "newTables": 14,
     "bookContentReport": "data/books-content-comparison-2026-12-11.json",
@@ -34,7 +34,7 @@
     "verifiedOptimizedBooks": 16,
     "verifiedOptimizedPages": 779,
     "latestSourceComparison": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "baseline": "2026-12-23",
       "tableFilesCurrent": 142,
       "tablePdfsCurrent": 139,
@@ -44,16 +44,16 @@
       "tableFilesChanged": 0,
       "changedTableProjects": [],
       "bookSourceFilesListed": null,
-      "bookBinaryComparison": "bloqueado; último inventário 31/12; última comparação binária integral 11/12",
+      "bookBinaryComparison": "parcial: raízes; último inventário integral em 31/12 e comparação de binários em 11/12",
       "catalogTablesUpdated": 0,
-      "catalogTablesRemoved": 12,
+      "catalogTablesRemoved": 0,
       "newOfficialBooks": null,
       "ownerSuppliedBooksPreserved": 1,
       "ownerProvidedExactPointsIncorporated": 0,
-      "currentTableArchiveSha256": "f4edefa60bcf6189489b82d342c8961b1b5158e70a5bc9ef21df4f214b9b0ea9",
+      "currentTableArchiveSha256": "87e58d0f18e35d86bacc2745f9612aaaad77057f6d3bbc995954a34d45a6c0a3",
       "fullPerPathHashesCompared": 142,
       "fullPerPathHashMismatches": 0,
-      "fullBinaryDeltaAgainstPreviousRun": "142/142 caminhos, tamanhos e SHA-256 iguais a 23/12 e ao resultado de 30/12",
+      "fullBinaryDeltaAgainstPreviousRun": "142/142 caminhos, tamanhos e SHA-256 iguais a 23/12 e ao resultado de 01/01",
       "tableVerification": "verified",
       "bookRootFoldersListed": 41,
       "bookDirectEntriesDisplayed": 127,
@@ -1048,16 +1048,16 @@
   "lastInventoryCheckedAt": "2026-12-28",
   "lastTablesUpdatedAt": "2027-01-01",
   "lastBooksComparedAt": "2026-12-11",
-  "lastTablesInventoryCheckedAt": "2027-01-01",
+  "lastTablesInventoryCheckedAt": "2027-01-02",
   "lastFullSourceAuditAt": "2026-12-11",
-  "lastTablesComparedAt": "2027-01-01",
+  "lastTablesComparedAt": "2027-01-02",
   "sourceAuditReport": "data/materials-audit-2026-12-23.json",
   "lastCoordinatesUpdatedAt": "2026-12-21",
   "coordinatesAuditReport": "data/coordinates-audit-2026-11-23.json",
   "lastCatalogMetadataUpdatedAt": "2027-01-01",
   "lastBooksUpdatedAt": "2026-12-17",
-  "primarySourcesStatus": "partial: Tabelas abriu sem login pelo Linktree: 42 pastas; 142 arquivos no ZIP (139 PDFs e 3 XLSX), caminhos, tamanhos e SHA-256 iguais ao inventário anterior. Doze versões no Drive coincidem com a fonte, mas têm vigência comercial encerrada e não têm substituta no inventário. O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo.",
-  "lastPrimarySourceAuditAt": "2027-01-01",
+  "primarySourcesStatus": "partial: Tabelas abriu sem login pelo Linktree: 42 pastas e 142 arquivos no ZIP (139 PDFs e 3 planilhas), com caminhos, tamanhos e SHA-256 iguais à referência anterior. Nenhuma substituta para as tabelas vencidas. CEU: seis entradas indicadas, a pasta exibiu erro de autorização na navegação, mas o ZIP contém os seis itens e a tabela de dezembro de Bäume. Books abriu sem login e a raiz foi percorrida até o fim: 41 pastas e 1 DOCX, 127 entradas diretas indicadas. O download integral excedeu o prazo e a subpasta CEU exibiu 'Attempted to perform an unauthorized operation.' Não houve reconciliação integral de subpastas, datas, versões ou conteúdo. Último inventário integral em 31/12.",
+  "lastPrimarySourceAuditAt": "2027-01-02",
   "limitations": [
     "22/12/2026: Books abriu sem login; a raiz foi carregada até 42 itens e CEU foi conferida em 10 arquivos. O ZIP integral excedeu 120 segundos, então não se repetiu a travessia de todas as pastas nem a auditoria binária completa; últimas referências completas: estrutura 19/12, binários 11/12.",
     "23/12/2026: Books abriu sem login e a raiz foi carregada até 42 itens, com contagens exibidas somando 127. O ZIP integral e duas tentativas de travessia automatizada de todas as subpastas excederam o tempo disponível; últimas referências completas preservadas: estrutura 19/12, binários 11/12.",
@@ -1069,7 +1069,8 @@
     "2026-12-29: Books: o botão do Linktree abriu sem login. A raiz chegou ao fim com 41 pastas e 1 DOCX, e as pastas exibiam 127 entradas diretas. Nove pastas conferidas por contagem, incluindo CEU (10/10) e GPCON (2/2); o ZIP não ficou pronto no prazo. Depois de tentar RJ Engenharia e voltar à raiz, o SharePoint exibiu 'Attempted to perform an unauthorized operation.' Não foi possível concluir a travessia nem verificar todas as versões e conteúdos.",
     "2026-12-30: Books: acesso pelo Linktree sem login. Listagem da raiz chegou a 41 pastas e 1 DOCX; 127 entradas diretas indicadas nas pastas. CEU (10/10) e GPCON (2/2) confirmadas. O ZIP não ficou pronto no prazo e a sessão de navegação excedeu o tempo na tentativa de continuar a travessia. Sem reconciliação integral atual de datas, versões ou binários.",
     "2026-12-31: Tabelas: o botão do Linktree abriu a página compartilhada sem tela de login, mas a listagem exibiu 'This item isn't available'. Retry não resolveu. Última comparação integral em 30/12: 142 arquivos; não foi possível confirmar substitutas para as tabelas com validade até 31/12. Books: o botão do Linktree abriu sem login. 41 pastas principais e 1 DOCX na raiz; 127 entradas diretas reconciliadas, incluindo 3 subpastas com 9 arquivos, total 134 arquivos. CEU 10/10, GPCON 2/2. ZIP não ficou pronto no prazo; comparação binária integral não refeita.",
-    "2027-01-01: O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo."
+    "2027-01-01: O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo.",
+    "2027-01-02: Books abriu sem login e a raiz foi percorrida até o fim: 41 pastas e 1 DOCX, 127 entradas diretas indicadas. O download integral excedeu o prazo e a subpasta CEU exibiu 'Attempted to perform an unauthorized operation.' Não houve reconciliação integral de subpastas, datas, versões ou conteúdo. Último inventário integral em 31/12."
   ],
   "ownerCoordinateConfirmation": {
     "date": "2026-11-23",
@@ -1080,10 +1081,10 @@
     "report": "data/lothus-location-confirmation-2026-11-23.json"
   },
   "latestAttempt": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "entrypoint": "https://linktr.ee/corretorSPIN",
-    "tables": "Tabelas abriu sem login pelo Linktree: 42 pastas; 142 arquivos no ZIP (139 PDFs e 3 XLSX), caminhos, tamanhos e SHA-256 iguais ao inventário anterior. Doze versões no Drive coincidem com a fonte, mas têm vigência comercial encerrada e não têm substituta no inventário.",
-    "books": "O botão Books dos Lançamentos abriu a página compartilhada sem tela de login, mas o SharePoint mostrou 'This item isn't available'; Retry não resolveu. Último inventário reconciliado em 31/12 (134 arquivos). Sem comparação atual de pastas, datas, versões ou conteúdo.",
+    "tables": "Tabelas abriu sem login pelo Linktree: 42 pastas e 142 arquivos no ZIP (139 PDFs e 3 planilhas), com caminhos, tamanhos e SHA-256 iguais à referência anterior. Nenhuma substituta para as tabelas vencidas. CEU: seis entradas indicadas, a pasta exibiu erro de autorização na navegação, mas o ZIP contém os seis itens e a tabela de dezembro de Bäume.",
+    "books": "Books abriu sem login e a raiz foi percorrida até o fim: 41 pastas e 1 DOCX, 127 entradas diretas indicadas. O download integral excedeu o prazo e a subpasta CEU exibiu 'Attempted to perform an unauthorized operation.' Não houve reconciliação integral de subpastas, datas, versões ou conteúdo. Último inventário integral em 31/12.",
     "baume": {
       "officialBook": "Spin_BOOK-BAUME-DIGITAL.pdf",
       "sharePointFolder": "Books/CEU",
@@ -1114,7 +1115,7 @@
       "projectsWithTable": 74,
       "projectsWithBookAndTable": 69,
       "mapEligibleProjects": 69,
-      "publicApprovedProjects": 6
+      "publicApprovedProjects": 7
     },
     "bookReview": {
       "approved": [
@@ -1124,12 +1125,13 @@
         "duetto",
         "up-icarai",
         "dianthus",
-        "soul-fonseca"
+        "soul-fonseca",
+        "monier"
       ],
       "rejectedNeedsClientVersion": [
         "baume (original)"
       ],
-      "pendingFullReview": 97,
+      "pendingFullReview": 96,
       "missingBook": 10,
       "pendingProjects": [
         {
@@ -1397,10 +1399,6 @@
           "name": "Green Life"
         },
         {
-          "id": "monier",
-          "name": "Monier"
-        },
-        {
           "id": "gael",
           "name": "Gael"
         },
@@ -1521,7 +1519,7 @@
           "name": "Orla Guanabara"
         }
       ],
-      "newDecisions": 0,
+      "newDecisions": 1,
       "pendingTableConfirmation": [
         {
           "id": "niteroi-open-santa-rosa",
@@ -1537,7 +1535,7 @@
         }
       ]
     },
-    "publication": "Tabelas vencidas e ofertas retiradas do inventário ativo. PDFs mantidos no Drive; histórico preservado. Up Icaraí fora da vitrine até substituição da tabela, com aprovação do book preservada.",
+    "publication": "Book do Monier aprovado; arquivo da tabela do Drive coincide com o ZIP. Conferência da publicação no resultado da execução.",
     "expiredTablesWithdrawn": [
       {
         "projectId": "niteroi-open-santa-rosa",

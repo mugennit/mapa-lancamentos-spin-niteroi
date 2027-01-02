@@ -83,6 +83,15 @@
       "reviewedAt": "2026-12-31",
       "reviewedBy": "ChatGPT",
       "notes": "28 páginas da cópia baixada do Drive revisadas visualmente. Não liberar esta versão: texto de preenchimento Lorem ipsum nas páginas 24 e 26 do PDF e seção de ficha técnica sem conteúdo na página 26. Solicitar o book final da incorporadora. Original preservado na área interna."
+    },
+    {
+      "projectId": "monier",
+      "fileUrl": "https://drive.google.com/file/d/1CF70B4-9agnxiyr8KnxdDVfZUYCox3RJ/view?usp=drivesdk",
+      "sha256": "2f2c877fd9342ab4dc416c7d6ac3857752336598c3f9164468aeacc36d0f05df",
+      "approved": true,
+      "reviewedAt": "2027-01-02",
+      "reviewedBy": "ChatGPT",
+      "notes": "38 páginas da cópia baixada do Drive revisadas visualmente. Corte esquemático da página 14 mostra numerais de unidades e pavimentos, sem situação de estoque; plantas, renders e contracapa conferidos. Os dois links da página 6 são do ponto no Google Maps. Nenhum preço, fluxo de pagamento, disponibilidade, comissão ou observação interna."
     }
   ]
 }

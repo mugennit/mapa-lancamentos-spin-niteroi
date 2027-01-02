@@ -3090,7 +3090,8 @@
     "address": "Rua Doutor Celso Dias Gomes, 105",
     "book": {
       "name": "Book_Monier_PA5_vFinal 2.pdf",
-      "url": "https://drive.google.com/file/d/1CF70B4-9agnxiyr8KnxdDVfZUYCox3RJ/view?usp=drivesdk"
+      "url": "https://drive.google.com/file/d/1CF70B4-9agnxiyr8KnxdDVfZUYCox3RJ/view?usp=drivesdk",
+      "sha256": "2f2c877fd9342ab4dc416c7d6ac3857752336598c3f9164468aeacc36d0f05df"
     },
     "tables": [
       {
